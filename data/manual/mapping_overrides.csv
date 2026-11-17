@@ -1,0 +1,33 @@
+# Manual ticker -> Wikipedia article mapping. Rows for a ticker replace the automatic mapping
+# for that ticker entirely (clipped to its S&P 500 membership). Blank start/end = open-ended.
+# Blank title = exclude the ticker (no usable company article).
+ticker,start,end,title,note
+AABA,,,Yahoo! Inc. (1995–2017),Yahoo renamed Altaba after leaving the index
+CCEP,,,Coca-Cola Europacific Partners,not linked on list page
+WYND,,,Travel + Leisure Co.,Wyndham Worldwide was renamed; article moved
+EPAM,,,,no English Wikipedia article for EPAM Systems ('EPAM' is unrelated)
+FCPT,,,,one-week membership after Darden spin-off
+CPGX,,,,Columbia Pipeline Group now redirects to acquirer TC Energy
+DXC,,2016-01-01,Computer Sciences Corporation,2015 rows are CSC in the membership data
+DXC,2016-01-01,,DXC Technology,
+KDP,,2018-07-09,Dr Pepper Snapple Group,pre-merger company
+KDP,2018-07-09,,Keurig Dr Pepper,
+EQT,,,EQT Corporation,'EQT' is a disambiguation page
+HOT,,,Starwood Hotels and Resorts,'Starwood' is a disambiguation page
+BBBY,,,Bed Bath & Beyond (1987–2023),'Bed Bath & Beyond' is now a disambiguation page
+GAS,,,Southern Company Gas,AGL Resources renamed
+AGN,,,Allergan,"Allergan plc (ex-Actavis); 'Allergan, Inc.' is the pre-2015 company"
+TWTR,,,"Twitter, Inc.",company article; 'X (social network)' is the platform
+IR,,2020-03-02,Trane Technologies,Ingersoll-Rand plc renamed Trane (ticker TT)
+IR,2020-03-02,,Ingersoll Rand,ex-Gardner Denver took the IR ticker
+GE,,2024-04-02,General Electric,article covers the conglomerate to 2024
+GE,2024-04-02,,GE Aerospace,
+FOX,,2019-03-19,21st Century Fox,Fox Corporation spun off 2019-03-19
+FOX,2019-03-19,,Fox Corporation,
+FOXA,,2019-03-19,21st Century Fox,
+FOXA,2019-03-19,,Fox Corporation,
+FTI,,2017-01-17,FMC Technologies,merged with Technip
+FTI,2017-01-17,,TechnipFMC,
+K,,2023-10-02,Kellogg's,renamed Kellanova after WK Kellogg spin-off
+K,2023-10-02,,Kellanova,
+TRMK,,,Trustmark (bank),list page linked the disambiguation page

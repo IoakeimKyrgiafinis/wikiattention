@@ -1,0 +1,205 @@
+universe,sample,y,spec,period,var,coef,t,weeks,avg_R2
+S&P 500,common,ret_fwd,abn_wiki,full,abn_wiki,6.876768213997955e-05,0.688191263830862,586,0.005569814457281974
+S&P 500,common,ret_fwd,abn_wiki,pyun (2016-10..2023-12),abn_wiki,0.00012160138898384958,0.9858818679076522,378,0.005901659249468686
+S&P 500,common,ret_fwd,abn_wiki,holdout (2024..2026),abn_wiki,2.996048610438434e-05,0.14510213671004263,149,0.005100946184796921
+S&P 500,common,ret_fwd,abn_vol,full,abn_vol,-2.5528864357097588e-05,-0.2062506303644322,586,0.006830077809316929
+S&P 500,common,ret_fwd,abn_vol,pyun (2016-10..2023-12),abn_vol,-6.55876736397004e-05,-0.4552436820062993,378,0.007304973170938055
+S&P 500,common,ret_fwd,abn_vol,holdout (2024..2026),abn_vol,9.653447973330563e-05,0.32206572877904655,149,0.006148842241347452
+S&P 500,common,ret_fwd,abn_wiki + abn_vol,full,abn_wiki,7.177120440391719e-05,0.7087510854916695,586,0.012000671258664617
+S&P 500,common,ret_fwd,abn_wiki + abn_vol,full,abn_vol,-3.549550596815638e-05,-0.2801236052986805,586,0.012000671258664617
+S&P 500,common,ret_fwd,abn_wiki + abn_vol,pyun (2016-10..2023-12),abn_wiki,0.00013346868300061955,1.0441421263459483,378,0.012877163023023826
+S&P 500,common,ret_fwd,abn_wiki + abn_vol,pyun (2016-10..2023-12),abn_vol,-8.090943717219839e-05,-0.5418235305563291,378,0.012877163023023826
+S&P 500,common,ret_fwd,abn_wiki + abn_vol,holdout (2024..2026),abn_wiki,-3.0387281750422365e-06,-0.015256549214892267,149,0.010652127160959332
+S&P 500,common,ret_fwd,abn_wiki + abn_vol,holdout (2024..2026),abn_vol,9.366973247233099e-05,0.3097882023213367,149,0.010652127160959332
+S&P 500,common,ret_fwd,abn_wiki + abn_vol + ret + mom + rv_past4 + log_mcap,full,abn_wiki,0.00018712059225993382,2.0092036432027602,574,0.13570788244824894
+S&P 500,common,ret_fwd,abn_wiki + abn_vol + ret + mom + rv_past4 + log_mcap,full,abn_vol,-9.828171488662176e-05,-0.8554607507238409,574,0.13570788244824894
+S&P 500,common,ret_fwd,abn_wiki + abn_vol + ret + mom + rv_past4 + log_mcap,full,ret,-0.00043259540263287016,-1.4308968506691075,574,0.13570788244824894
+S&P 500,common,ret_fwd,abn_wiki + abn_vol + ret + mom + rv_past4 + log_mcap,pyun (2016-10..2023-12),abn_wiki,0.00026273685192587984,2.2802516230983385,378,0.13971037229232464
+S&P 500,common,ret_fwd,abn_wiki + abn_vol + ret + mom + rv_past4 + log_mcap,pyun (2016-10..2023-12),abn_vol,-0.00013898048216173843,-1.1256023915940243,378,0.13971037229232464
+S&P 500,common,ret_fwd,abn_wiki + abn_vol + ret + mom + rv_past4 + log_mcap,pyun (2016-10..2023-12),ret,-0.000685724717397056,-1.618599313000384,378,0.13971037229232464
+S&P 500,common,ret_fwd,abn_wiki + abn_vol + ret + mom + rv_past4 + log_mcap,holdout (2024..2026),abn_wiki,9.121689049690286e-05,0.5151119833248518,149,0.12537864634714424
+S&P 500,common,ret_fwd,abn_wiki + abn_vol + ret + mom + rv_past4 + log_mcap,holdout (2024..2026),abn_vol,4.2311748710930726e-05,0.1395915684463178,149,0.12537864634714424
+S&P 500,common,ret_fwd,abn_wiki + abn_vol + ret + mom + rv_past4 + log_mcap,holdout (2024..2026),ret,-0.0001909351695530678,-0.4946624828974746,149,0.12537864634714424
+S&P 500,common,abn_vol_fwd,abn_wiki + abn_vol,full,abn_wiki,0.00179464484919164,2.726200196299938,586,0.2046109779715776
+S&P 500,common,abn_vol_fwd,abn_wiki + abn_vol,full,abn_vol,0.12287075032276913,77.10320778564778,586,0.2046109779715776
+S&P 500,common,abn_vol_fwd,abn_wiki + abn_vol,pyun (2016-10..2023-12),abn_wiki,0.0014195765326513532,1.712739378723731,378,0.2021248156102068
+S&P 500,common,abn_vol_fwd,abn_wiki + abn_vol,pyun (2016-10..2023-12),abn_vol,0.12125146571077808,57.31786716214933,378,0.2021248156102068
+S&P 500,common,abn_vol_fwd,abn_wiki + abn_vol,holdout (2024..2026),abn_wiki,0.0035295866944433677,2.701708890533256,149,0.206250789528989
+S&P 500,common,abn_vol_fwd,abn_wiki + abn_vol,holdout (2024..2026),abn_vol,0.12318290895086732,53.72290431439946,149,0.206250789528989
+S&P 500,common,abn_vol_fwd,abn_wiki + abn_vol + ret + mom + rv_past4 + log_mcap,full,abn_wiki,0.0024890497308902664,3.730735939746107,574,0.23206356860524066
+S&P 500,common,abn_vol_fwd,abn_wiki + abn_vol + ret + mom + rv_past4 + log_mcap,full,abn_vol,0.12348732287441193,83.16726243934416,574,0.23206356860524066
+S&P 500,common,abn_vol_fwd,abn_wiki + abn_vol + ret + mom + rv_past4 + log_mcap,full,ret,-0.018025244818898337,-15.201947820528195,574,0.23206356860524066
+S&P 500,common,abn_vol_fwd,abn_wiki + abn_vol + ret + mom + rv_past4 + log_mcap,pyun (2016-10..2023-12),abn_wiki,0.0019378197795949764,2.338963515820481,378,0.2317206765850332
+S&P 500,common,abn_vol_fwd,abn_wiki + abn_vol + ret + mom + rv_past4 + log_mcap,pyun (2016-10..2023-12),abn_vol,0.12217480219441515,63.28293263222163,378,0.2317206765850332
+S&P 500,common,abn_vol_fwd,abn_wiki + abn_vol + ret + mom + rv_past4 + log_mcap,pyun (2016-10..2023-12),ret,-0.018404938106596172,-12.02224746196524,378,0.2317206765850332
+S&P 500,common,abn_vol_fwd,abn_wiki + abn_vol + ret + mom + rv_past4 + log_mcap,holdout (2024..2026),abn_wiki,0.004430476634131795,3.391165481213813,149,0.23037713038966312
+S&P 500,common,abn_vol_fwd,abn_wiki + abn_vol + ret + mom + rv_past4 + log_mcap,holdout (2024..2026),abn_vol,0.1244238850801804,55.706402902431115,149,0.23037713038966312
+S&P 500,common,abn_vol_fwd,abn_wiki + abn_vol + ret + mom + rv_past4 + log_mcap,holdout (2024..2026),ret,-0.01575493390936169,-7.517855868633181,149,0.23037713038966312
+S&P 500,common,log_rv_fwd,abn_wiki + abn_vol,full,abn_wiki,0.00027380533302006954,0.14273927957420177,586,0.013524011827014133
+S&P 500,common,log_rv_fwd,abn_wiki + abn_vol,full,abn_vol,0.010039891411343265,4.322385725737459,586,0.013524011827014133
+S&P 500,common,log_rv_fwd,abn_wiki + abn_vol,pyun (2016-10..2023-12),abn_wiki,-0.0021285841957775506,-0.979764570464663,378,0.013478390244932085
+S&P 500,common,log_rv_fwd,abn_wiki + abn_vol,pyun (2016-10..2023-12),abn_vol,0.011655210894441373,3.966362937517556,378,0.013478390244932085
+S&P 500,common,log_rv_fwd,abn_wiki + abn_vol,holdout (2024..2026),abn_wiki,0.006418303297341642,1.4343446680935565,149,0.013423522684409574
+S&P 500,common,log_rv_fwd,abn_wiki + abn_vol,holdout (2024..2026),abn_vol,0.007944773344818015,1.9142205310764133,149,0.013423522684409574
+S&P 500,common,log_rv_fwd,abn_wiki + abn_vol + log_rv + ret + mom + rv_past4 + log_mcap,full,abn_wiki,-0.004820908181560878,-4.719782368590961,574,0.27421053098817855
+S&P 500,common,log_rv_fwd,abn_wiki + abn_vol + log_rv + ret + mom + rv_past4 + log_mcap,full,abn_vol,-0.04607815480394511,-22.189510971851615,574,0.27421053098817855
+S&P 500,common,log_rv_fwd,abn_wiki + abn_vol + log_rv + ret + mom + rv_past4 + log_mcap,full,ret,-0.021118763878086626,-8.365260608622044,574,0.27421053098817855
+S&P 500,common,log_rv_fwd,abn_wiki + abn_vol + log_rv + ret + mom + rv_past4 + log_mcap,pyun (2016-10..2023-12),abn_wiki,-0.005180992688989972,-4.08338075622476,378,0.2689500686027951
+S&P 500,common,log_rv_fwd,abn_wiki + abn_vol + log_rv + ret + mom + rv_past4 + log_mcap,pyun (2016-10..2023-12),abn_vol,-0.042872552552524215,-16.908664531187725,378,0.2689500686027951
+S&P 500,common,log_rv_fwd,abn_wiki + abn_vol + log_rv + ret + mom + rv_past4 + log_mcap,pyun (2016-10..2023-12),ret,-0.024273514249160577,-7.912480014816018,378,0.2689500686027951
+S&P 500,common,log_rv_fwd,abn_wiki + abn_vol + log_rv + ret + mom + rv_past4 + log_mcap,holdout (2024..2026),abn_wiki,-0.006125644272137604,-3.370552599356546,149,0.26558805034848953
+S&P 500,common,log_rv_fwd,abn_wiki + abn_vol + log_rv + ret + mom + rv_past4 + log_mcap,holdout (2024..2026),abn_vol,-0.050790227492888466,-14.131460055755463,149,0.26558805034848953
+S&P 500,common,log_rv_fwd,abn_wiki + abn_vol + log_rv + ret + mom + rv_past4 + log_mcap,holdout (2024..2026),ret,-0.009447398146889175,-1.876440701852063,149,0.26558805034848953
+S&P 400,common,ret_fwd,abn_wiki,full,abn_wiki,5.523314786758121e-05,0.4504757633421324,586,0.005856986687645393
+S&P 400,common,ret_fwd,abn_wiki,pyun (2016-10..2023-12),abn_wiki,-0.00011964120035619348,-0.8172671160983903,378,0.005934387169744238
+S&P 400,common,ret_fwd,abn_wiki,holdout (2024..2026),abn_wiki,0.0004438584397734511,1.8177198870282714,149,0.004723197414896456
+S&P 400,common,ret_fwd,abn_vol,full,abn_vol,0.000172866992415072,1.1475529694244857,586,0.006539060993862411
+S&P 400,common,ret_fwd,abn_vol,pyun (2016-10..2023-12),abn_vol,0.00011055314285704653,0.549954344766447,378,0.006536047229812921
+S&P 400,common,ret_fwd,abn_vol,holdout (2024..2026),abn_vol,0.0004538898574664569,1.7199334380607967,149,0.006045327137372834
+S&P 400,common,ret_fwd,abn_wiki + abn_vol,full,abn_wiki,3.7823148946117884e-05,0.31929041653347784,586,0.012076052451533623
+S&P 400,common,ret_fwd,abn_wiki + abn_vol,full,abn_vol,0.00016228398295087932,1.0943705229427296,586,0.012076052451533623
+S&P 400,common,ret_fwd,abn_wiki + abn_vol,pyun (2016-10..2023-12),abn_wiki,-0.00012056873944341366,-0.8684481863623621,378,0.012111515201947514
+S&P 400,common,ret_fwd,abn_wiki + abn_vol,pyun (2016-10..2023-12),abn_vol,0.00012561197961910456,0.6391966350220002,378,0.012111515201947514
+S&P 400,common,ret_fwd,abn_wiki + abn_vol,holdout (2024..2026),abn_wiki,0.00035672359342178565,1.4465688534644645,149,0.010604051281157285
+S&P 400,common,ret_fwd,abn_wiki + abn_vol,holdout (2024..2026),abn_vol,0.00036704080118753684,1.3615372977937454,149,0.010604051281157285
+S&P 400,common,ret_fwd,abn_wiki + abn_vol + ret + mom + rv_past4 + log_mcap,full,abn_wiki,-3.719101095650346e-06,-0.031233382228532766,574,0.11216568190119836
+S&P 400,common,ret_fwd,abn_wiki + abn_vol + ret + mom + rv_past4 + log_mcap,full,abn_vol,0.00013499561299102852,1.029998950593736,574,0.11216568190119836
+S&P 400,common,ret_fwd,abn_wiki + abn_vol + ret + mom + rv_past4 + log_mcap,full,ret,-0.0006492039121276834,-1.9007294796725334,574,0.11216568190119836
+S&P 400,common,ret_fwd,abn_wiki + abn_vol + ret + mom + rv_past4 + log_mcap,pyun (2016-10..2023-12),abn_wiki,-9.142008342971428e-05,-0.630880805554791,378,0.11464640394828411
+S&P 400,common,ret_fwd,abn_wiki + abn_vol + ret + mom + rv_past4 + log_mcap,pyun (2016-10..2023-12),abn_vol,0.00012302036810280935,0.764487441060799,378,0.11464640394828411
+S&P 400,common,ret_fwd,abn_wiki + abn_vol + ret + mom + rv_past4 + log_mcap,pyun (2016-10..2023-12),ret,-0.0010682827637353161,-2.2303793346392373,378,0.11464640394828411
+S&P 400,common,ret_fwd,abn_wiki + abn_vol + ret + mom + rv_past4 + log_mcap,holdout (2024..2026),abn_wiki,0.00025159436374426063,1.030488703925193,149,0.10101556373176113
+S&P 400,common,ret_fwd,abn_wiki + abn_vol + ret + mom + rv_past4 + log_mcap,holdout (2024..2026),abn_vol,0.00023879756550180636,0.8981250735796154,149,0.10101556373176113
+S&P 400,common,ret_fwd,abn_wiki + abn_vol + ret + mom + rv_past4 + log_mcap,holdout (2024..2026),ret,-5.625208045257183e-05,-0.13375080278499707,149,0.10101556373176113
+S&P 400,common,abn_vol_fwd,abn_wiki + abn_vol,full,abn_wiki,0.0025264613274012353,2.938157609755767,586,0.208504777217835
+S&P 400,common,abn_vol_fwd,abn_wiki + abn_vol,full,abn_vol,0.144497663480403,89.8905529860793,586,0.208504777217835
+S&P 400,common,abn_vol_fwd,abn_wiki + abn_vol,pyun (2016-10..2023-12),abn_wiki,0.003226178883938845,3.1365319848075113,378,0.20528971450943045
+S&P 400,common,abn_vol_fwd,abn_wiki + abn_vol,pyun (2016-10..2023-12),abn_vol,0.14441104616560685,68.71032314023745,378,0.20528971450943045
+S&P 400,common,abn_vol_fwd,abn_wiki + abn_vol,holdout (2024..2026),abn_wiki,0.001553650278403636,0.9074078479242255,149,0.21202135004246908
+S&P 400,common,abn_vol_fwd,abn_wiki + abn_vol,holdout (2024..2026),abn_vol,0.14096842887382366,53.402984663146654,149,0.21202135004246908
+S&P 400,common,abn_vol_fwd,abn_wiki + abn_vol + ret + mom + rv_past4 + log_mcap,full,abn_wiki,0.0030092782088177988,3.5654362931846064,574,0.23381109342973552
+S&P 400,common,abn_vol_fwd,abn_wiki + abn_vol + ret + mom + rv_past4 + log_mcap,full,abn_vol,0.1461300628053382,92.45209863025958,574,0.23381109342973552
+S&P 400,common,abn_vol_fwd,abn_wiki + abn_vol + ret + mom + rv_past4 + log_mcap,full,ret,-0.01440966976713017,-10.137278287647998,574,0.23381109342973552
+S&P 400,common,abn_vol_fwd,abn_wiki + abn_vol + ret + mom + rv_past4 + log_mcap,pyun (2016-10..2023-12),abn_wiki,0.0034594030099777398,3.4147577414567687,378,0.23144541288201378
+S&P 400,common,abn_vol_fwd,abn_wiki + abn_vol + ret + mom + rv_past4 + log_mcap,pyun (2016-10..2023-12),abn_vol,0.1463830382176485,72.17673602808885,378,0.23144541288201378
+S&P 400,common,abn_vol_fwd,abn_wiki + abn_vol + ret + mom + rv_past4 + log_mcap,pyun (2016-10..2023-12),ret,-0.014628885457659137,-7.876204367975879,378,0.23144541288201378
+S&P 400,common,abn_vol_fwd,abn_wiki + abn_vol + ret + mom + rv_past4 + log_mcap,holdout (2024..2026),abn_wiki,0.0021352821023511554,1.3425756551945145,149,0.23728823963604412
+S&P 400,common,abn_vol_fwd,abn_wiki + abn_vol + ret + mom + rv_past4 + log_mcap,holdout (2024..2026),abn_vol,0.14331403368356405,52.21426856821689,149,0.23728823963604412
+S&P 400,common,abn_vol_fwd,abn_wiki + abn_vol + ret + mom + rv_past4 + log_mcap,holdout (2024..2026),ret,-0.013890123126662693,-6.8338161237984565,149,0.23728823963604412
+S&P 400,common,log_rv_fwd,abn_wiki + abn_vol,full,abn_wiki,0.002412929165249317,1.0995458577132373,586,0.015050492807485211
+S&P 400,common,log_rv_fwd,abn_wiki + abn_vol,full,abn_vol,0.00970461207860338,4.331890336494431,586,0.015050492807485211
+S&P 400,common,log_rv_fwd,abn_wiki + abn_vol,pyun (2016-10..2023-12),abn_wiki,0.001894466516137919,0.6285072377296174,378,0.015617169817097874
+S&P 400,common,log_rv_fwd,abn_wiki + abn_vol,pyun (2016-10..2023-12),abn_vol,0.00857989153183392,3.2891929788415886,378,0.015617169817097874
+S&P 400,common,log_rv_fwd,abn_wiki + abn_vol,holdout (2024..2026),abn_wiki,0.004466936440979392,1.2991312570743072,149,0.013621748664319571
+S&P 400,common,log_rv_fwd,abn_wiki + abn_vol,holdout (2024..2026),abn_vol,0.016365463183161122,3.3233412273859906,149,0.013621748664319571
+S&P 400,common,log_rv_fwd,abn_wiki + abn_vol + log_rv + ret + mom + rv_past4 + log_mcap,full,abn_wiki,-0.0020926542371129744,-1.610281606238504,574,0.27796430071178385
+S&P 400,common,log_rv_fwd,abn_wiki + abn_vol + log_rv + ret + mom + rv_past4 + log_mcap,full,abn_vol,-0.04586214417000504,-21.57807648267164,574,0.27796430071178385
+S&P 400,common,log_rv_fwd,abn_wiki + abn_vol + log_rv + ret + mom + rv_past4 + log_mcap,full,ret,-0.021571758847188857,-9.464110507168108,574,0.27796430071178385
+S&P 400,common,log_rv_fwd,abn_wiki + abn_vol + log_rv + ret + mom + rv_past4 + log_mcap,pyun (2016-10..2023-12),abn_wiki,-0.001397191445556631,-0.8570069678555108,378,0.27811852268737297
+S&P 400,common,log_rv_fwd,abn_wiki + abn_vol + log_rv + ret + mom + rv_past4 + log_mcap,pyun (2016-10..2023-12),abn_vol,-0.044688557010965906,-17.30117271532659,378,0.27811852268737297
+S&P 400,common,log_rv_fwd,abn_wiki + abn_vol + log_rv + ret + mom + rv_past4 + log_mcap,pyun (2016-10..2023-12),ret,-0.023114376374682638,-7.963090915650117,378,0.27811852268737297
+S&P 400,common,log_rv_fwd,abn_wiki + abn_vol + log_rv + ret + mom + rv_past4 + log_mcap,holdout (2024..2026),abn_wiki,-0.0032810379858905737,-1.3606584750395443,149,0.26732199656069355
+S&P 400,common,log_rv_fwd,abn_wiki + abn_vol + log_rv + ret + mom + rv_past4 + log_mcap,holdout (2024..2026),abn_vol,-0.047624024627175916,-10.715630044961479,149,0.26732199656069355
+S&P 400,common,log_rv_fwd,abn_wiki + abn_vol + log_rv + ret + mom + rv_past4 + log_mcap,holdout (2024..2026),ret,-0.015047308332228448,-3.6742427744488912,149,0.26732199656069355
+S&P 600,common,ret_fwd,abn_wiki,full,abn_wiki,5.100501974986115e-05,0.250999192352036,293,0.005271269757976727
+S&P 600,common,ret_fwd,abn_wiki,pyun (2016-10..2023-12),abn_wiki,-0.0001125514672749628,-0.35587717334190394,144,0.006325986387656561
+S&P 600,common,ret_fwd,abn_wiki,holdout (2024..2026),abn_wiki,0.00020907303405573132,0.808084114380984,149,0.004251946303789505
+S&P 600,common,ret_fwd,abn_vol,full,abn_vol,4.353331002184132e-05,0.1770357548132168,293,0.006487911437984384
+S&P 600,common,ret_fwd,abn_vol,pyun (2016-10..2023-12),abn_vol,-5.4346935994120526e-05,-0.15354433233719203,144,0.006580683400579211
+S&P 600,common,ret_fwd,abn_vol,holdout (2024..2026),abn_vol,0.00013812898402384475,0.4064902749573869,149,0.006398252628496766
+S&P 600,common,ret_fwd,abn_wiki + abn_vol,full,abn_wiki,5.774907627762781e-05,0.3011303128766446,293,0.01137120628589298
+S&P 600,common,ret_fwd,abn_wiki + abn_vol,full,abn_vol,3.0332676446503314e-05,0.1266013345607966,293,0.01137120628589298
+S&P 600,common,ret_fwd,abn_wiki + abn_vol,pyun (2016-10..2023-12),abn_wiki,-8.953470449286842e-05,-0.3013384725476495,144,0.012596192588964113
+S&P 600,common,ret_fwd,abn_wiki + abn_vol,pyun (2016-10..2023-12),abn_vol,-2.2251501746221205e-05,-0.06476176182295602,144,0.012596192588964113
+S&P 600,common,ret_fwd,abn_wiki + abn_vol,holdout (2024..2026),abn_wiki,0.00020009044829743625,0.8132782771017493,149,0.010187326905743695
+S&P 600,common,ret_fwd,abn_wiki + abn_vol,holdout (2024..2026),abn_vol,8.115228490121696e-05,0.2438287386245949,149,0.010187326905743695
+S&P 600,common,ret_fwd,abn_wiki + abn_vol + ret + mom + rv_past4 + log_mcap,full,abn_wiki,0.00012281407873478487,0.6828659887411431,293,0.08643670159976306
+S&P 600,common,ret_fwd,abn_wiki + abn_vol + ret + mom + rv_past4 + log_mcap,full,abn_vol,0.00020048186028957964,0.8827263776055922,293,0.08643670159976306
+S&P 600,common,ret_fwd,abn_wiki + abn_vol + ret + mom + rv_past4 + log_mcap,full,ret,6.84905997918644e-05,0.20130430142291164,293,0.08643670159976306
+S&P 600,common,ret_fwd,abn_wiki + abn_vol + ret + mom + rv_past4 + log_mcap,pyun (2016-10..2023-12),abn_wiki,3.6623239968227796e-05,0.13115901547217582,144,0.09582686261069442
+S&P 600,common,ret_fwd,abn_wiki + abn_vol + ret + mom + rv_past4 + log_mcap,pyun (2016-10..2023-12),abn_vol,0.00029576920759164356,0.8716954525114287,144,0.09582686261069442
+S&P 600,common,ret_fwd,abn_wiki + abn_vol + ret + mom + rv_past4 + log_mcap,pyun (2016-10..2023-12),ret,1.3253638858390848e-05,0.025951190935299826,144,0.09582686261069442
+S&P 600,common,ret_fwd,abn_wiki + abn_vol + ret + mom + rv_past4 + log_mcap,holdout (2024..2026),abn_wiki,0.00020611260747561844,0.8911641839811955,149,0.077361646663024
+S&P 600,common,ret_fwd,abn_wiki + abn_vol + ret + mom + rv_past4 + log_mcap,holdout (2024..2026),abn_vol,0.00010839207497751767,0.3601810896150467,149,0.077361646663024
+S&P 600,common,ret_fwd,abn_wiki + abn_vol + ret + mom + rv_past4 + log_mcap,holdout (2024..2026),ret,0.00012187397143226838,0.2697280307708646,149,0.077361646663024
+S&P 600,common,abn_vol_fwd,abn_wiki + abn_vol,full,abn_wiki,0.004465964341258047,3.949403259303529,293,0.24055387016607244
+S&P 600,common,abn_vol_fwd,abn_wiki + abn_vol,full,abn_vol,0.16225605162890372,80.70620126985621,293,0.24055387016607244
+S&P 600,common,abn_vol_fwd,abn_wiki + abn_vol,pyun (2016-10..2023-12),abn_wiki,0.003915394304618665,2.2249839314256756,144,0.2396743858951675
+S&P 600,common,abn_vol_fwd,abn_wiki + abn_vol,pyun (2016-10..2023-12),abn_vol,0.16191232651552667,56.874192743860256,144,0.2396743858951675
+S&P 600,common,abn_vol_fwd,abn_wiki + abn_vol,holdout (2024..2026),abn_wiki,0.004998058873312211,3.528245769090165,149,0.24140384154198055
+S&P 600,common,abn_vol_fwd,abn_wiki + abn_vol,holdout (2024..2026),abn_vol,0.16258824234250277,57.045413494812,149,0.24140384154198055
+S&P 600,common,abn_vol_fwd,abn_wiki + abn_vol + ret + mom + rv_past4 + log_mcap,full,abn_wiki,0.004707971112094558,4.117176966264281,293,0.26889754751136236
+S&P 600,common,abn_vol_fwd,abn_wiki + abn_vol + ret + mom + rv_past4 + log_mcap,full,abn_vol,0.1638980091662898,78.55082712789093,293,0.26889754751136236
+S&P 600,common,abn_vol_fwd,abn_wiki + abn_vol + ret + mom + rv_past4 + log_mcap,full,ret,-0.011763224853415324,-6.560748179946514,293,0.26889754751136236
+S&P 600,common,abn_vol_fwd,abn_wiki + abn_vol + ret + mom + rv_past4 + log_mcap,pyun (2016-10..2023-12),abn_wiki,0.0038693535406502354,2.195570068836577,144,0.26954539358717355
+S&P 600,common,abn_vol_fwd,abn_wiki + abn_vol + ret + mom + rv_past4 + log_mcap,pyun (2016-10..2023-12),abn_vol,0.16337199586591378,56.43485806468451,144,0.26954539358717355
+S&P 600,common,abn_vol_fwd,abn_wiki + abn_vol + ret + mom + rv_past4 + log_mcap,pyun (2016-10..2023-12),ret,-0.013304986361784763,-4.82102010405542,144,0.26954539358717355
+S&P 600,common,abn_vol_fwd,abn_wiki + abn_vol + ret + mom + rv_past4 + log_mcap,holdout (2024..2026),abn_wiki,0.005518447154295778,3.8259523150833457,149,0.26827144123675284
+S&P 600,common,abn_vol_fwd,abn_wiki + abn_vol + ret + mom + rv_past4 + log_mcap,holdout (2024..2026),abn_vol,0.16440637101363295,54.56856839144837,149,0.26827144123675284
+S&P 600,common,abn_vol_fwd,abn_wiki + abn_vol + ret + mom + rv_past4 + log_mcap,holdout (2024..2026),ret,-0.010273200308413978,-4.607456750316983,149,0.26827144123675284
+S&P 600,common,log_rv_fwd,abn_wiki + abn_vol,full,abn_wiki,0.0028997391417470756,1.1361819568935667,293,0.016917347374484113
+S&P 600,common,log_rv_fwd,abn_wiki + abn_vol,full,abn_vol,0.017258056752809312,5.068394332556058,293,0.016917347374484113
+S&P 600,common,log_rv_fwd,abn_wiki + abn_vol,pyun (2016-10..2023-12),abn_wiki,7.561503559401256e-05,0.02399656224494517,144,0.016259586431126162
+S&P 600,common,log_rv_fwd,abn_wiki + abn_vol,pyun (2016-10..2023-12),abn_vol,0.013451586492625851,3.0427032209478053,144,0.016259586431126162
+S&P 600,common,log_rv_fwd,abn_wiki + abn_vol,holdout (2024..2026),abn_wiki,0.005629093982592986,1.4528563986330523,149,0.01755303580296428
+S&P 600,common,log_rv_fwd,abn_wiki + abn_vol,holdout (2024..2026),abn_vol,0.020936793111644317,4.1360238783354175,149,0.01755303580296428
+S&P 600,common,log_rv_fwd,abn_wiki + abn_vol + log_rv + ret + mom + rv_past4 + log_mcap,full,abn_wiki,-0.003747296091626543,-2.5232451815634307,293,0.28006164141837425
+S&P 600,common,log_rv_fwd,abn_wiki + abn_vol + log_rv + ret + mom + rv_past4 + log_mcap,full,abn_vol,-0.044668278076149134,-15.362428884509512,293,0.28006164141837425
+S&P 600,common,log_rv_fwd,abn_wiki + abn_vol + log_rv + ret + mom + rv_past4 + log_mcap,full,ret,-0.01280795436528608,-4.535965803674145,293,0.28006164141837425
+S&P 600,common,log_rv_fwd,abn_wiki + abn_vol + log_rv + ret + mom + rv_past4 + log_mcap,pyun (2016-10..2023-12),abn_wiki,-0.003805228779963579,-1.7154165935468157,144,0.28358951444187663
+S&P 600,common,log_rv_fwd,abn_wiki + abn_vol + log_rv + ret + mom + rv_past4 + log_mcap,pyun (2016-10..2023-12),abn_vol,-0.043207401808638496,-12.469838510918658,144,0.28358951444187663
+S&P 600,common,log_rv_fwd,abn_wiki + abn_vol + log_rv + ret + mom + rv_past4 + log_mcap,pyun (2016-10..2023-12),ret,-0.016201304547418433,-4.11527004672669,144,0.28358951444187663
+S&P 600,common,log_rv_fwd,abn_wiki + abn_vol + log_rv + ret + mom + rv_past4 + log_mcap,holdout (2024..2026),abn_wiki,-0.0036913074532336997,-1.844852238465879,149,0.2766521533956605
+S&P 600,common,log_rv_fwd,abn_wiki + abn_vol + log_rv + ret + mom + rv_past4 + log_mcap,holdout (2024..2026),abn_vol,-0.04608013165011912,-9.93957700887454,149,0.2766521533956605
+S&P 600,common,log_rv_fwd,abn_wiki + abn_vol + log_rv + ret + mom + rv_past4 + log_mcap,holdout (2024..2026),ret,-0.009528474994634667,-2.459349669092322,149,0.2766521533956605
+S&P 400+600,common,ret_fwd,abn_wiki,full,abn_wiki,2.4234004389630988e-05,0.22047660792691626,586,0.004759129235038186
+S&P 400+600,common,ret_fwd,abn_wiki,pyun (2016-10..2023-12),abn_wiki,-0.0001175123883514127,-0.8465222008716646,378,0.005001291459121449
+S&P 400+600,common,ret_fwd,abn_wiki,holdout (2024..2026),abn_wiki,0.00031654173496884717,1.7668275429236826,149,0.002772631719511159
+S&P 400+600,common,ret_fwd,abn_vol,full,abn_vol,6.638139083983794e-05,0.4428140358225178,586,0.005789028633026374
+S&P 400+600,common,ret_fwd,abn_vol,pyun (2016-10..2023-12),abn_vol,2.524393324980269e-05,0.1258028475990857,378,0.006071240565088624
+S&P 400+600,common,ret_fwd,abn_vol,holdout (2024..2026),abn_vol,0.000251516157523175,0.958038272266801,149,0.004274709391170597
+S&P 400+600,common,ret_fwd,abn_wiki + abn_vol,full,abn_wiki,2.1799533331740603e-05,0.20808384510056757,586,0.010238915073999318
+S&P 400+600,common,ret_fwd,abn_wiki + abn_vol,full,abn_vol,6.374200508218401e-05,0.432359426408551,586,0.010238915073999318
+S&P 400+600,common,ret_fwd,abn_wiki + abn_vol,pyun (2016-10..2023-12),abn_wiki,-0.00011375210698192003,-0.8770893609316573,378,0.010758484849196047
+S&P 400+600,common,ret_fwd,abn_wiki + abn_vol,pyun (2016-10..2023-12),abn_vol,4.134292869784637e-05,0.2107295489318265,378,0.010758484849196047
+S&P 400+600,common,ret_fwd,abn_wiki + abn_vol,holdout (2024..2026),abn_wiki,0.00027641133959313026,1.5458895869377003,149,0.0068113195368952155
+S&P 400+600,common,ret_fwd,abn_wiki + abn_vol,holdout (2024..2026),abn_vol,0.00019326967512834302,0.7279863110613441,149,0.0068113195368952155
+S&P 400+600,common,ret_fwd,abn_wiki + abn_vol + ret + mom + rv_past4 + log_mcap,full,abn_wiki,-1.4983350056970156e-05,-0.14558486593232095,574,0.10168993639482107
+S&P 400+600,common,ret_fwd,abn_wiki + abn_vol + ret + mom + rv_past4 + log_mcap,full,abn_vol,0.00011970571385045358,0.9176351265548952,574,0.10168993639482107
+S&P 400+600,common,ret_fwd,abn_wiki + abn_vol + ret + mom + rv_past4 + log_mcap,full,ret,-0.000586058806117647,-1.7355579349032975,574,0.10168993639482107
+S&P 400+600,common,ret_fwd,abn_wiki + abn_vol + ret + mom + rv_past4 + log_mcap,pyun (2016-10..2023-12),abn_wiki,-9.856376413564778e-05,-0.7437656958449723,378,0.1071482383642087
+S&P 400+600,common,ret_fwd,abn_wiki + abn_vol + ret + mom + rv_past4 + log_mcap,pyun (2016-10..2023-12),abn_vol,0.0001360529254267526,0.820863874748242,378,0.1071482383642087
+S&P 400+600,common,ret_fwd,abn_wiki + abn_vol + ret + mom + rv_past4 + log_mcap,pyun (2016-10..2023-12),ret,-0.0010250309457215988,-2.1532269253975875,378,0.1071482383642087
+S&P 400+600,common,ret_fwd,abn_wiki + abn_vol + ret + mom + rv_past4 + log_mcap,holdout (2024..2026),abn_wiki,0.00022632344027476593,1.3142284724970306,149,0.07968152796075406
+S&P 400+600,common,ret_fwd,abn_wiki + abn_vol + ret + mom + rv_past4 + log_mcap,holdout (2024..2026),abn_vol,0.00014683307707804435,0.6091552800447451,149,0.07968152796075406
+S&P 400+600,common,ret_fwd,abn_wiki + abn_vol + ret + mom + rv_past4 + log_mcap,holdout (2024..2026),ret,7.727881646404172e-05,0.19699420328287656,149,0.07968152796075406
+S&P 400+600,common,abn_vol_fwd,abn_wiki + abn_vol,full,abn_wiki,0.0034392121357060958,4.58507093373604,586,0.2151050818220519
+S&P 400+600,common,abn_vol_fwd,abn_wiki + abn_vol,full,abn_vol,0.15014203456601857,98.75720625740391,586,0.2151050818220519
+S&P 400+600,common,abn_vol_fwd,abn_wiki + abn_vol,pyun (2016-10..2023-12),abn_wiki,0.003926906665952867,4.19150187764853,378,0.21071991918833916
+S&P 400+600,common,abn_vol_fwd,abn_wiki + abn_vol,pyun (2016-10..2023-12),abn_vol,0.14877327350882993,73.52296913041305,378,0.21071991918833916
+S&P 400+600,common,abn_vol_fwd,abn_wiki + abn_vol,holdout (2024..2026),abn_wiki,0.0033657098224663725,2.943367465397878,149,0.2242036395018222
+S&P 400+600,common,abn_vol_fwd,abn_wiki + abn_vol,holdout (2024..2026),abn_vol,0.15210050619216192,62.274878860670285,149,0.2242036395018222
+S&P 400+600,common,abn_vol_fwd,abn_wiki + abn_vol + ret + mom + rv_past4 + log_mcap,full,abn_wiki,0.003867286553635231,5.113305633944093,574,0.24011946447182336
+S&P 400+600,common,abn_vol_fwd,abn_wiki + abn_vol + ret + mom + rv_past4 + log_mcap,full,abn_vol,0.15176407912218698,100.55890396789597,574,0.24011946447182336
+S&P 400+600,common,abn_vol_fwd,abn_wiki + abn_vol + ret + mom + rv_past4 + log_mcap,full,ret,-0.013338432311139053,-9.937239185649917,574,0.24011946447182336
+S&P 400+600,common,abn_vol_fwd,abn_wiki + abn_vol + ret + mom + rv_past4 + log_mcap,pyun (2016-10..2023-12),abn_wiki,0.004073789351710534,4.324308180176222,378,0.23732639910581488
+S&P 400+600,common,abn_vol_fwd,abn_wiki + abn_vol + ret + mom + rv_past4 + log_mcap,pyun (2016-10..2023-12),abn_vol,0.1505552977958299,76.86121355981889,378,0.23732639910581488
+S&P 400+600,common,abn_vol_fwd,abn_wiki + abn_vol + ret + mom + rv_past4 + log_mcap,pyun (2016-10..2023-12),ret,-0.01363448163603597,-7.894454501665893,378,0.23732639910581488
+S&P 400+600,common,abn_vol_fwd,abn_wiki + abn_vol + ret + mom + rv_past4 + log_mcap,holdout (2024..2026),abn_wiki,0.00388198514094317,3.3734793954360742,149,0.24667073752571925
+S&P 400+600,common,abn_vol_fwd,abn_wiki + abn_vol + ret + mom + rv_past4 + log_mcap,holdout (2024..2026),abn_vol,0.15443357224274964,61.10404417408692,149,0.24667073752571925
+S&P 400+600,common,abn_vol_fwd,abn_wiki + abn_vol + ret + mom + rv_past4 + log_mcap,holdout (2024..2026),ret,-0.012286058326895284,-6.313730508529044,149,0.24667073752571925
+S&P 400+600,common,log_rv_fwd,abn_wiki + abn_vol,full,abn_wiki,0.0022663053995331307,1.1098575713239807,586,0.014004206000283083
+S&P 400+600,common,log_rv_fwd,abn_wiki + abn_vol,full,abn_vol,0.0113225016487806,5.119687274994577,586,0.014004206000283083
+S&P 400+600,common,log_rv_fwd,abn_wiki + abn_vol,pyun (2016-10..2023-12),abn_wiki,0.0015595435638905257,0.5596021107443488,378,0.014524717454671167
+S&P 400+600,common,log_rv_fwd,abn_wiki + abn_vol,pyun (2016-10..2023-12),abn_vol,0.010254250408252676,3.8377732744761826,378,0.014524717454671167
+S&P 400+600,common,log_rv_fwd,abn_wiki + abn_vol,holdout (2024..2026),abn_wiki,0.0047399522076896575,1.4958350812762788,149,0.01227827835543936
+S&P 400+600,common,log_rv_fwd,abn_wiki + abn_vol,holdout (2024..2026),abn_vol,0.01848073588676891,4.19913284291351,149,0.01227827835543936
+S&P 400+600,common,log_rv_fwd,abn_wiki + abn_vol + log_rv + ret + mom + rv_past4 + log_mcap,full,abn_wiki,-0.00260466199400891,-2.257826376946767,574,0.2829109240536187
+S&P 400+600,common,log_rv_fwd,abn_wiki + abn_vol + log_rv + ret + mom + rv_past4 + log_mcap,full,abn_vol,-0.04615083495299774,-22.342273685644543,574,0.2829109240536187
+S&P 400+600,common,log_rv_fwd,abn_wiki + abn_vol + log_rv + ret + mom + rv_past4 + log_mcap,full,ret,-0.019125169901892,-8.946777621841939,574,0.2829109240536187
+S&P 400+600,common,log_rv_fwd,abn_wiki + abn_vol + log_rv + ret + mom + rv_past4 + log_mcap,pyun (2016-10..2023-12),abn_wiki,-0.001861790719577032,-1.2288989474372036,378,0.2808649314012569
+S&P 400+600,common,log_rv_fwd,abn_wiki + abn_vol + log_rv + ret + mom + rv_past4 + log_mcap,pyun (2016-10..2023-12),abn_vol,-0.04508222839348169,-17.631679032722065,378,0.2808649314012569
+S&P 400+600,common,log_rv_fwd,abn_wiki + abn_vol + log_rv + ret + mom + rv_past4 + log_mcap,pyun (2016-10..2023-12),ret,-0.020721046121810104,-7.5844540383309536,378,0.2808649314012569
+S&P 400+600,common,log_rv_fwd,abn_wiki + abn_vol + log_rv + ret + mom + rv_past4 + log_mcap,holdout (2024..2026),abn_wiki,-0.004074822730041955,-2.4122505544113877,149,0.2794107167242175
+S&P 400+600,common,log_rv_fwd,abn_wiki + abn_vol + log_rv + ret + mom + rv_past4 + log_mcap,holdout (2024..2026),abn_vol,-0.047737452324134594,-11.548027990831041,149,0.2794107167242175
+S&P 400+600,common,log_rv_fwd,abn_wiki + abn_vol + log_rv + ret + mom + rv_past4 + log_mcap,holdout (2024..2026),ret,-0.011693863909311791,-3.302578266638041,149,0.2794107167242175

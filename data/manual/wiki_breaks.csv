@@ -1,0 +1,8 @@
+# Periods where an article's view series is not comparable over time. abn_wiki is set to missing
+# for weeks in [start, end + 8 weeks) so neither the break nor the contaminated baseline is used.
+# Found with the level-shift scan in the panel notes (26-week median before/after ratio > 8x).
+page,start,end,reason
+Meta Platforms,2019-11-22,2020-02-28,company article split from 'Facebook' (views jump ~70x)
+"Netflix, Inc.",2023-05-26,2023-08-25,company article split from 'Netflix' (~60x)
+EQT Corporation,2023-03-10,2023-06-09,'EQT' became a disambiguation page (~24x)
+"F5, Inc.",2018-08-01,2022-12-31,automated traffic plateau at ~100x normal on 'F5 Networks'

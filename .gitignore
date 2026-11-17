@@ -1,0 +1,20 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Data (re-downloadable); keep manual overrides under version control
+data/*
+!data/manual/
+
+# Personal contact sent in the Wikimedia User-Agent
+.wikicontact
+
+# Personal contact sent in the SEC EDGAR User-Agent
+.seccontact
