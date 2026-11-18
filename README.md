@@ -1,112 +1,233 @@
-# wikiattention
+# Wikipedia attention, trading and risk forecasting
 
-Does investor attention, measured by **Wikipedia page views** or **abnormal trading volume**, predict
-next-week returns, volume and volatility of S&P 500 stocks, and of mid and small caps (S&P 400 / 600)?
-And does Wikipedia add anything beyond volume? (Google searches were planned as a third measure but dropped; see limitations.)
+**Does public attention to a company, measured by visits to its Wikipedia article, help predict
+its stock's returns, trading volume, volatility or risk of large losses?**
 
-Builds on Moat et al. (2013, *Sci. Rep.* 3:1801) and Pyun (2024, SSRN 5172055); see the plan below.
+This project tests that question on S&P 500, S&P 400 (mid cap) and S&P 600 (small cap) stocks
+from 2015 to 2026, using only free data. It approaches it from two sides:
 
-## Setup
+- **Trading:** can attention be turned into a profitable strategy?
+- **Risk management:** does attention make volatility, Value-at-Risk (VaR) and Expected Shortfall
+  (ES) forecasts more accurate?
+
+Wikipedia is always compared with **abnormal trading volume**, the classic attention measure, and
+controlled for **company news** (SEC 8-K filings). The years 2024–2026 are kept as an
+out-of-sample **holdout**.
+
+📄 **[Draft paper](reports/writeup_risk.md)** · 📘 **[Full methodology guide](docs/methodology.md)** ·
+📊 **[All result tables](reports/risk_v6.md)**
+
+---
+
+## Key findings
+
+1. **Attention predicts trading volume, not returns.** Abnormal Wikipedia views predict next
+   week's trading volume in every universe and in the holdout. They do not robustly predict
+   returns, and the best gross strategy (+5.8% a year in mid and small caps) turns into about
+   −9.5% a year after realistic trading costs.
+2. **Volume improves volatility forecasts; Wikipedia adds little beyond it.** A HAR model with
+   abnormal volume beats the plain model for 80–93% of stocks (Diebold-Mariano t up to −7).
+   Adding Wikipedia on top changes forecast error by less than ±1% on average.
+3. **Volume-based VaR is well calibrated; plain historical simulation is not.** HAR-based VaR via
+   filtered historical simulation passes the coverage backtests for most stocks. Plain historical
+   simulation fails the conditional-coverage test for 39–69% of stocks.
+4. **Risk leads attention more than attention leads risk.** In a weekly panel VAR, high volatility
+   predicts later Wikipedia attention, and attention predicts later trading volume. Attention does
+   not predict volatility or returns. Most of the link is same-week co-movement around the same
+   events.
+5. **A possible niche:** in the 2024–26 holdout, Wikipedia slightly improves 1% VaR forecasts
+   (about 0.2%, t ≈ −3.5). This was absent in 2018–23, so it is a hypothesis, not a finding.
+
+**In one sentence:** public attention is real, but it shows up mainly in trading volume, which markets
+and risk models already use, so free Wikipedia data neither makes money nor substantially improves
+risk forecasts.
+
+---
+
+## Results in pictures
+
+### Volatility forecasts: volume helps, Wikipedia does not
+
+![QLIKE change from adding volume to HAR, and Wikipedia on top of volume](reports/fig_vol_dm.png)
+
+Out-of-sample change in forecast loss (QLIKE). Bars below zero mean the richer model is better;
+labels are Diebold-Mariano t-statistics. Top row: adding abnormal volume to HAR. Bottom row: adding
+Wikipedia views on top of volume. "Excl. jump days" removes the 0.2–0.3% of days with extreme moves
+(earnings crashes, takeovers).
+
+### VaR backtests: volatility-scaled models vs plain historical simulation
+
+![Share of stocks failing the conditional-coverage backtest at 1% VaR](reports/fig_var_backtest.png)
+
+Share of stocks whose 1% VaR fails Christoffersen's conditional-coverage test, 2018–2026. A correct
+model would fail for about 5% of stocks by chance. Historical simulation's breaches cluster after
+volatility jumps.
+
+### Who leads whom: impulse responses from the panel VAR
+
+![Impulse responses of volume and volatility to a Wikipedia shock](reports/fig_irf.png)
+
+Response to a one-standard-deviation surprise in Wikipedia attention, with 90% bootstrap bands.
+With attention ordered first, it raises volume for several weeks. With attention ordered last (no
+same-week credit), the lagged effect is small, so most of the link happens within the same week.
+Volatility responds only in the same week.
+
+---
+
+## Main numbers
+
+**Volatility forecasting** (out of sample, 2018–2026, 1.88 million stock-days, 1,286 stocks).
+Average QLIKE, lower is better:
+
+| Universe | HAR | HAR + volume | HAR + volume + Wikipedia | GARCH | GARCH + volume | GARCH + volume + Wikipedia |
+|---|---|---|---|---|---|---|
+| S&P 500 | 0.460 | **0.447** | **0.447** | 0.525 | 0.546 | 0.547 |
+| S&P 400+600 | 0.485 | **0.475** | 0.479 | 0.550 | 0.559 | 0.559 |
+
+**1% VaR backtests** (2018–2026), share of stocks rejected at 5%:
+
+| Model | S&P 500 breach rate | Kupiec | Cond. coverage | S&P 400+600 breach rate | Kupiec | Cond. coverage |
+|---|---|---|---|---|---|---|
+| HAR + volume | 1.3% | 8.4% | 13.3% | 1.2% | 5.9% | 10.9% |
+| GARCH + volume | 1.3% | 11.5% | 19.9% | 1.2% | 10.4% | 15.7% |
+| Historical simulation | 1.5% | 39.6% | 68.6% | 1.3% | 19.9% | 39.2% |
+
+**Panel Granger tests** (weekly, stock and week effects removed, two-way clustered p-values,
+S&P 500 / S&P 400+600):
+
+| Direction | p-value | Meaning |
+|---|---|---|
+| Wikipedia → volume | < 0.001 / < 0.001 | Attention leads trading |
+| Wikipedia → volatility | 0.07 / 0.67 | No effect |
+| Wikipedia → return | 0.24 / 0.19 | No effect |
+| Volatility → Wikipedia | < 0.001 / < 0.001 | Turbulence draws readers |
+
+---
+
+## What was done
+
+The project ran in four phases. Each is explained in detail in the
+[methodology guide](docs/methodology.md).
+
+| Phase | Question | Methods |
+|---|---|---|
+| 1. Data | Build a clean, point-in-time dataset from free sources | Index membership reconstruction, ticker-to-article mapping, redirect-aware page views, bot and break filtering, 8-K news timing |
+| 2. Returns | Does attention predict returns? | Long-short portfolio sorts, factor alphas (FF5 + momentum + reversal), Fama-MacBeth regressions, interactions, double sorts, news split, Moat et al. (2013) market timing |
+| 3. Profitability | Can it be made to pay? | Trading-cost model (spread + square-root impact), out-of-sample volume forecasts, earnings announcement premium, post-earnings drift |
+| 4. Risk | Does attention improve risk forecasts? | HAR and GARCH-X volatility models, QLIKE and Diebold-Mariano tests, VaR/ES by filtered historical simulation, Kupiec / Christoffersen / McNeil-Frey backtests, tick and FZ0 scoring, two-way fixed effects, panel VAR with Granger tests and impulse responses |
+
+**Safeguards:** strict timing so no information is used before it was available, point-in-time
+index membership, a 2024–26 holdout, results checked across universes, periods and loss functions,
+share-of-stocks statistics so a few stocks can't drive results, Newey-West and two-way clustered
+standard errors, and 49 unit tests.
+
+---
+
+## Data
+
+| Component | Source | Notes |
+|---|---|---|
+| Index membership | S&P 500: [fja05680/sp500](https://github.com/fja05680/sp500); S&P 400/600: monthly revisions of Wikipedia list pages | Point in time; S&P 600 from 2021-03 |
+| Ticker → article | Links on the list pages, resolved through redirects and page moves | Manual overrides in `data/manual/mapping_overrides.csv` |
+| Page views | Wikimedia REST API, `agent=user`, article plus all redirects | Known breaks and bot episodes in `data/manual/wiki_breaks.csv` |
+| Prices and volume | Yahoo Finance via `yfinance` | Old tickers resolved to current symbols |
+| Factors | Ken French data library | FF5, momentum, short-term reversal |
+| News | SEC EDGAR 8-K filings | Item 2.02 = earnings; after-close filings dated the next day |
+
+Final datasets: 548,466 stock-weeks (weekly panel) and 3.87 million stock-days (daily volatility data).
+
+---
+
+## Reproducing the results
+
+Requires Python 3.12 and [uv](https://docs.astral.sh/uv/).
 
 ```bash
 uv sync
 ```
 
-Optionally tell Wikimedia how to reach you (recommended by their API policy):
+Wikimedia and SEC EDGAR ask clients to identify themselves. Put an email address or URL in a
+git-ignored `.wikicontact` file in the project root (or set `WIKI_CONTACT`). For SEC requests it is
+read from `SEC_CONTACT`, a git-ignored `.seccontact`, or else `.wikicontact`.
+
+Run the steps in order (`all` runs everything; the downloads take several hours the first time and
+are cached afterwards):
 
 ```bash
-export WIKI_CONTACT="https://github.com/<you>"   # PowerShell: $env:WIKI_CONTACT="..."
-```
-
-## Data pipeline
-
-```bash
-uv run python -m wikiattention universe    # point-in-time membership: S&P 500 (fja05680/sp500), S&P 400/600 (list-page revisions)
-uv run python -m wikiattention mapping     # ticker -> Wikipedia article, from monthly revisions of each list page
+uv run python -m wikiattention universe    # point-in-time membership: S&P 500, 400, 600
+uv run python -m wikiattention mapping     # ticker -> Wikipedia article
 uv run python -m wikiattention pageviews   # daily views per article incl. redirects (incremental)
-uv run python -m wikiattention prices      # daily OHLCV from Yahoo, old tickers resolved to current symbols
-uv run python -m wikiattention factors     # daily Fama-French 5 + momentum + short-term reversal
+uv run python -m wikiattention prices      # daily OHLCV from Yahoo
+uv run python -m wikiattention factors     # Fama-French 5 + momentum + short-term reversal
 uv run python -m wikiattention shares      # current shares outstanding (approximate size)
-uv run python -m wikiattention edgar       # SEC 8-K filings per company (news control; item 2.02 = earnings)
-uv run python -m wikiattention liquidity   # weekly dollar volume / volatility for the trading-cost model
-uv run python -m wikiattention panel       # weekly stock panel + weekly market/factor returns
-uv run python -m wikiattention earnings    # earnings events (8-K item 2.02) with announcement returns and attention
-uv run python -m wikiattention volatility  # daily variance proxy, rolling HAR and GARCH(-X) forecasts with/without attention, VaR/ES by filtered historical simulation
-uv run python -m wikiattention risk        # volatility DM tests + VaR/ES backtests (Kupiec, Christoffersen, McNeil-Frey),
-                                           # two-way FE panel regressions, panel VAR (Granger, IRFs) -> reports/risk_v6.md
-uv run python -m wikiattention charts      # figures for reports/writeup_risk.md
+uv run python -m wikiattention edgar       # SEC 8-K filings (news control)
+uv run python -m wikiattention liquidity   # weekly liquidity measures for the trading-cost model
+uv run python -m wikiattention panel       # weekly stock panel + market/factor returns
+uv run python -m wikiattention earnings    # earnings events with announcement returns and attention
+uv run python -m wikiattention analysis    # return-side tests -> reports/results_v5.md
+uv run python -m wikiattention volatility  # HAR / GARCH-X forecasts and VaR/ES (tens of minutes)
+uv run python -m wikiattention risk        # risk-side tests -> reports/risk_v6.md
+uv run python -m wikiattention charts      # figures -> reports/fig_*.png
+uv run pytest                              # 49 unit tests
 ```
 
-### Weekly panel (`data/processed/panel_weekly.parquet`)
+Downloaded and processed data go to `data/` (git-ignored, all re-creatable). Hand-curated files in
+`data/manual/` are version-controlled.
 
-One row per company article per Friday `week` (the trade date), for members of the S&P 500, 400
-or 600 that week; `sp_index` says which (a company in two indexes in one week keeps the larger).
+---
 
-| Column | Meaning |
+## Repository guide
+
+| Path | Contents |
 |---|---|
-| `views`, `abn_wiki` | Wikipedia views Fri..Thu before the trade date; abnormal = log(1+x) - median of previous 8 weeks |
-| `volume`, `dollar_vol`, `abn_vol` | Share volume over the same Fri..Thu window; abnormal as above |
-| `ret`, `rv` | Return / realized volatility of the week ending at the trade date (known at trade time) |
-| `mom`, `rv_past4`, `log_mcap` | Controls: weeks t-52..t-5 return, 4-week realized vol, approx. log market cap |
-| `n_8k`, `earn_8k`, `other_8k` | 8-K filings in the same Fri..Thu window (all / earnings item 2.02 / other); after-close filings count from the next day |
-| `ret_fwd`, `rv_fwd`, `abn_vol_fwd` | Next week's return, realized vol and abnormal volume (outcomes) |
+| `src/wikiattention/universe.py`, `mapping.py`, `wiki.py`, `prices.py`, `factors.py`, `edgar.py` | Data collection |
+| `src/wikiattention/panel.py` | Weekly panel and attention measures |
+| `src/wikiattention/analysis.py` | Return-side tests (sorts, Fama-MacBeth, news, Moat) |
+| `src/wikiattention/liquidity.py`, `earnings.py` | Trading-cost model and earnings strategies |
+| `src/wikiattention/volatility.py` | Variance proxy, HAR and GARCH-X forecasts, Diebold-Mariano evaluation |
+| `src/wikiattention/risk.py` | VaR/ES, backtests, scoring functions |
+| `src/wikiattention/panel_models.py` | Two-way fixed effects, panel VAR, Granger tests, impulse responses |
+| `src/wikiattention/charts.py` | Figures |
+| `reports/writeup_risk.md` | Draft paper |
+| `reports/risk_v6.md` | Full risk-side tables (+ CSVs) |
+| `reports/results_v1.md` … `results_v5.md` | Return-side results, in the order they were produced |
+| `docs/methodology.md` | Plain-language explanation of every method |
+| `tests/` | Unit tests |
 
-`abn_wiki` is missing when the baseline is below ~10 views/day (new articles) and around the breaks
-listed in `data/manual/wiki_breaks.csv` (article splits such as Facebook -> Meta Platforms, and F5's
-bot plateau). `market_weekly.parquet` holds SPY and compounded factor returns on the same weeks.
+---
 
-Wikimedia throttles clients without contact details: put an email or URL in a git-ignored
-`.wikicontact` file in the project root (or set `WIKI_CONTACT`). SEC EDGAR requires a contact in the
-User-Agent too: it is read from `SEC_CONTACT`, a git-ignored `.seccontact`, or else `.wikicontact`.
+## Limitations
 
-Outputs (git-ignored, all re-creatable):
+- **No intraday data:** daily volatility is measured from the daily range plus the overnight gap,
+  which is noisier than intraday realised variance.
+- **Survivorship bias:** Yahoo has no history for most delisted firms. About 77% of 2015 S&P 500
+  members have prices, rising to about 99% by 2026.
+- **S&P 400/600 membership** is rebuilt from Wikipedia list pages at monthly precision; the S&P 600
+  sample starts in 2021-03.
+- **Bot traffic** is filtered with `agent=user` and a list of known episodes, but shorter bursts
+  remain (analyses winsorize or cap attention).
+- **Size** uses current share counts.
+- **Yahoo's adjusted prices** are occasionally wrong around spin-offs; returns fall back to
+  unadjusted prices when the two differ by more than 2 percentage points. One residual error remains
+  (KDP 2018-01-29).
+- **Google Trends was dropped:** the unofficial `pytrends` client was blocked after about 23 of 1,600
+  requests. `google.py` is kept in case access improves.
 
-| File | Contents |
-|---|---|
-| `data/processed/sp500_intervals.parquet` | ticker, start, end of each membership spell |
-| `data/processed/ticker_page_map.parquet` | ticker spell -> canonical article, source, agreement |
-| `data/raw/title_views.parquet` | daily views per exact title (article and each redirect) |
-| `data/processed/page_views.parquet` | daily views per article (sum over article + redirects) |
+---
 
-`data/manual/mapping_overrides.csv` (`ticker,title`) fixes any mapping by hand and is version-controlled.
+## References
 
-## Design choices
+The main papers this project builds on and the methods it uses:
 
-- **Ticker -> page**: taken from what Wikipedia editors linked on *List of S&P 500 companies* each
-  month since 2015, then resolved to today's article title. The most recent link during the
-  ticker's membership wins; disagreements are kept in `alternatives` for review.
-- **Renames**: views via redirects (including former titles after page moves) are summed, so e.g.
-  `Facebook, Inc.` -> `Meta Platforms` is one continuous series. Per-title series are kept for audits.
-- **Bots**: `agent=user` excludes known spiders and (since 2020) automated traffic.
+- Moat, H. S. et al. (2013). Quantifying Wikipedia usage patterns before stock market moves. *Scientific Reports* 3:1801.
+- Pyun, S. (2024). SSRN working paper 5172055.
+- Da, Z., Engelberg, J. & Gao, P. (2011). In search of attention. *Journal of Finance*.
+- Corsi, F. (2009). A simple approximate long-memory model of realized volatility. *Journal of Financial Econometrics*.
+- Patton, A. (2011). Volatility forecast comparison using imperfect volatility proxies. *Journal of Econometrics*.
+- Diebold, F. X. & Mariano, R. (1995). Comparing predictive accuracy. *Journal of Business & Economic Statistics*.
+- Barone-Adesi, G., Giannopoulos, K. & Vosper, L. (1999). VaR without correlations for portfolios of derivative securities. *Journal of Futures Markets*.
+- Kupiec, P. (1995); Christoffersen, P. (1998); McNeil, A. & Frey, R. (2000): VaR and ES backtests.
+- Patton, A., Ziegel, J. & Chen, R. (2019). Dynamic semiparametric models for expected shortfall (and value-at-risk). *Journal of Econometrics*.
+- Cameron, A. C., Gelbach, J. & Miller, D. (2011). Robust inference with multiway clustering. *Journal of Business & Economic Statistics*.
 
-## Plan
-
-1. Data: membership, mapping, pageviews, prices/volume (yfinance), Fama-French factors.
-   (Google Trends dropped, see limitations.)
-2. Signals: abnormal log attention = log(week) - median log(previous 8 weeks), lagged; for Wikipedia
-   and volume.
-3. Tests: Pyun-style weekly long-short sorts with factor alphas (incl. short-term reversal);
-   Fama-MacBeth horse race of the three measures; attention -> next-week volume and volatility;
-   Moat-style aggregate-views market timing on SPY. Holdout 2024-2026.
-
-## Known limitations
-
-- Yahoo keeps no history for delisted/acquired firms: ~77% of 2015 members have prices, rising to
-  ~99% by 2026 (survivorship bias, strongest early in the sample). Old tickers are matched to current
-  symbols via the article mapping (FB -> META etc.) only when the history covers >= 90% of the spell.
-- Yahoo's adjusted prices are occasionally wrong around spin-offs; `prices.daily_returns` falls back to
-  the unadjusted return when the two differ by > 2 pp (this also drops special dividends > 2%).
-- Bot traffic: `agent=user` misses some automated traffic (e.g. F5, Inc. 2018-08..2022-08 at ~100x
-  normal levels; excluded via `wiki_breaks.csv`). Shorter bursts (e.g. Diamondback, Ventas in 2024Q3)
-  remain; analyses winsorize `abn_wiki`. A desktop/mobile split would detect bots systematically.
-- Overall Wikipedia traffic declines after 2021; aggregate (market-timing) signals must be detrended.
-- Size uses current share counts.
-- S&P 400/600 membership is rebuilt from the constituents table of the first revision of each month
-  of *List of S&P 400 companies* / *List of S&P 600 companies*: one-month precision, only as accurate
-  as editors kept the lists. Snapshots listing < 90% or > 110% of the expected count are dropped;
-  one-month absences are bridged. The S&P 600 page (created 2018-08) listed ~990 companies until
-  2021-02, so the S&P 600 sample starts 2021-03.
-- **Google Trends was dropped** (2026-11-16): the unofficial `pytrends` client was throttled after
-  ~23 of ~1,600 requests and stayed blocked for over an hour. `google.py` is kept (cached, resumable,
-  saves after every request) in case access improves, e.g. via Google's official Trends API; the
-  panel and analysis run without it (`abn_google` is empty).
+The full reference list is in the [draft paper](reports/writeup_risk.md).
