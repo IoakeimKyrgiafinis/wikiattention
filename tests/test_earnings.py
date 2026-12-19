@@ -10,10 +10,10 @@ def test_load_events_after_close_and_dedup():
         "form": ["8-K", "8-K", "8-K", "8-K"],
         "items": ["2.02,9.01", "2.02", "7.01", "2.02"],
         "filingDate": ["2024-01-25", "2024-02-05", "2024-03-01", "2024-01-26"],
-        "acceptanceDateTime": ["2024-01-25T16:05:00.000Z",   # after close -> 01-26
-                               "2024-02-05T08:00:00.000Z",   # within 30 days -> dropped
-                               "2024-03-01T08:00:00.000Z",   # not earnings
-                               "2024-01-26T07:00:00.000Z"],
+        "acceptanceDateTime": ["2024-01-25T21:05:00.000Z",   # 16:05 NY, after close -> 01-26
+                               "2024-02-05T13:00:00.000Z",   # within 30 days -> dropped
+                               "2024-03-01T13:00:00.000Z",   # not earnings
+                               "2024-01-26T12:00:00.000Z"],  # 07:00 NY pre-open -> 01-26
     })
     ev = load_events(f)
     assert list(zip(ev["symbol"], ev["date"].dt.strftime("%Y-%m-%d"))) == [("A", "2024-01-26"), ("B", "2024-01-26")]

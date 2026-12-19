@@ -779,303 +779,303 @@ A stock-week is a *news week* if the company filed an 8-K in the same Fri..Thu w
 
 | universe    |   decile |   abn_vol |   abn_wiki |
 |:------------|---------:|----------:|-----------:|
-| S&P 400     |        1 |      11.2 |       15.9 |
-| S&P 400     |        2 |      11.8 |       16.1 |
+| S&P 400     |        1 |      11.1 |       15.9 |
+| S&P 400     |        2 |      11.8 |       16.2 |
 | S&P 400     |        3 |      12.4 |       16.6 |
 | S&P 400     |        4 |      13.5 |       17.4 |
-| S&P 400     |        5 |      14.5 |       18.6 |
-| S&P 400     |        6 |      16.4 |       18.5 |
+| S&P 400     |        5 |      14.4 |       18.4 |
+| S&P 400     |        6 |      16.5 |       18.4 |
 | S&P 400     |        7 |      19.0 |       19.6 |
 | S&P 400     |        8 |      22.5 |       20.5 |
-| S&P 400     |        9 |      27.9 |       22.4 |
+| S&P 400     |        9 |      27.8 |       22.3 |
 | S&P 400     |       10 |      42.4 |       26.6 |
 | S&P 400+600 |        1 |      10.8 |       15.4 |
 | S&P 400+600 |        2 |      11.4 |       15.9 |
 | S&P 400+600 |        3 |      12.4 |       16.4 |
-| S&P 400+600 |        4 |      13.2 |       17.1 |
-| S&P 400+600 |        5 |      14.4 |       18.1 |
+| S&P 400+600 |        4 |      13.1 |       17.1 |
+| S&P 400+600 |        5 |      14.4 |       18.0 |
 | S&P 400+600 |        6 |      16.1 |       18.1 |
-| S&P 400+600 |        7 |      18.5 |       19.2 |
+| S&P 400+600 |        7 |      18.5 |       19.3 |
 | S&P 400+600 |        8 |      22.2 |       20.4 |
-| S&P 400+600 |        9 |      27.5 |       22.1 |
-| S&P 400+600 |       10 |      41.8 |       26.5 |
+| S&P 400+600 |        9 |      27.5 |       22.0 |
+| S&P 400+600 |       10 |      41.9 |       26.6 |
 | S&P 500     |        1 |      13.7 |       18.0 |
 | S&P 500     |        2 |      14.7 |       18.4 |
-| S&P 500     |        3 |      15.3 |       18.7 |
-| S&P 500     |        4 |      16.5 |       19.2 |
+| S&P 500     |        3 |      15.2 |       18.7 |
+| S&P 500     |        4 |      16.4 |       19.3 |
 | S&P 500     |        5 |      17.8 |       20.4 |
 | S&P 500     |        6 |      19.1 |       21.7 |
-| S&P 500     |        7 |      21.9 |       22.4 |
-| S&P 500     |        8 |      24.9 |       24.1 |
-| S&P 500     |        9 |      30.5 |       26.0 |
-| S&P 500     |       10 |      45.2 |       30.7 |
-| S&P 600     |        1 |      10.1 |       14.7 |
+| S&P 500     |        7 |      21.9 |       22.3 |
+| S&P 500     |        8 |      24.8 |       24.1 |
+| S&P 500     |        9 |      30.6 |       25.9 |
+| S&P 500     |       10 |      45.3 |       30.7 |
+| S&P 600     |        1 |      10.1 |       14.6 |
 | S&P 600     |        2 |      10.9 |       15.3 |
-| S&P 600     |        3 |      12.0 |       16.5 |
+| S&P 600     |        3 |      12.0 |       16.4 |
 | S&P 600     |        4 |      12.5 |       16.3 |
-| S&P 600     |        5 |      14.0 |       17.2 |
-| S&P 600     |        6 |      15.9 |       17.4 |
+| S&P 600     |        5 |      13.9 |       17.2 |
+| S&P 600     |        6 |      15.8 |       17.4 |
 | S&P 600     |        7 |      17.6 |       18.5 |
-| S&P 600     |        8 |      22.2 |       19.9 |
-| S&P 600     |        9 |      26.7 |       21.4 |
-| S&P 600     |       10 |      40.3 |       26.3 |
+| S&P 600     |        8 |      22.2 |       20.0 |
+| S&P 600     |        9 |      26.8 |       21.4 |
+| S&P 600     |       10 |      40.4 |       26.4 |
 
 Fama-MacBeth within each sample (same specification as 2b; `ret_fwd` coefficients in bp per SD, `abn_vol_fwd` in log points). Noise-trading theory predicts a negative `abn_wiki` slope and strong reversal in no-news weeks, and continuation (`ret x abn_wiki` > 0) in news weeks.
 
 | universe    | sample                        | y           | period                  | var            |   coef |      t |   weeks |
 |:------------|:------------------------------|:------------|:------------------------|:---------------|-------:|-------:|--------:|
-| S&P 500     | news week (8-K filed)         | ret_fwd     | full                    | ret            |  -1.09 |  -0.30 |     565 |
-| S&P 500     | news week (8-K filed)         | ret_fwd     | full                    | abn_wiki       |   2.98 |   1.54 |     565 |
-| S&P 500     | news week (8-K filed)         | ret_fwd     | full                    | abn_vol        |   0.73 |   0.32 |     565 |
-| S&P 500     | news week (8-K filed)         | ret_fwd     | full                    | ret x abn_wiki |  -1.74 |  -0.94 |     565 |
-| S&P 500     | news week (8-K filed)         | ret_fwd     | pyun (2016-10..2023-12) | ret            |  -1.83 |  -0.37 |     372 |
-| S&P 500     | news week (8-K filed)         | ret_fwd     | pyun (2016-10..2023-12) | abn_wiki       |   1.81 |   0.86 |     372 |
-| S&P 500     | news week (8-K filed)         | ret_fwd     | pyun (2016-10..2023-12) | abn_vol        |   1.87 |   0.78 |     372 |
-| S&P 500     | news week (8-K filed)         | ret_fwd     | pyun (2016-10..2023-12) | ret x abn_wiki |  -0.79 |  -0.33 |     372 |
-| S&P 500     | news week (8-K filed)         | ret_fwd     | holdout (2024..2026)    | ret            |  -4.75 |  -0.83 |     147 |
-| S&P 500     | news week (8-K filed)         | ret_fwd     | holdout (2024..2026)    | abn_wiki       |   8.94 |   1.96 |     147 |
-| S&P 500     | news week (8-K filed)         | ret_fwd     | holdout (2024..2026)    | abn_vol        |  -3.55 |  -0.58 |     147 |
-| S&P 500     | news week (8-K filed)         | ret_fwd     | holdout (2024..2026)    | ret x abn_wiki |  -2.06 |  -0.61 |     147 |
-| S&P 500     | news week (8-K filed)         | abn_vol_fwd | full                    | ret            |  -0.02 | -14.45 |     565 |
-| S&P 500     | news week (8-K filed)         | abn_vol_fwd | full                    | abn_wiki       |   0.00 |   1.76 |     565 |
-| S&P 500     | news week (8-K filed)         | abn_vol_fwd | full                    | abn_vol        |   0.14 |  56.87 |     565 |
-| S&P 500     | news week (8-K filed)         | abn_vol_fwd | pyun (2016-10..2023-12) | ret            |  -0.03 | -11.46 |     372 |
-| S&P 500     | news week (8-K filed)         | abn_vol_fwd | pyun (2016-10..2023-12) | abn_wiki       |   0.00 |   0.75 |     372 |
-| S&P 500     | news week (8-K filed)         | abn_vol_fwd | pyun (2016-10..2023-12) | abn_vol        |   0.14 |  45.68 |     372 |
-| S&P 500     | news week (8-K filed)         | abn_vol_fwd | holdout (2024..2026)    | ret            |  -0.02 |  -7.35 |     147 |
-| S&P 500     | news week (8-K filed)         | abn_vol_fwd | holdout (2024..2026)    | abn_wiki       |   0.01 |   2.47 |     147 |
-| S&P 500     | news week (8-K filed)         | abn_vol_fwd | holdout (2024..2026)    | abn_vol        |   0.15 |  29.20 |     147 |
-| S&P 500     | earnings week (8-K item 2.02) | ret_fwd     | full                    | ret            |   5.44 |   1.17 |     195 |
-| S&P 500     | earnings week (8-K item 2.02) | ret_fwd     | full                    | abn_wiki       |   1.66 |   0.49 |     195 |
-| S&P 500     | earnings week (8-K item 2.02) | ret_fwd     | full                    | abn_vol        |  -7.94 |  -1.91 |     195 |
-| S&P 500     | earnings week (8-K item 2.02) | ret_fwd     | full                    | ret x abn_wiki |  -5.27 |  -1.39 |     195 |
-| S&P 500     | earnings week (8-K item 2.02) | ret_fwd     | pyun (2016-10..2023-12) | ret            |   7.80 |   1.49 |     129 |
-| S&P 500     | earnings week (8-K item 2.02) | ret_fwd     | pyun (2016-10..2023-12) | abn_wiki       |   7.04 |   1.68 |     129 |
-| S&P 500     | earnings week (8-K item 2.02) | ret_fwd     | pyun (2016-10..2023-12) | abn_vol        | -11.97 |  -2.34 |     129 |
-| S&P 500     | earnings week (8-K item 2.02) | ret_fwd     | pyun (2016-10..2023-12) | ret x abn_wiki |  -4.34 |  -0.95 |     129 |
-| S&P 500     | earnings week (8-K item 2.02) | ret_fwd     | holdout (2024..2026)    | ret            |  -0.17 |  -0.02 |      53 |
-| S&P 500     | earnings week (8-K item 2.02) | ret_fwd     | holdout (2024..2026)    | abn_wiki       |  -9.51 |  -2.34 |      53 |
-| S&P 500     | earnings week (8-K item 2.02) | ret_fwd     | holdout (2024..2026)    | abn_vol        |  -0.12 |  -0.01 |      53 |
-| S&P 500     | earnings week (8-K item 2.02) | ret_fwd     | holdout (2024..2026)    | ret x abn_wiki |  -3.67 |  -0.47 |      53 |
-| S&P 500     | earnings week (8-K item 2.02) | abn_vol_fwd | full                    | ret            |  -0.03 | -11.17 |     195 |
-| S&P 500     | earnings week (8-K item 2.02) | abn_vol_fwd | full                    | abn_wiki       |   0.00 |   0.72 |     195 |
-| S&P 500     | earnings week (8-K item 2.02) | abn_vol_fwd | full                    | abn_vol        |   0.12 |  35.46 |     195 |
-| S&P 500     | earnings week (8-K item 2.02) | abn_vol_fwd | pyun (2016-10..2023-12) | ret            |  -0.03 |  -9.18 |     129 |
-| S&P 500     | earnings week (8-K item 2.02) | abn_vol_fwd | pyun (2016-10..2023-12) | abn_wiki       |  -0.00 |  -0.22 |     129 |
-| S&P 500     | earnings week (8-K item 2.02) | abn_vol_fwd | pyun (2016-10..2023-12) | abn_vol        |   0.12 |  27.48 |     129 |
-| S&P 500     | earnings week (8-K item 2.02) | abn_vol_fwd | holdout (2024..2026)    | ret            |  -0.03 |  -5.89 |      53 |
-| S&P 500     | earnings week (8-K item 2.02) | abn_vol_fwd | holdout (2024..2026)    | abn_wiki       |   0.01 |   1.23 |      53 |
-| S&P 500     | earnings week (8-K item 2.02) | abn_vol_fwd | holdout (2024..2026)    | abn_vol        |   0.13 |  19.74 |      53 |
-| S&P 500     | no-news week                  | ret_fwd     | full                    | ret            |  -4.93 |  -1.58 |     574 |
-| S&P 500     | no-news week                  | ret_fwd     | full                    | abn_wiki       |   1.86 |   1.73 |     574 |
-| S&P 500     | no-news week                  | ret_fwd     | full                    | abn_vol        |  -0.87 |  -0.75 |     574 |
-| S&P 500     | no-news week                  | ret_fwd     | full                    | ret x abn_wiki |   0.25 |   0.29 |     574 |
-| S&P 500     | no-news week                  | ret_fwd     | pyun (2016-10..2023-12) | ret            |  -8.38 |  -1.96 |     378 |
-| S&P 500     | no-news week                  | ret_fwd     | pyun (2016-10..2023-12) | abn_wiki       |   2.87 |   2.20 |     378 |
-| S&P 500     | no-news week                  | ret_fwd     | pyun (2016-10..2023-12) | abn_vol        |  -0.94 |  -0.73 |     378 |
-| S&P 500     | no-news week                  | ret_fwd     | pyun (2016-10..2023-12) | ret x abn_wiki |   0.77 |   0.71 |     378 |
-| S&P 500     | no-news week                  | ret_fwd     | holdout (2024..2026)    | ret            |   0.42 |   0.09 |     149 |
-| S&P 500     | no-news week                  | ret_fwd     | holdout (2024..2026)    | abn_wiki       |   0.28 |   0.13 |     149 |
-| S&P 500     | no-news week                  | ret_fwd     | holdout (2024..2026)    | abn_vol        |   0.31 |   0.10 |     149 |
-| S&P 500     | no-news week                  | ret_fwd     | holdout (2024..2026)    | ret x abn_wiki |   0.03 |   0.01 |     149 |
-| S&P 500     | no-news week                  | abn_vol_fwd | full                    | ret            |  -0.01 | -11.27 |     574 |
-| S&P 500     | no-news week                  | abn_vol_fwd | full                    | abn_wiki       |   0.00 |   4.49 |     574 |
-| S&P 500     | no-news week                  | abn_vol_fwd | full                    | abn_vol        |   0.12 |  85.04 |     574 |
-| S&P 500     | no-news week                  | abn_vol_fwd | pyun (2016-10..2023-12) | ret            |  -0.02 |  -9.18 |     378 |
-| S&P 500     | no-news week                  | abn_vol_fwd | pyun (2016-10..2023-12) | abn_wiki       |   0.00 |   3.30 |     378 |
-| S&P 500     | no-news week                  | abn_vol_fwd | pyun (2016-10..2023-12) | abn_vol        |   0.12 |  68.14 |     378 |
-| S&P 500     | no-news week                  | abn_vol_fwd | holdout (2024..2026)    | ret            |  -0.01 |  -4.92 |     149 |
-| S&P 500     | no-news week                  | abn_vol_fwd | holdout (2024..2026)    | abn_wiki       |   0.00 |   3.16 |     149 |
-| S&P 500     | no-news week                  | abn_vol_fwd | holdout (2024..2026)    | abn_vol        |   0.13 |  50.56 |     149 |
-| S&P 400     | news week (8-K filed)         | ret_fwd     | full                    | ret            |  -7.96 |  -1.44 |     500 |
-| S&P 400     | news week (8-K filed)         | ret_fwd     | full                    | abn_wiki       |   1.53 |   0.52 |     500 |
-| S&P 400     | news week (8-K filed)         | ret_fwd     | full                    | abn_vol        |  -0.30 |  -0.09 |     500 |
-| S&P 400     | news week (8-K filed)         | ret_fwd     | full                    | ret x abn_wiki |  -7.22 |  -1.97 |     500 |
-| S&P 400     | news week (8-K filed)         | ret_fwd     | pyun (2016-10..2023-12) | ret            |  -9.26 |  -1.23 |     329 |
-| S&P 400     | news week (8-K filed)         | ret_fwd     | pyun (2016-10..2023-12) | abn_wiki       |   0.70 |   0.20 |     329 |
-| S&P 400     | news week (8-K filed)         | ret_fwd     | pyun (2016-10..2023-12) | abn_vol        |   1.32 |   0.31 |     329 |
-| S&P 400     | news week (8-K filed)         | ret_fwd     | pyun (2016-10..2023-12) | ret x abn_wiki |  -6.37 |  -1.52 |     329 |
-| S&P 400     | news week (8-K filed)         | ret_fwd     | holdout (2024..2026)    | ret            |  -6.29 |  -0.82 |     138 |
-| S&P 400     | news week (8-K filed)         | ret_fwd     | holdout (2024..2026)    | abn_wiki       |   4.11 |   0.62 |     138 |
-| S&P 400     | news week (8-K filed)         | ret_fwd     | holdout (2024..2026)    | abn_vol        |   0.65 |   0.10 |     138 |
-| S&P 400     | news week (8-K filed)         | ret_fwd     | holdout (2024..2026)    | ret x abn_wiki | -11.44 |  -1.35 |     138 |
-| S&P 400     | news week (8-K filed)         | abn_vol_fwd | full                    | ret            |  -0.02 |  -7.64 |     500 |
-| S&P 400     | news week (8-K filed)         | abn_vol_fwd | full                    | abn_wiki       |   0.00 |   0.19 |     500 |
-| S&P 400     | news week (8-K filed)         | abn_vol_fwd | full                    | abn_vol        |   0.17 |  47.49 |     500 |
-| S&P 400     | news week (8-K filed)         | abn_vol_fwd | pyun (2016-10..2023-12) | ret            |  -0.02 |  -5.15 |     329 |
-| S&P 400     | news week (8-K filed)         | abn_vol_fwd | pyun (2016-10..2023-12) | abn_wiki       |   0.00 |   1.59 |     329 |
-| S&P 400     | news week (8-K filed)         | abn_vol_fwd | pyun (2016-10..2023-12) | abn_vol        |   0.17 |  35.56 |     329 |
-| S&P 400     | news week (8-K filed)         | abn_vol_fwd | holdout (2024..2026)    | ret            |  -0.03 |  -6.45 |     138 |
-| S&P 400     | news week (8-K filed)         | abn_vol_fwd | holdout (2024..2026)    | abn_wiki       |  -0.01 |  -1.56 |     138 |
-| S&P 400     | news week (8-K filed)         | abn_vol_fwd | holdout (2024..2026)    | abn_vol        |   0.17 |  31.81 |     138 |
-| S&P 400     | earnings week (8-K item 2.02) | ret_fwd     | full                    | ret            |   2.46 |   0.33 |     157 |
-| S&P 400     | earnings week (8-K item 2.02) | ret_fwd     | full                    | abn_wiki       |  -9.27 |  -1.82 |     157 |
-| S&P 400     | earnings week (8-K item 2.02) | ret_fwd     | full                    | abn_vol        |  -4.02 |  -0.74 |     157 |
-| S&P 400     | earnings week (8-K item 2.02) | ret_fwd     | full                    | ret x abn_wiki |  -8.39 |  -1.07 |     157 |
-| S&P 400     | earnings week (8-K item 2.02) | ret_fwd     | pyun (2016-10..2023-12) | ret            |  10.05 |   1.00 |     106 |
-| S&P 400     | earnings week (8-K item 2.02) | ret_fwd     | pyun (2016-10..2023-12) | abn_wiki       | -13.36 |  -1.95 |     106 |
-| S&P 400     | earnings week (8-K item 2.02) | ret_fwd     | pyun (2016-10..2023-12) | abn_vol        |  -2.47 |  -0.41 |     106 |
-| S&P 400     | earnings week (8-K item 2.02) | ret_fwd     | pyun (2016-10..2023-12) | ret x abn_wiki |  -9.70 |  -1.13 |     106 |
-| S&P 400     | earnings week (8-K item 2.02) | ret_fwd     | holdout (2024..2026)    | ret            | -21.39 |  -2.56 |      43 |
-| S&P 400     | earnings week (8-K item 2.02) | ret_fwd     | holdout (2024..2026)    | abn_wiki       |   1.09 |   0.18 |      43 |
-| S&P 400     | earnings week (8-K item 2.02) | ret_fwd     | holdout (2024..2026)    | abn_vol        | -10.44 |  -0.88 |      43 |
-| S&P 400     | earnings week (8-K item 2.02) | ret_fwd     | holdout (2024..2026)    | ret x abn_wiki | -12.86 |  -0.71 |      43 |
-| S&P 400     | earnings week (8-K item 2.02) | abn_vol_fwd | full                    | ret            |  -0.02 |  -5.82 |     157 |
-| S&P 400     | earnings week (8-K item 2.02) | abn_vol_fwd | full                    | abn_wiki       |  -0.00 |  -0.17 |     157 |
-| S&P 400     | earnings week (8-K item 2.02) | abn_vol_fwd | full                    | abn_vol        |   0.14 |  36.01 |     157 |
-| S&P 400     | earnings week (8-K item 2.02) | abn_vol_fwd | pyun (2016-10..2023-12) | ret            |  -0.02 |  -4.19 |     106 |
-| S&P 400     | earnings week (8-K item 2.02) | abn_vol_fwd | pyun (2016-10..2023-12) | abn_wiki       |  -0.00 |  -0.57 |     106 |
-| S&P 400     | earnings week (8-K item 2.02) | abn_vol_fwd | pyun (2016-10..2023-12) | abn_vol        |   0.14 |  28.66 |     106 |
-| S&P 400     | earnings week (8-K item 2.02) | abn_vol_fwd | holdout (2024..2026)    | ret            |  -0.03 |  -5.62 |      43 |
-| S&P 400     | earnings week (8-K item 2.02) | abn_vol_fwd | holdout (2024..2026)    | abn_wiki       |   0.00 |   0.21 |      43 |
-| S&P 400     | earnings week (8-K item 2.02) | abn_vol_fwd | holdout (2024..2026)    | abn_vol        |   0.14 |  20.27 |      43 |
-| S&P 400     | no-news week                  | ret_fwd     | full                    | ret            |  -6.13 |  -1.78 |     574 |
-| S&P 400     | no-news week                  | ret_fwd     | full                    | abn_wiki       |   0.58 |   0.45 |     574 |
-| S&P 400     | no-news week                  | ret_fwd     | full                    | abn_vol        |   2.31 |   1.90 |     574 |
-| S&P 400     | no-news week                  | ret_fwd     | full                    | ret x abn_wiki |  -0.71 |  -0.49 |     574 |
-| S&P 400     | no-news week                  | ret_fwd     | pyun (2016-10..2023-12) | ret            | -10.24 |  -2.16 |     378 |
-| S&P 400     | no-news week                  | ret_fwd     | pyun (2016-10..2023-12) | abn_wiki       |   0.04 |   0.03 |     378 |
-| S&P 400     | no-news week                  | ret_fwd     | pyun (2016-10..2023-12) | abn_vol        |   1.97 |   1.30 |     378 |
-| S&P 400     | no-news week                  | ret_fwd     | pyun (2016-10..2023-12) | ret x abn_wiki |  -1.75 |  -0.95 |     378 |
-| S&P 400     | no-news week                  | ret_fwd     | holdout (2024..2026)    | ret            |   0.75 |   0.15 |     149 |
-| S&P 400     | no-news week                  | ret_fwd     | holdout (2024..2026)    | abn_wiki       |   2.41 |   1.00 |     149 |
-| S&P 400     | no-news week                  | ret_fwd     | holdout (2024..2026)    | abn_vol        |   3.50 |   1.45 |     149 |
-| S&P 400     | no-news week                  | ret_fwd     | holdout (2024..2026)    | ret x abn_wiki |   2.26 |   0.83 |     149 |
-| S&P 400     | no-news week                  | abn_vol_fwd | full                    | ret            |  -0.01 |  -7.39 |     574 |
-| S&P 400     | no-news week                  | abn_vol_fwd | full                    | abn_wiki       |   0.00 |   5.18 |     574 |
-| S&P 400     | no-news week                  | abn_vol_fwd | full                    | abn_vol        |   0.14 | 101.29 |     574 |
-| S&P 400     | no-news week                  | abn_vol_fwd | pyun (2016-10..2023-12) | ret            |  -0.01 |  -6.23 |     378 |
-| S&P 400     | no-news week                  | abn_vol_fwd | pyun (2016-10..2023-12) | abn_wiki       |   0.00 |   4.35 |     378 |
-| S&P 400     | no-news week                  | abn_vol_fwd | pyun (2016-10..2023-12) | abn_vol        |   0.14 |  79.43 |     378 |
-| S&P 400     | no-news week                  | abn_vol_fwd | holdout (2024..2026)    | ret            |  -0.01 |  -4.30 |     149 |
-| S&P 400     | no-news week                  | abn_vol_fwd | holdout (2024..2026)    | abn_wiki       |   0.00 |   3.05 |     149 |
-| S&P 400     | no-news week                  | abn_vol_fwd | holdout (2024..2026)    | abn_vol        |   0.14 |  52.67 |     149 |
-| S&P 600     | news week (8-K filed)         | ret_fwd     | full                    | ret            |  -1.00 |  -0.14 |     250 |
-| S&P 600     | news week (8-K filed)         | ret_fwd     | full                    | abn_wiki       |   0.44 |   0.10 |     250 |
-| S&P 600     | news week (8-K filed)         | ret_fwd     | full                    | abn_vol        |  -7.35 |  -1.24 |     250 |
-| S&P 600     | news week (8-K filed)         | ret_fwd     | full                    | ret x abn_wiki |  -7.69 |  -1.40 |     250 |
-| S&P 600     | news week (8-K filed)         | ret_fwd     | pyun (2016-10..2023-12) | ret            |  -3.66 |  -0.37 |     116 |
-| S&P 600     | news week (8-K filed)         | ret_fwd     | pyun (2016-10..2023-12) | abn_wiki       |   1.46 |   0.24 |     116 |
-| S&P 600     | news week (8-K filed)         | ret_fwd     | pyun (2016-10..2023-12) | abn_vol        | -16.95 |  -1.83 |     116 |
-| S&P 600     | news week (8-K filed)         | ret_fwd     | pyun (2016-10..2023-12) | ret x abn_wiki |  -9.46 |  -1.25 |     116 |
-| S&P 600     | news week (8-K filed)         | ret_fwd     | holdout (2024..2026)    | ret            |   1.31 |   0.14 |     134 |
-| S&P 600     | news week (8-K filed)         | ret_fwd     | holdout (2024..2026)    | abn_wiki       |  -0.44 |  -0.07 |     134 |
-| S&P 600     | news week (8-K filed)         | ret_fwd     | holdout (2024..2026)    | abn_vol        |   0.96 |   0.13 |     134 |
-| S&P 600     | news week (8-K filed)         | ret_fwd     | holdout (2024..2026)    | ret x abn_wiki |  -6.15 |  -0.78 |     134 |
-| S&P 600     | news week (8-K filed)         | abn_vol_fwd | full                    | ret            |  -0.02 |  -4.41 |     250 |
-| S&P 600     | news week (8-K filed)         | abn_vol_fwd | full                    | abn_wiki       |   0.01 |   2.18 |     250 |
-| S&P 600     | news week (8-K filed)         | abn_vol_fwd | full                    | abn_vol        |   0.19 |  41.61 |     250 |
-| S&P 600     | news week (8-K filed)         | abn_vol_fwd | pyun (2016-10..2023-12) | ret            |  -0.01 |  -1.66 |     116 |
-| S&P 600     | news week (8-K filed)         | abn_vol_fwd | pyun (2016-10..2023-12) | abn_wiki       |   0.01 |   1.20 |     116 |
-| S&P 600     | news week (8-K filed)         | abn_vol_fwd | pyun (2016-10..2023-12) | abn_vol        |   0.19 |  28.14 |     116 |
-| S&P 600     | news week (8-K filed)         | abn_vol_fwd | holdout (2024..2026)    | ret            |  -0.02 |  -4.94 |     134 |
-| S&P 600     | news week (8-K filed)         | abn_vol_fwd | holdout (2024..2026)    | abn_wiki       |   0.01 |   1.87 |     134 |
-| S&P 600     | news week (8-K filed)         | abn_vol_fwd | holdout (2024..2026)    | abn_vol        |   0.19 |  30.87 |     134 |
-| S&P 600     | earnings week (8-K item 2.02) | ret_fwd     | full                    | ret            |  10.46 |   1.21 |      85 |
-| S&P 600     | earnings week (8-K item 2.02) | ret_fwd     | full                    | abn_wiki       |   1.99 |   0.24 |      85 |
-| S&P 600     | earnings week (8-K item 2.02) | ret_fwd     | full                    | abn_vol        |  -7.21 |  -0.96 |      85 |
-| S&P 600     | earnings week (8-K item 2.02) | ret_fwd     | full                    | ret x abn_wiki | -16.54 |  -1.44 |      85 |
-| S&P 600     | earnings week (8-K item 2.02) | ret_fwd     | pyun (2016-10..2023-12) | ret            |  23.95 |   2.43 |      37 |
-| S&P 600     | earnings week (8-K item 2.02) | ret_fwd     | pyun (2016-10..2023-12) | abn_wiki       |   1.05 |   0.07 |      37 |
-| S&P 600     | earnings week (8-K item 2.02) | ret_fwd     | pyun (2016-10..2023-12) | abn_vol        |  -4.32 |  -0.32 |      37 |
-| S&P 600     | earnings week (8-K item 2.02) | ret_fwd     | pyun (2016-10..2023-12) | ret x abn_wiki | -21.25 |  -1.23 |      37 |
-| S&P 600     | earnings week (8-K item 2.02) | ret_fwd     | holdout (2024..2026)    | ret            |   0.06 |   0.00 |      48 |
-| S&P 600     | earnings week (8-K item 2.02) | ret_fwd     | holdout (2024..2026)    | abn_wiki       |   2.71 |   0.32 |      48 |
-| S&P 600     | earnings week (8-K item 2.02) | ret_fwd     | holdout (2024..2026)    | abn_vol        |  -9.43 |  -1.12 |      48 |
-| S&P 600     | earnings week (8-K item 2.02) | ret_fwd     | holdout (2024..2026)    | ret x abn_wiki | -12.91 |  -0.84 |      48 |
-| S&P 600     | earnings week (8-K item 2.02) | abn_vol_fwd | full                    | ret            |  -0.02 |  -3.09 |      85 |
-| S&P 600     | earnings week (8-K item 2.02) | abn_vol_fwd | full                    | abn_wiki       |   0.01 |   1.13 |      85 |
-| S&P 600     | earnings week (8-K item 2.02) | abn_vol_fwd | full                    | abn_vol        |   0.16 |  29.80 |      85 |
-| S&P 600     | earnings week (8-K item 2.02) | abn_vol_fwd | pyun (2016-10..2023-12) | ret            |  -0.00 |  -0.24 |      37 |
-| S&P 600     | earnings week (8-K item 2.02) | abn_vol_fwd | pyun (2016-10..2023-12) | abn_wiki       |   0.01 |   0.92 |      37 |
-| S&P 600     | earnings week (8-K item 2.02) | abn_vol_fwd | pyun (2016-10..2023-12) | abn_vol        |   0.17 |  24.30 |      37 |
-| S&P 600     | earnings week (8-K item 2.02) | abn_vol_fwd | holdout (2024..2026)    | ret            |  -0.03 |  -4.66 |      48 |
-| S&P 600     | earnings week (8-K item 2.02) | abn_vol_fwd | holdout (2024..2026)    | abn_wiki       |   0.00 |   0.60 |      48 |
-| S&P 600     | earnings week (8-K item 2.02) | abn_vol_fwd | holdout (2024..2026)    | abn_vol        |   0.15 |  22.66 |      48 |
-| S&P 600     | no-news week                  | ret_fwd     | full                    | ret            |   1.24 |   0.33 |     293 |
-| S&P 600     | no-news week                  | ret_fwd     | full                    | abn_wiki       |   1.98 |   1.00 |     293 |
-| S&P 600     | no-news week                  | ret_fwd     | full                    | abn_vol        |   3.27 |   1.28 |     293 |
-| S&P 600     | no-news week                  | ret_fwd     | full                    | ret x abn_wiki |   0.98 |   0.41 |     293 |
-| S&P 600     | no-news week                  | ret_fwd     | pyun (2016-10..2023-12) | ret            |   0.54 |   0.10 |     144 |
-| S&P 600     | no-news week                  | ret_fwd     | pyun (2016-10..2023-12) | abn_wiki       |   1.10 |   0.38 |     144 |
-| S&P 600     | no-news week                  | ret_fwd     | pyun (2016-10..2023-12) | abn_vol        |   4.66 |   1.27 |     144 |
-| S&P 600     | no-news week                  | ret_fwd     | pyun (2016-10..2023-12) | ret x abn_wiki |  -1.12 |  -0.30 |     144 |
-| S&P 600     | no-news week                  | ret_fwd     | holdout (2024..2026)    | ret            |   1.92 |   0.37 |     149 |
-| S&P 600     | no-news week                  | ret_fwd     | holdout (2024..2026)    | abn_wiki       |   2.83 |   1.05 |     149 |
-| S&P 600     | no-news week                  | ret_fwd     | holdout (2024..2026)    | abn_vol        |   1.93 |   0.55 |     149 |
-| S&P 600     | no-news week                  | ret_fwd     | holdout (2024..2026)    | ret x abn_wiki |   3.01 |   1.04 |     149 |
-| S&P 600     | no-news week                  | abn_vol_fwd | full                    | ret            |  -0.01 |  -5.26 |     293 |
-| S&P 600     | no-news week                  | abn_vol_fwd | full                    | abn_wiki       |   0.00 |   3.77 |     293 |
-| S&P 600     | no-news week                  | abn_vol_fwd | full                    | abn_vol        |   0.16 |  74.16 |     293 |
-| S&P 600     | no-news week                  | abn_vol_fwd | pyun (2016-10..2023-12) | ret            |  -0.02 |  -4.69 |     144 |
-| S&P 600     | no-news week                  | abn_vol_fwd | pyun (2016-10..2023-12) | abn_wiki       |   0.00 |   2.02 |     144 |
-| S&P 600     | no-news week                  | abn_vol_fwd | pyun (2016-10..2023-12) | abn_vol        |   0.16 |  52.21 |     144 |
-| S&P 600     | no-news week                  | abn_vol_fwd | holdout (2024..2026)    | ret            |  -0.01 |  -2.91 |     149 |
-| S&P 600     | no-news week                  | abn_vol_fwd | holdout (2024..2026)    | abn_wiki       |   0.01 |   3.45 |     149 |
-| S&P 600     | no-news week                  | abn_vol_fwd | holdout (2024..2026)    | abn_vol        |   0.16 |  52.98 |     149 |
-| S&P 400+600 | news week (8-K filed)         | ret_fwd     | full                    | ret            |  -9.03 |  -1.77 |     522 |
-| S&P 400+600 | news week (8-K filed)         | ret_fwd     | full                    | abn_wiki       |  -1.52 |  -0.68 |     522 |
-| S&P 400+600 | news week (8-K filed)         | ret_fwd     | full                    | abn_vol        |  -1.58 |  -0.51 |     522 |
-| S&P 400+600 | news week (8-K filed)         | ret_fwd     | full                    | ret x abn_wiki |  -5.10 |  -1.78 |     522 |
-| S&P 400+600 | news week (8-K filed)         | ret_fwd     | pyun (2016-10..2023-12) | ret            | -13.58 |  -1.90 |     340 |
-| S&P 400+600 | news week (8-K filed)         | ret_fwd     | pyun (2016-10..2023-12) | abn_wiki       |  -1.65 |  -0.58 |     340 |
-| S&P 400+600 | news week (8-K filed)         | ret_fwd     | pyun (2016-10..2023-12) | abn_vol        |   0.13 |   0.03 |     340 |
-| S&P 400+600 | news week (8-K filed)         | ret_fwd     | pyun (2016-10..2023-12) | ret x abn_wiki |  -4.30 |  -1.12 |     340 |
-| S&P 400+600 | news week (8-K filed)         | ret_fwd     | holdout (2024..2026)    | ret            |  -0.22 |  -0.04 |     149 |
-| S&P 400+600 | news week (8-K filed)         | ret_fwd     | holdout (2024..2026)    | abn_wiki       |  -1.36 |  -0.32 |     149 |
-| S&P 400+600 | news week (8-K filed)         | ret_fwd     | holdout (2024..2026)    | abn_vol        |  -1.30 |  -0.26 |     149 |
-| S&P 400+600 | news week (8-K filed)         | ret_fwd     | holdout (2024..2026)    | ret x abn_wiki |  -8.45 |  -1.88 |     149 |
-| S&P 400+600 | news week (8-K filed)         | abn_vol_fwd | full                    | ret            |  -0.02 |  -7.17 |     522 |
-| S&P 400+600 | news week (8-K filed)         | abn_vol_fwd | full                    | abn_wiki       |   0.00 |   1.74 |     522 |
-| S&P 400+600 | news week (8-K filed)         | abn_vol_fwd | full                    | abn_vol        |   0.18 |  56.34 |     522 |
-| S&P 400+600 | news week (8-K filed)         | abn_vol_fwd | pyun (2016-10..2023-12) | ret            |  -0.01 |  -4.80 |     340 |
-| S&P 400+600 | news week (8-K filed)         | abn_vol_fwd | pyun (2016-10..2023-12) | abn_wiki       |   0.00 |   2.11 |     340 |
-| S&P 400+600 | news week (8-K filed)         | abn_vol_fwd | pyun (2016-10..2023-12) | abn_vol        |   0.17 |  41.60 |     340 |
-| S&P 400+600 | news week (8-K filed)         | abn_vol_fwd | holdout (2024..2026)    | ret            |  -0.02 |  -6.11 |     149 |
-| S&P 400+600 | news week (8-K filed)         | abn_vol_fwd | holdout (2024..2026)    | abn_wiki       |   0.00 |   0.65 |     149 |
-| S&P 400+600 | news week (8-K filed)         | abn_vol_fwd | holdout (2024..2026)    | abn_vol        |   0.18 |  39.76 |     149 |
-| S&P 400+600 | earnings week (8-K item 2.02) | ret_fwd     | full                    | ret            |   4.40 |   0.66 |     176 |
-| S&P 400+600 | earnings week (8-K item 2.02) | ret_fwd     | full                    | abn_wiki       |  -8.53 |  -1.69 |     176 |
-| S&P 400+600 | earnings week (8-K item 2.02) | ret_fwd     | full                    | abn_vol        |  -4.53 |  -0.97 |     176 |
-| S&P 400+600 | earnings week (8-K item 2.02) | ret_fwd     | full                    | ret x abn_wiki |  -9.54 |  -1.55 |     176 |
-| S&P 400+600 | earnings week (8-K item 2.02) | ret_fwd     | pyun (2016-10..2023-12) | ret            |  10.56 |   1.13 |     113 |
-| S&P 400+600 | earnings week (8-K item 2.02) | ret_fwd     | pyun (2016-10..2023-12) | abn_wiki       | -12.80 |  -2.03 |     113 |
-| S&P 400+600 | earnings week (8-K item 2.02) | ret_fwd     | pyun (2016-10..2023-12) | abn_vol        |  -1.18 |  -0.21 |     113 |
-| S&P 400+600 | earnings week (8-K item 2.02) | ret_fwd     | pyun (2016-10..2023-12) | ret x abn_wiki | -15.26 |  -2.30 |     113 |
-| S&P 400+600 | earnings week (8-K item 2.02) | ret_fwd     | holdout (2024..2026)    | ret            | -11.99 |  -1.65 |      55 |
-| S&P 400+600 | earnings week (8-K item 2.02) | ret_fwd     | holdout (2024..2026)    | abn_wiki       |   0.55 |   0.06 |      55 |
-| S&P 400+600 | earnings week (8-K item 2.02) | ret_fwd     | holdout (2024..2026)    | abn_vol        | -13.52 |  -1.64 |      55 |
-| S&P 400+600 | earnings week (8-K item 2.02) | ret_fwd     | holdout (2024..2026)    | ret x abn_wiki |  -3.97 |  -0.30 |      55 |
-| S&P 400+600 | earnings week (8-K item 2.02) | abn_vol_fwd | full                    | ret            |  -0.02 |  -6.17 |     176 |
-| S&P 400+600 | earnings week (8-K item 2.02) | abn_vol_fwd | full                    | abn_wiki       |   0.00 |   0.73 |     176 |
-| S&P 400+600 | earnings week (8-K item 2.02) | abn_vol_fwd | full                    | abn_vol        |   0.15 |  41.82 |     176 |
-| S&P 400+600 | earnings week (8-K item 2.02) | abn_vol_fwd | pyun (2016-10..2023-12) | ret            |  -0.02 |  -3.92 |     113 |
-| S&P 400+600 | earnings week (8-K item 2.02) | abn_vol_fwd | pyun (2016-10..2023-12) | abn_wiki       |  -0.00 |  -0.11 |     113 |
-| S&P 400+600 | earnings week (8-K item 2.02) | abn_vol_fwd | pyun (2016-10..2023-12) | abn_vol        |   0.15 |  31.51 |     113 |
-| S&P 400+600 | earnings week (8-K item 2.02) | abn_vol_fwd | holdout (2024..2026)    | ret            |  -0.03 |  -7.33 |      55 |
-| S&P 400+600 | earnings week (8-K item 2.02) | abn_vol_fwd | holdout (2024..2026)    | abn_wiki       |   0.01 |   1.48 |      55 |
-| S&P 400+600 | earnings week (8-K item 2.02) | abn_vol_fwd | holdout (2024..2026)    | abn_vol        |   0.15 |  26.24 |      55 |
-| S&P 400+600 | no-news week                  | ret_fwd     | full                    | ret            |  -5.30 |  -1.58 |     574 |
+| S&P 500     | news week (8-K filed)         | ret_fwd     | full                    | ret            |  -1.25 |  -0.35 |     564 |
+| S&P 500     | news week (8-K filed)         | ret_fwd     | full                    | abn_wiki       |   3.09 |   1.62 |     564 |
+| S&P 500     | news week (8-K filed)         | ret_fwd     | full                    | abn_vol        |   1.03 |   0.46 |     564 |
+| S&P 500     | news week (8-K filed)         | ret_fwd     | full                    | ret x abn_wiki |  -2.24 |  -1.23 |     564 |
+| S&P 500     | news week (8-K filed)         | ret_fwd     | pyun (2016-10..2023-12) | ret            |  -1.95 |  -0.40 |     371 |
+| S&P 500     | news week (8-K filed)         | ret_fwd     | pyun (2016-10..2023-12) | abn_wiki       |   1.81 |   0.87 |     371 |
+| S&P 500     | news week (8-K filed)         | ret_fwd     | pyun (2016-10..2023-12) | abn_vol        |   2.42 |   1.05 |     371 |
+| S&P 500     | news week (8-K filed)         | ret_fwd     | pyun (2016-10..2023-12) | ret x abn_wiki |  -1.07 |  -0.46 |     371 |
+| S&P 500     | news week (8-K filed)         | ret_fwd     | holdout (2024..2026)    | ret            |  -4.50 |  -0.79 |     147 |
+| S&P 500     | news week (8-K filed)         | ret_fwd     | holdout (2024..2026)    | abn_wiki       |   8.88 |   1.93 |     147 |
+| S&P 500     | news week (8-K filed)         | ret_fwd     | holdout (2024..2026)    | abn_vol        |  -3.49 |  -0.57 |     147 |
+| S&P 500     | news week (8-K filed)         | ret_fwd     | holdout (2024..2026)    | ret x abn_wiki |  -2.60 |  -0.78 |     147 |
+| S&P 500     | news week (8-K filed)         | abn_vol_fwd | full                    | ret            |  -0.03 | -14.34 |     564 |
+| S&P 500     | news week (8-K filed)         | abn_vol_fwd | full                    | abn_wiki       |   0.00 |   1.58 |     564 |
+| S&P 500     | news week (8-K filed)         | abn_vol_fwd | full                    | abn_vol        |   0.14 |  56.61 |     564 |
+| S&P 500     | news week (8-K filed)         | abn_vol_fwd | pyun (2016-10..2023-12) | ret            |  -0.03 | -11.39 |     371 |
+| S&P 500     | news week (8-K filed)         | abn_vol_fwd | pyun (2016-10..2023-12) | abn_wiki       |   0.00 |   0.66 |     371 |
+| S&P 500     | news week (8-K filed)         | abn_vol_fwd | pyun (2016-10..2023-12) | abn_vol        |   0.14 |  45.61 |     371 |
+| S&P 500     | news week (8-K filed)         | abn_vol_fwd | holdout (2024..2026)    | ret            |  -0.02 |  -7.33 |     147 |
+| S&P 500     | news week (8-K filed)         | abn_vol_fwd | holdout (2024..2026)    | abn_wiki       |   0.01 |   2.34 |     147 |
+| S&P 500     | news week (8-K filed)         | abn_vol_fwd | holdout (2024..2026)    | abn_vol        |   0.15 |  29.06 |     147 |
+| S&P 500     | earnings week (8-K item 2.02) | ret_fwd     | full                    | ret            |   5.69 |   1.22 |     195 |
+| S&P 500     | earnings week (8-K item 2.02) | ret_fwd     | full                    | abn_wiki       |   1.80 |   0.52 |     195 |
+| S&P 500     | earnings week (8-K item 2.02) | ret_fwd     | full                    | abn_vol        |  -8.76 |  -2.13 |     195 |
+| S&P 500     | earnings week (8-K item 2.02) | ret_fwd     | full                    | ret x abn_wiki |  -5.13 |  -1.37 |     195 |
+| S&P 500     | earnings week (8-K item 2.02) | ret_fwd     | pyun (2016-10..2023-12) | ret            |   7.81 |   1.49 |     129 |
+| S&P 500     | earnings week (8-K item 2.02) | ret_fwd     | pyun (2016-10..2023-12) | abn_wiki       |   7.40 |   1.72 |     129 |
+| S&P 500     | earnings week (8-K item 2.02) | ret_fwd     | pyun (2016-10..2023-12) | abn_vol        | -12.70 |  -2.51 |     129 |
+| S&P 500     | earnings week (8-K item 2.02) | ret_fwd     | pyun (2016-10..2023-12) | ret x abn_wiki |  -3.71 |  -0.82 |     129 |
+| S&P 500     | earnings week (8-K item 2.02) | ret_fwd     | holdout (2024..2026)    | ret            |   0.22 |   0.02 |      53 |
+| S&P 500     | earnings week (8-K item 2.02) | ret_fwd     | holdout (2024..2026)    | abn_wiki       |  -9.72 |  -2.36 |      53 |
+| S&P 500     | earnings week (8-K item 2.02) | ret_fwd     | holdout (2024..2026)    | abn_vol        |  -0.20 |  -0.03 |      53 |
+| S&P 500     | earnings week (8-K item 2.02) | ret_fwd     | holdout (2024..2026)    | ret x abn_wiki |  -3.98 |  -0.53 |      53 |
+| S&P 500     | earnings week (8-K item 2.02) | abn_vol_fwd | full                    | ret            |  -0.03 | -11.26 |     195 |
+| S&P 500     | earnings week (8-K item 2.02) | abn_vol_fwd | full                    | abn_wiki       |   0.00 |   0.79 |     195 |
+| S&P 500     | earnings week (8-K item 2.02) | abn_vol_fwd | full                    | abn_vol        |   0.12 |  33.81 |     195 |
+| S&P 500     | earnings week (8-K item 2.02) | abn_vol_fwd | pyun (2016-10..2023-12) | ret            |  -0.03 |  -9.30 |     129 |
+| S&P 500     | earnings week (8-K item 2.02) | abn_vol_fwd | pyun (2016-10..2023-12) | abn_wiki       |  -0.00 |  -0.17 |     129 |
+| S&P 500     | earnings week (8-K item 2.02) | abn_vol_fwd | pyun (2016-10..2023-12) | abn_vol        |   0.12 |  25.83 |     129 |
+| S&P 500     | earnings week (8-K item 2.02) | abn_vol_fwd | holdout (2024..2026)    | ret            |  -0.03 |  -5.81 |      53 |
+| S&P 500     | earnings week (8-K item 2.02) | abn_vol_fwd | holdout (2024..2026)    | abn_wiki       |   0.01 |   1.28 |      53 |
+| S&P 500     | earnings week (8-K item 2.02) | abn_vol_fwd | holdout (2024..2026)    | abn_vol        |   0.13 |  19.68 |      53 |
+| S&P 500     | no-news week                  | ret_fwd     | full                    | ret            |  -4.95 |  -1.59 |     574 |
+| S&P 500     | no-news week                  | ret_fwd     | full                    | abn_wiki       |   1.85 |   1.72 |     574 |
+| S&P 500     | no-news week                  | ret_fwd     | full                    | abn_vol        |  -0.88 |  -0.75 |     574 |
+| S&P 500     | no-news week                  | ret_fwd     | full                    | ret x abn_wiki |   0.30 |   0.33 |     574 |
+| S&P 500     | no-news week                  | ret_fwd     | pyun (2016-10..2023-12) | ret            |  -8.44 |  -1.97 |     378 |
+| S&P 500     | no-news week                  | ret_fwd     | pyun (2016-10..2023-12) | abn_wiki       |   2.84 |   2.19 |     378 |
+| S&P 500     | no-news week                  | ret_fwd     | pyun (2016-10..2023-12) | abn_vol        |  -1.07 |  -0.83 |     378 |
+| S&P 500     | no-news week                  | ret_fwd     | pyun (2016-10..2023-12) | ret x abn_wiki |   0.73 |   0.66 |     378 |
+| S&P 500     | no-news week                  | ret_fwd     | holdout (2024..2026)    | ret            |   0.35 |   0.08 |     149 |
+| S&P 500     | no-news week                  | ret_fwd     | holdout (2024..2026)    | abn_wiki       |   0.27 |   0.13 |     149 |
+| S&P 500     | no-news week                  | ret_fwd     | holdout (2024..2026)    | abn_vol        |   0.49 |   0.16 |     149 |
+| S&P 500     | no-news week                  | ret_fwd     | holdout (2024..2026)    | ret x abn_wiki |   0.20 |   0.11 |     149 |
+| S&P 500     | no-news week                  | abn_vol_fwd | full                    | ret            |  -0.01 | -11.19 |     574 |
+| S&P 500     | no-news week                  | abn_vol_fwd | full                    | abn_wiki       |   0.00 |   4.52 |     574 |
+| S&P 500     | no-news week                  | abn_vol_fwd | full                    | abn_vol        |   0.12 |  85.21 |     574 |
+| S&P 500     | no-news week                  | abn_vol_fwd | pyun (2016-10..2023-12) | ret            |  -0.01 |  -9.08 |     378 |
+| S&P 500     | no-news week                  | abn_vol_fwd | pyun (2016-10..2023-12) | abn_wiki       |   0.00 |   3.26 |     378 |
+| S&P 500     | no-news week                  | abn_vol_fwd | pyun (2016-10..2023-12) | abn_vol        |   0.12 |  68.11 |     378 |
+| S&P 500     | no-news week                  | abn_vol_fwd | holdout (2024..2026)    | ret            |  -0.01 |  -4.96 |     149 |
+| S&P 500     | no-news week                  | abn_vol_fwd | holdout (2024..2026)    | abn_wiki       |   0.00 |   3.30 |     149 |
+| S&P 500     | no-news week                  | abn_vol_fwd | holdout (2024..2026)    | abn_vol        |   0.13 |  50.80 |     149 |
+| S&P 400     | news week (8-K filed)         | ret_fwd     | full                    | ret            |  -7.21 |  -1.30 |     494 |
+| S&P 400     | news week (8-K filed)         | ret_fwd     | full                    | abn_wiki       |   1.22 |   0.42 |     494 |
+| S&P 400     | news week (8-K filed)         | ret_fwd     | full                    | abn_vol        |  -0.38 |  -0.11 |     494 |
+| S&P 400     | news week (8-K filed)         | ret_fwd     | full                    | ret x abn_wiki |  -6.92 |  -1.88 |     494 |
+| S&P 400     | news week (8-K filed)         | ret_fwd     | pyun (2016-10..2023-12) | ret            |  -9.35 |  -1.23 |     326 |
+| S&P 400     | news week (8-K filed)         | ret_fwd     | pyun (2016-10..2023-12) | abn_wiki       |  -0.12 |  -0.04 |     326 |
+| S&P 400     | news week (8-K filed)         | ret_fwd     | pyun (2016-10..2023-12) | abn_vol        |   0.61 |   0.14 |     326 |
+| S&P 400     | news week (8-K filed)         | ret_fwd     | pyun (2016-10..2023-12) | ret x abn_wiki |  -5.53 |  -1.32 |     326 |
+| S&P 400     | news week (8-K filed)         | ret_fwd     | holdout (2024..2026)    | ret            |  -4.51 |  -0.60 |     137 |
+| S&P 400     | news week (8-K filed)         | ret_fwd     | holdout (2024..2026)    | abn_wiki       |   4.58 |   0.69 |     137 |
+| S&P 400     | news week (8-K filed)         | ret_fwd     | holdout (2024..2026)    | abn_vol        |   0.37 |   0.06 |     137 |
+| S&P 400     | news week (8-K filed)         | ret_fwd     | holdout (2024..2026)    | ret x abn_wiki | -10.00 |  -1.19 |     137 |
+| S&P 400     | news week (8-K filed)         | abn_vol_fwd | full                    | ret            |  -0.02 |  -7.34 |     494 |
+| S&P 400     | news week (8-K filed)         | abn_vol_fwd | full                    | abn_wiki       |   0.00 |   0.42 |     494 |
+| S&P 400     | news week (8-K filed)         | abn_vol_fwd | full                    | abn_vol        |   0.17 |  47.25 |     494 |
+| S&P 400     | news week (8-K filed)         | abn_vol_fwd | pyun (2016-10..2023-12) | ret            |  -0.02 |  -5.04 |     326 |
+| S&P 400     | news week (8-K filed)         | abn_vol_fwd | pyun (2016-10..2023-12) | abn_wiki       |   0.00 |   1.91 |     326 |
+| S&P 400     | news week (8-K filed)         | abn_vol_fwd | pyun (2016-10..2023-12) | abn_vol        |   0.17 |  35.27 |     326 |
+| S&P 400     | news week (8-K filed)         | abn_vol_fwd | holdout (2024..2026)    | ret            |  -0.03 |  -6.21 |     137 |
+| S&P 400     | news week (8-K filed)         | abn_vol_fwd | holdout (2024..2026)    | abn_wiki       |  -0.01 |  -1.71 |     137 |
+| S&P 400     | news week (8-K filed)         | abn_vol_fwd | holdout (2024..2026)    | abn_vol        |   0.17 |  32.14 |     137 |
+| S&P 400     | earnings week (8-K item 2.02) | ret_fwd     | full                    | ret            |   2.78 |   0.36 |     156 |
+| S&P 400     | earnings week (8-K item 2.02) | ret_fwd     | full                    | abn_wiki       |  -9.41 |  -1.77 |     156 |
+| S&P 400     | earnings week (8-K item 2.02) | ret_fwd     | full                    | abn_vol        |  -4.86 |  -0.91 |     156 |
+| S&P 400     | earnings week (8-K item 2.02) | ret_fwd     | full                    | ret x abn_wiki |  -9.12 |  -1.21 |     156 |
+| S&P 400     | earnings week (8-K item 2.02) | ret_fwd     | pyun (2016-10..2023-12) | ret            |  10.43 |   1.03 |     106 |
+| S&P 400     | earnings week (8-K item 2.02) | ret_fwd     | pyun (2016-10..2023-12) | abn_wiki       | -13.44 |  -1.88 |     106 |
+| S&P 400     | earnings week (8-K item 2.02) | ret_fwd     | pyun (2016-10..2023-12) | abn_vol        |  -2.29 |  -0.38 |     106 |
+| S&P 400     | earnings week (8-K item 2.02) | ret_fwd     | pyun (2016-10..2023-12) | ret x abn_wiki |  -9.31 |  -1.10 |     106 |
+| S&P 400     | earnings week (8-K item 2.02) | ret_fwd     | holdout (2024..2026)    | ret            | -21.71 |  -2.51 |      43 |
+| S&P 400     | earnings week (8-K item 2.02) | ret_fwd     | holdout (2024..2026)    | abn_wiki       |   0.30 |   0.05 |      43 |
+| S&P 400     | earnings week (8-K item 2.02) | ret_fwd     | holdout (2024..2026)    | abn_vol        | -10.52 |  -0.89 |      43 |
+| S&P 400     | earnings week (8-K item 2.02) | ret_fwd     | holdout (2024..2026)    | ret x abn_wiki | -11.34 |  -0.65 |      43 |
+| S&P 400     | earnings week (8-K item 2.02) | abn_vol_fwd | full                    | ret            |  -0.02 |  -5.78 |     156 |
+| S&P 400     | earnings week (8-K item 2.02) | abn_vol_fwd | full                    | abn_wiki       |  -0.00 |  -0.27 |     156 |
+| S&P 400     | earnings week (8-K item 2.02) | abn_vol_fwd | full                    | abn_vol        |   0.14 |  35.63 |     156 |
+| S&P 400     | earnings week (8-K item 2.02) | abn_vol_fwd | pyun (2016-10..2023-12) | ret            |  -0.02 |  -4.11 |     106 |
+| S&P 400     | earnings week (8-K item 2.02) | abn_vol_fwd | pyun (2016-10..2023-12) | abn_wiki       |  -0.00 |  -0.65 |     106 |
+| S&P 400     | earnings week (8-K item 2.02) | abn_vol_fwd | pyun (2016-10..2023-12) | abn_vol        |   0.14 |  28.26 |     106 |
+| S&P 400     | earnings week (8-K item 2.02) | abn_vol_fwd | holdout (2024..2026)    | ret            |  -0.04 |  -5.85 |      43 |
+| S&P 400     | earnings week (8-K item 2.02) | abn_vol_fwd | holdout (2024..2026)    | abn_wiki       |   0.00 |   0.28 |      43 |
+| S&P 400     | earnings week (8-K item 2.02) | abn_vol_fwd | holdout (2024..2026)    | abn_vol        |   0.14 |  20.48 |      43 |
+| S&P 400     | no-news week                  | ret_fwd     | full                    | ret            |  -6.27 |  -1.82 |     574 |
+| S&P 400     | no-news week                  | ret_fwd     | full                    | abn_wiki       |   0.66 |   0.50 |     574 |
+| S&P 400     | no-news week                  | ret_fwd     | full                    | abn_vol        |   2.48 |   2.03 |     574 |
+| S&P 400     | no-news week                  | ret_fwd     | full                    | ret x abn_wiki |  -0.74 |  -0.51 |     574 |
+| S&P 400     | no-news week                  | ret_fwd     | pyun (2016-10..2023-12) | ret            | -10.36 |  -2.19 |     378 |
+| S&P 400     | no-news week                  | ret_fwd     | pyun (2016-10..2023-12) | abn_wiki       |   0.13 |   0.08 |     378 |
+| S&P 400     | no-news week                  | ret_fwd     | pyun (2016-10..2023-12) | abn_vol        |   2.20 |   1.44 |     378 |
+| S&P 400     | no-news week                  | ret_fwd     | pyun (2016-10..2023-12) | ret x abn_wiki |  -1.66 |  -0.89 |     378 |
+| S&P 400     | no-news week                  | ret_fwd     | holdout (2024..2026)    | ret            |   0.66 |   0.13 |     149 |
+| S&P 400     | no-news week                  | ret_fwd     | holdout (2024..2026)    | abn_wiki       |   2.57 |   1.04 |     149 |
+| S&P 400     | no-news week                  | ret_fwd     | holdout (2024..2026)    | abn_vol        |   3.44 |   1.41 |     149 |
+| S&P 400     | no-news week                  | ret_fwd     | holdout (2024..2026)    | ret x abn_wiki |   1.93 |   0.71 |     149 |
+| S&P 400     | no-news week                  | abn_vol_fwd | full                    | ret            |  -0.01 |  -7.42 |     574 |
+| S&P 400     | no-news week                  | abn_vol_fwd | full                    | abn_wiki       |   0.00 |   5.13 |     574 |
+| S&P 400     | no-news week                  | abn_vol_fwd | full                    | abn_vol        |   0.14 | 100.80 |     574 |
+| S&P 400     | no-news week                  | abn_vol_fwd | pyun (2016-10..2023-12) | ret            |  -0.01 |  -6.22 |     378 |
+| S&P 400     | no-news week                  | abn_vol_fwd | pyun (2016-10..2023-12) | abn_wiki       |   0.00 |   4.21 |     378 |
+| S&P 400     | no-news week                  | abn_vol_fwd | pyun (2016-10..2023-12) | abn_vol        |   0.14 |  78.89 |     378 |
+| S&P 400     | no-news week                  | abn_vol_fwd | holdout (2024..2026)    | ret            |  -0.01 |  -4.27 |     149 |
+| S&P 400     | no-news week                  | abn_vol_fwd | holdout (2024..2026)    | abn_wiki       |   0.00 |   3.06 |     149 |
+| S&P 400     | no-news week                  | abn_vol_fwd | holdout (2024..2026)    | abn_vol        |   0.14 |  52.23 |     149 |
+| S&P 600     | news week (8-K filed)         | ret_fwd     | full                    | ret            |  -1.40 |  -0.21 |     249 |
+| S&P 600     | news week (8-K filed)         | ret_fwd     | full                    | abn_wiki       |   1.28 |   0.29 |     249 |
+| S&P 600     | news week (8-K filed)         | ret_fwd     | full                    | abn_vol        |  -7.01 |  -1.16 |     249 |
+| S&P 600     | news week (8-K filed)         | ret_fwd     | full                    | ret x abn_wiki |  -5.99 |  -1.06 |     249 |
+| S&P 600     | news week (8-K filed)         | ret_fwd     | pyun (2016-10..2023-12) | ret            |  -1.88 |  -0.19 |     116 |
+| S&P 600     | news week (8-K filed)         | ret_fwd     | pyun (2016-10..2023-12) | abn_wiki       |   1.92 |   0.30 |     116 |
+| S&P 600     | news week (8-K filed)         | ret_fwd     | pyun (2016-10..2023-12) | abn_vol        | -15.79 |  -1.64 |     116 |
+| S&P 600     | news week (8-K filed)         | ret_fwd     | pyun (2016-10..2023-12) | ret x abn_wiki |  -9.39 |  -1.15 |     116 |
+| S&P 600     | news week (8-K filed)         | ret_fwd     | holdout (2024..2026)    | ret            |  -0.98 |  -0.11 |     133 |
+| S&P 600     | news week (8-K filed)         | ret_fwd     | holdout (2024..2026)    | abn_wiki       |   0.73 |   0.12 |     133 |
+| S&P 600     | news week (8-K filed)         | ret_fwd     | holdout (2024..2026)    | abn_vol        |   0.65 |   0.09 |     133 |
+| S&P 600     | news week (8-K filed)         | ret_fwd     | holdout (2024..2026)    | ret x abn_wiki |  -3.02 |  -0.39 |     133 |
+| S&P 600     | news week (8-K filed)         | abn_vol_fwd | full                    | ret            |  -0.02 |  -4.59 |     249 |
+| S&P 600     | news week (8-K filed)         | abn_vol_fwd | full                    | abn_wiki       |   0.01 |   2.60 |     249 |
+| S&P 600     | news week (8-K filed)         | abn_vol_fwd | full                    | abn_vol        |   0.19 |  41.29 |     249 |
+| S&P 600     | news week (8-K filed)         | abn_vol_fwd | pyun (2016-10..2023-12) | ret            |  -0.01 |  -1.78 |     116 |
+| S&P 600     | news week (8-K filed)         | abn_vol_fwd | pyun (2016-10..2023-12) | abn_wiki       |   0.01 |   1.72 |     116 |
+| S&P 600     | news week (8-K filed)         | abn_vol_fwd | pyun (2016-10..2023-12) | abn_vol        |   0.19 |  27.77 |     116 |
+| S&P 600     | news week (8-K filed)         | abn_vol_fwd | holdout (2024..2026)    | ret            |  -0.02 |  -5.12 |     133 |
+| S&P 600     | news week (8-K filed)         | abn_vol_fwd | holdout (2024..2026)    | abn_wiki       |   0.01 |   1.96 |     133 |
+| S&P 600     | news week (8-K filed)         | abn_vol_fwd | holdout (2024..2026)    | abn_vol        |   0.19 |  30.84 |     133 |
+| S&P 600     | earnings week (8-K item 2.02) | ret_fwd     | full                    | ret            |   8.30 |   0.96 |      86 |
+| S&P 600     | earnings week (8-K item 2.02) | ret_fwd     | full                    | abn_wiki       |   3.31 |   0.40 |      86 |
+| S&P 600     | earnings week (8-K item 2.02) | ret_fwd     | full                    | abn_vol        |  -8.19 |  -1.02 |      86 |
+| S&P 600     | earnings week (8-K item 2.02) | ret_fwd     | full                    | ret x abn_wiki | -16.34 |  -1.45 |      86 |
+| S&P 600     | earnings week (8-K item 2.02) | ret_fwd     | pyun (2016-10..2023-12) | ret            |  24.32 |   2.49 |      37 |
+| S&P 600     | earnings week (8-K item 2.02) | ret_fwd     | pyun (2016-10..2023-12) | abn_wiki       |   1.88 |   0.12 |      37 |
+| S&P 600     | earnings week (8-K item 2.02) | ret_fwd     | pyun (2016-10..2023-12) | abn_vol        |  -1.68 |  -0.12 |      37 |
+| S&P 600     | earnings week (8-K item 2.02) | ret_fwd     | pyun (2016-10..2023-12) | ret x abn_wiki | -21.92 |  -1.25 |      37 |
+| S&P 600     | earnings week (8-K item 2.02) | ret_fwd     | holdout (2024..2026)    | ret            |  -3.80 |  -0.32 |      49 |
+| S&P 600     | earnings week (8-K item 2.02) | ret_fwd     | holdout (2024..2026)    | abn_wiki       |   4.39 |   0.50 |      49 |
+| S&P 600     | earnings week (8-K item 2.02) | ret_fwd     | holdout (2024..2026)    | abn_vol        | -13.10 |  -1.45 |      49 |
+| S&P 600     | earnings week (8-K item 2.02) | ret_fwd     | holdout (2024..2026)    | ret x abn_wiki | -12.13 |  -0.82 |      49 |
+| S&P 600     | earnings week (8-K item 2.02) | abn_vol_fwd | full                    | ret            |  -0.02 |  -2.98 |      86 |
+| S&P 600     | earnings week (8-K item 2.02) | abn_vol_fwd | full                    | abn_wiki       |   0.01 |   1.14 |      86 |
+| S&P 600     | earnings week (8-K item 2.02) | abn_vol_fwd | full                    | abn_vol        |   0.16 |  28.92 |      86 |
+| S&P 600     | earnings week (8-K item 2.02) | abn_vol_fwd | pyun (2016-10..2023-12) | ret            |  -0.00 |  -0.17 |      37 |
+| S&P 600     | earnings week (8-K item 2.02) | abn_vol_fwd | pyun (2016-10..2023-12) | abn_wiki       |   0.01 |   0.93 |      37 |
+| S&P 600     | earnings week (8-K item 2.02) | abn_vol_fwd | pyun (2016-10..2023-12) | abn_vol        |   0.17 |  23.78 |      37 |
+| S&P 600     | earnings week (8-K item 2.02) | abn_vol_fwd | holdout (2024..2026)    | ret            |  -0.03 |  -4.40 |      49 |
+| S&P 600     | earnings week (8-K item 2.02) | abn_vol_fwd | holdout (2024..2026)    | abn_wiki       |   0.00 |   0.62 |      49 |
+| S&P 600     | earnings week (8-K item 2.02) | abn_vol_fwd | holdout (2024..2026)    | abn_vol        |   0.15 |  21.95 |      49 |
+| S&P 600     | no-news week                  | ret_fwd     | full                    | ret            |   1.34 |   0.36 |     293 |
+| S&P 600     | no-news week                  | ret_fwd     | full                    | abn_wiki       |   2.02 |   1.01 |     293 |
+| S&P 600     | no-news week                  | ret_fwd     | full                    | abn_vol        |   3.23 |   1.27 |     293 |
+| S&P 600     | no-news week                  | ret_fwd     | full                    | ret x abn_wiki |   0.78 |   0.32 |     293 |
+| S&P 600     | no-news week                  | ret_fwd     | pyun (2016-10..2023-12) | ret            |   0.55 |   0.11 |     144 |
+| S&P 600     | no-news week                  | ret_fwd     | pyun (2016-10..2023-12) | abn_wiki       |   1.17 |   0.40 |     144 |
+| S&P 600     | no-news week                  | ret_fwd     | pyun (2016-10..2023-12) | abn_vol        |   4.46 |   1.23 |     144 |
+| S&P 600     | no-news week                  | ret_fwd     | pyun (2016-10..2023-12) | ret x abn_wiki |  -1.28 |  -0.33 |     144 |
+| S&P 600     | no-news week                  | ret_fwd     | holdout (2024..2026)    | ret            |   2.11 |   0.40 |     149 |
+| S&P 600     | no-news week                  | ret_fwd     | holdout (2024..2026)    | abn_wiki       |   2.84 |   1.05 |     149 |
+| S&P 600     | no-news week                  | ret_fwd     | holdout (2024..2026)    | abn_vol        |   2.03 |   0.58 |     149 |
+| S&P 600     | no-news week                  | ret_fwd     | holdout (2024..2026)    | ret x abn_wiki |   2.77 |   0.95 |     149 |
+| S&P 600     | no-news week                  | abn_vol_fwd | full                    | ret            |  -0.01 |  -5.31 |     293 |
+| S&P 600     | no-news week                  | abn_vol_fwd | full                    | abn_wiki       |   0.00 |   3.71 |     293 |
+| S&P 600     | no-news week                  | abn_vol_fwd | full                    | abn_vol        |   0.16 |  74.56 |     293 |
+| S&P 600     | no-news week                  | abn_vol_fwd | pyun (2016-10..2023-12) | ret            |  -0.02 |  -4.78 |     144 |
+| S&P 600     | no-news week                  | abn_vol_fwd | pyun (2016-10..2023-12) | abn_wiki       |   0.00 |   1.97 |     144 |
+| S&P 600     | no-news week                  | abn_vol_fwd | pyun (2016-10..2023-12) | abn_vol        |   0.16 |  52.63 |     144 |
+| S&P 600     | no-news week                  | abn_vol_fwd | holdout (2024..2026)    | ret            |  -0.01 |  -2.88 |     149 |
+| S&P 600     | no-news week                  | abn_vol_fwd | holdout (2024..2026)    | abn_wiki       |   0.01 |   3.40 |     149 |
+| S&P 600     | no-news week                  | abn_vol_fwd | holdout (2024..2026)    | abn_vol        |   0.16 |  53.12 |     149 |
+| S&P 400+600 | news week (8-K filed)         | ret_fwd     | full                    | ret            |  -9.14 |  -1.79 |     517 |
+| S&P 400+600 | news week (8-K filed)         | ret_fwd     | full                    | abn_wiki       |  -1.57 |  -0.69 |     517 |
+| S&P 400+600 | news week (8-K filed)         | ret_fwd     | full                    | abn_vol        |  -2.02 |  -0.64 |     517 |
+| S&P 400+600 | news week (8-K filed)         | ret_fwd     | full                    | ret x abn_wiki |  -4.78 |  -1.64 |     517 |
+| S&P 400+600 | news week (8-K filed)         | ret_fwd     | pyun (2016-10..2023-12) | ret            | -13.56 |  -1.88 |     337 |
+| S&P 400+600 | news week (8-K filed)         | ret_fwd     | pyun (2016-10..2023-12) | abn_wiki       |  -1.98 |  -0.68 |     337 |
+| S&P 400+600 | news week (8-K filed)         | ret_fwd     | pyun (2016-10..2023-12) | abn_vol        |  -0.95 |  -0.22 |     337 |
+| S&P 400+600 | news week (8-K filed)         | ret_fwd     | pyun (2016-10..2023-12) | ret x abn_wiki |  -3.28 |  -0.85 |     337 |
+| S&P 400+600 | news week (8-K filed)         | ret_fwd     | holdout (2024..2026)    | ret            |  -1.74 |  -0.31 |     149 |
+| S&P 400+600 | news week (8-K filed)         | ret_fwd     | holdout (2024..2026)    | abn_wiki       |  -1.08 |  -0.25 |     149 |
+| S&P 400+600 | news week (8-K filed)         | ret_fwd     | holdout (2024..2026)    | abn_vol        |  -1.92 |  -0.39 |     149 |
+| S&P 400+600 | news week (8-K filed)         | ret_fwd     | holdout (2024..2026)    | ret x abn_wiki |  -7.52 |  -1.64 |     149 |
+| S&P 400+600 | news week (8-K filed)         | abn_vol_fwd | full                    | ret            |  -0.02 |  -6.99 |     517 |
+| S&P 400+600 | news week (8-K filed)         | abn_vol_fwd | full                    | abn_wiki       |   0.00 |   1.98 |     517 |
+| S&P 400+600 | news week (8-K filed)         | abn_vol_fwd | full                    | abn_vol        |   0.18 |  56.00 |     517 |
+| S&P 400+600 | news week (8-K filed)         | abn_vol_fwd | pyun (2016-10..2023-12) | ret            |  -0.01 |  -4.75 |     337 |
+| S&P 400+600 | news week (8-K filed)         | abn_vol_fwd | pyun (2016-10..2023-12) | abn_wiki       |   0.01 |   2.32 |     337 |
+| S&P 400+600 | news week (8-K filed)         | abn_vol_fwd | pyun (2016-10..2023-12) | abn_vol        |   0.17 |  41.35 |     337 |
+| S&P 400+600 | news week (8-K filed)         | abn_vol_fwd | holdout (2024..2026)    | ret            |  -0.02 |  -6.10 |     149 |
+| S&P 400+600 | news week (8-K filed)         | abn_vol_fwd | holdout (2024..2026)    | abn_wiki       |   0.00 |   0.62 |     149 |
+| S&P 400+600 | news week (8-K filed)         | abn_vol_fwd | holdout (2024..2026)    | abn_vol        |   0.18 |  40.50 |     149 |
+| S&P 400+600 | earnings week (8-K item 2.02) | ret_fwd     | full                    | ret            |   4.81 |   0.71 |     175 |
+| S&P 400+600 | earnings week (8-K item 2.02) | ret_fwd     | full                    | abn_wiki       |  -7.87 |  -1.50 |     175 |
+| S&P 400+600 | earnings week (8-K item 2.02) | ret_fwd     | full                    | abn_vol        |  -5.34 |  -1.12 |     175 |
+| S&P 400+600 | earnings week (8-K item 2.02) | ret_fwd     | full                    | ret x abn_wiki | -10.18 |  -1.70 |     175 |
+| S&P 400+600 | earnings week (8-K item 2.02) | ret_fwd     | pyun (2016-10..2023-12) | ret            |  11.03 |   1.16 |     113 |
+| S&P 400+600 | earnings week (8-K item 2.02) | ret_fwd     | pyun (2016-10..2023-12) | abn_wiki       | -11.92 |  -1.80 |     113 |
+| S&P 400+600 | earnings week (8-K item 2.02) | ret_fwd     | pyun (2016-10..2023-12) | abn_vol        |  -0.74 |  -0.13 |     113 |
+| S&P 400+600 | earnings week (8-K item 2.02) | ret_fwd     | pyun (2016-10..2023-12) | ret x abn_wiki | -14.43 |  -2.18 |     113 |
+| S&P 400+600 | earnings week (8-K item 2.02) | ret_fwd     | holdout (2024..2026)    | ret            | -12.12 |  -1.70 |      55 |
+| S&P 400+600 | earnings week (8-K item 2.02) | ret_fwd     | holdout (2024..2026)    | abn_wiki       |   0.45 |   0.05 |      55 |
+| S&P 400+600 | earnings week (8-K item 2.02) | ret_fwd     | holdout (2024..2026)    | abn_vol        | -14.31 |  -1.66 |      55 |
+| S&P 400+600 | earnings week (8-K item 2.02) | ret_fwd     | holdout (2024..2026)    | ret x abn_wiki |  -3.64 |  -0.28 |      55 |
+| S&P 400+600 | earnings week (8-K item 2.02) | abn_vol_fwd | full                    | ret            |  -0.02 |  -6.34 |     175 |
+| S&P 400+600 | earnings week (8-K item 2.02) | abn_vol_fwd | full                    | abn_wiki       |   0.00 |   0.57 |     175 |
+| S&P 400+600 | earnings week (8-K item 2.02) | abn_vol_fwd | full                    | abn_vol        |   0.15 |  41.04 |     175 |
+| S&P 400+600 | earnings week (8-K item 2.02) | abn_vol_fwd | pyun (2016-10..2023-12) | ret            |  -0.02 |  -4.11 |     113 |
+| S&P 400+600 | earnings week (8-K item 2.02) | abn_vol_fwd | pyun (2016-10..2023-12) | abn_wiki       |  -0.00 |  -0.21 |     113 |
+| S&P 400+600 | earnings week (8-K item 2.02) | abn_vol_fwd | pyun (2016-10..2023-12) | abn_vol        |   0.15 |  30.75 |     113 |
+| S&P 400+600 | earnings week (8-K item 2.02) | abn_vol_fwd | holdout (2024..2026)    | ret            |  -0.03 |  -7.09 |      55 |
+| S&P 400+600 | earnings week (8-K item 2.02) | abn_vol_fwd | holdout (2024..2026)    | abn_wiki       |   0.01 |   1.42 |      55 |
+| S&P 400+600 | earnings week (8-K item 2.02) | abn_vol_fwd | holdout (2024..2026)    | abn_vol        |   0.15 |  25.95 |      55 |
+| S&P 400+600 | no-news week                  | ret_fwd     | full                    | ret            |  -5.37 |  -1.60 |     574 |
 | S&P 400+600 | no-news week                  | ret_fwd     | full                    | abn_wiki       |   0.35 |   0.30 |     574 |
-| S&P 400+600 | no-news week                  | ret_fwd     | full                    | abn_vol        |   2.16 |   1.77 |     574 |
-| S&P 400+600 | no-news week                  | ret_fwd     | full                    | ret x abn_wiki |  -0.25 |  -0.20 |     574 |
-| S&P 400+600 | no-news week                  | ret_fwd     | pyun (2016-10..2023-12) | ret            |  -9.39 |  -2.02 |     378 |
-| S&P 400+600 | no-news week                  | ret_fwd     | pyun (2016-10..2023-12) | abn_wiki       |  -0.34 |  -0.22 |     378 |
-| S&P 400+600 | no-news week                  | ret_fwd     | pyun (2016-10..2023-12) | abn_vol        |   2.14 |   1.38 |     378 |
-| S&P 400+600 | no-news week                  | ret_fwd     | pyun (2016-10..2023-12) | ret x abn_wiki |  -1.00 |  -0.61 |     378 |
-| S&P 400+600 | no-news week                  | ret_fwd     | holdout (2024..2026)    | ret            |   1.79 |   0.39 |     149 |
-| S&P 400+600 | no-news week                  | ret_fwd     | holdout (2024..2026)    | abn_wiki       |   2.51 |   1.40 |     149 |
-| S&P 400+600 | no-news week                  | ret_fwd     | holdout (2024..2026)    | abn_vol        |   2.50 |   1.09 |     149 |
-| S&P 400+600 | no-news week                  | ret_fwd     | holdout (2024..2026)    | ret x abn_wiki |   2.10 |   0.97 |     149 |
-| S&P 400+600 | no-news week                  | abn_vol_fwd | full                    | ret            |  -0.01 |  -7.24 |     574 |
-| S&P 400+600 | no-news week                  | abn_vol_fwd | full                    | abn_wiki       |   0.00 |   6.16 |     574 |
-| S&P 400+600 | no-news week                  | abn_vol_fwd | full                    | abn_vol        |   0.15 | 109.26 |     574 |
-| S&P 400+600 | no-news week                  | abn_vol_fwd | pyun (2016-10..2023-12) | ret            |  -0.01 |  -6.23 |     378 |
-| S&P 400+600 | no-news week                  | abn_vol_fwd | pyun (2016-10..2023-12) | abn_wiki       |   0.01 |   5.16 |     378 |
-| S&P 400+600 | no-news week                  | abn_vol_fwd | pyun (2016-10..2023-12) | abn_vol        |   0.15 |  85.33 |     378 |
-| S&P 400+600 | no-news week                  | abn_vol_fwd | holdout (2024..2026)    | ret            |  -0.01 |  -4.08 |     149 |
-| S&P 400+600 | no-news week                  | abn_vol_fwd | holdout (2024..2026)    | abn_wiki       |   0.01 |   4.14 |     149 |
-| S&P 400+600 | no-news week                  | abn_vol_fwd | holdout (2024..2026)    | abn_vol        |   0.15 |  60.60 |     149 |
+| S&P 400+600 | no-news week                  | ret_fwd     | full                    | abn_vol        |   2.29 |   1.87 |     574 |
+| S&P 400+600 | no-news week                  | ret_fwd     | full                    | ret x abn_wiki |  -0.31 |  -0.24 |     574 |
+| S&P 400+600 | no-news week                  | ret_fwd     | pyun (2016-10..2023-12) | ret            |  -9.45 |  -2.04 |     378 |
+| S&P 400+600 | no-news week                  | ret_fwd     | pyun (2016-10..2023-12) | abn_wiki       |  -0.33 |  -0.21 |     378 |
+| S&P 400+600 | no-news week                  | ret_fwd     | pyun (2016-10..2023-12) | abn_vol        |   2.28 |   1.47 |     378 |
+| S&P 400+600 | no-news week                  | ret_fwd     | pyun (2016-10..2023-12) | ret x abn_wiki |  -1.00 |  -0.60 |     378 |
+| S&P 400+600 | no-news week                  | ret_fwd     | holdout (2024..2026)    | ret            |   1.81 |   0.40 |     149 |
+| S&P 400+600 | no-news week                  | ret_fwd     | holdout (2024..2026)    | abn_wiki       |   2.57 |   1.43 |     149 |
+| S&P 400+600 | no-news week                  | ret_fwd     | holdout (2024..2026)    | abn_vol        |   2.49 |   1.09 |     149 |
+| S&P 400+600 | no-news week                  | ret_fwd     | holdout (2024..2026)    | ret x abn_wiki |   1.90 |   0.87 |     149 |
+| S&P 400+600 | no-news week                  | abn_vol_fwd | full                    | ret            |  -0.01 |  -7.29 |     574 |
+| S&P 400+600 | no-news week                  | abn_vol_fwd | full                    | abn_wiki       |   0.00 |   6.05 |     574 |
+| S&P 400+600 | no-news week                  | abn_vol_fwd | full                    | abn_vol        |   0.15 | 108.80 |     574 |
+| S&P 400+600 | no-news week                  | abn_vol_fwd | pyun (2016-10..2023-12) | ret            |  -0.01 |  -6.24 |     378 |
+| S&P 400+600 | no-news week                  | abn_vol_fwd | pyun (2016-10..2023-12) | abn_wiki       |   0.00 |   4.97 |     378 |
+| S&P 400+600 | no-news week                  | abn_vol_fwd | pyun (2016-10..2023-12) | abn_vol        |   0.15 |  84.71 |     378 |
+| S&P 400+600 | no-news week                  | abn_vol_fwd | holdout (2024..2026)    | ret            |  -0.01 |  -4.04 |     149 |
+| S&P 400+600 | no-news week                  | abn_vol_fwd | holdout (2024..2026)    | abn_wiki       |   0.01 |   4.10 |     149 |
+| S&P 400+600 | no-news week                  | abn_vol_fwd | holdout (2024..2026)    | abn_vol        |   0.15 |  60.49 |     149 |
 
 ## 3. Moat et al. (2013) market timing on SPY (S&P 500 articles)
 
@@ -1093,12 +1093,16 @@ Weekly short-term reversal (buy last week's losers, short the winners; quintiles
 
 Out-of-sample forecast quality for next-week abnormal volume (within-week R2):
 
-| universe    | forecast      |   oos_R2_xs_% |   corr |    obs |
-|:------------|:--------------|--------------:|-------:|-------:|
-| S&P 500     | pred_vol_only |        19.843 |  0.446 | 242731 |
-| S&P 500     | pred_vol_wiki |        19.873 |  0.446 | 242731 |
-| S&P 400+600 | pred_vol_only |        20.036 |  0.448 | 249682 |
-| S&P 400+600 | pred_vol_wiki |        20.058 |  0.448 | 249682 |
+| universe    | forecast           |   oos_R2_xs_% |   corr |    obs |
+|:------------|:-------------------|--------------:|-------:|-------:|
+| S&P 500     | pred_vol_only      |        19.535 |  0.442 | 242676 |
+| S&P 500     | pred_vol_wiki      |        19.566 |  0.442 | 242676 |
+| S&P 500     | pred_rich_vol      |        21.995 |  0.469 | 242676 |
+| S&P 500     | pred_rich_vol_wiki |        22.018 |  0.469 | 242676 |
+| S&P 400+600 | pred_vol_only      |        20.027 |  0.448 | 249644 |
+| S&P 400+600 | pred_vol_wiki      |        20.051 |  0.448 | 249644 |
+| S&P 400+600 | pred_rich_vol      |        22.773 |  0.477 | 249644 |
+| S&P 400+600 | pred_rich_vol_wiki |        22.794 |  0.477 | 249644 |
 
 Strategy results (full sample; all periods in `cost_test_v5.csv`):
 
@@ -1112,10 +1116,10 @@ Strategy results (full sample; all periods in `cost_test_v5.csv`):
 | S&P 500     | (b) high predicted volume, volume-only model        | $10m per leg  |        11.345 |     1.552 |       28.016 |         21.131 |         3.443 |      -3.741 |  -0.566 |
 | S&P 500     | (b) high predicted volume, volume-only model        | $100m per leg |        11.345 |     1.552 |       73.707 |         66.822 |         3.443 |     -24.152 |  -4.317 |
 | S&P 500     | (b) high predicted volume, volume-only model        | $1bn per leg  |        11.345 |     1.552 |      218.194 |        211.309 |         3.443 |     -64.560 | -17.147 |
-| S&P 500     | (c) high predicted volume, volume + Wikipedia model | spread only   |        10.860 |     1.492 |        6.884 |          0.000 |         3.442 |       6.968 |   0.975 |
-| S&P 500     | (c) high predicted volume, volume + Wikipedia model | $10m per leg  |        10.860 |     1.492 |       28.030 |         21.146 |         3.442 |      -4.168 |  -0.633 |
-| S&P 500     | (c) high predicted volume, volume + Wikipedia model | $100m per leg |        10.860 |     1.492 |       73.754 |         66.870 |         3.442 |     -24.503 |  -4.396 |
-| S&P 500     | (c) high predicted volume, volume + Wikipedia model | $1bn per leg  |        10.860 |     1.492 |      218.346 |        211.462 |         3.442 |     -64.746 | -17.230 |
+| S&P 500     | (c) high predicted volume, volume + Wikipedia model | spread only   |        10.775 |     1.480 |        6.883 |          0.000 |         3.442 |       6.886 |   0.963 |
+| S&P 500     | (c) high predicted volume, volume + Wikipedia model | $10m per leg  |        10.775 |     1.480 |       28.025 |         21.142 |         3.442 |      -4.239 |  -0.644 |
+| S&P 500     | (c) high predicted volume, volume + Wikipedia model | $100m per leg |        10.775 |     1.480 |       73.740 |         66.857 |         3.442 |     -24.556 |  -4.404 |
+| S&P 500     | (c) high predicted volume, volume + Wikipedia model | $1bn per leg  |        10.775 |     1.480 |      218.302 |        211.419 |         3.442 |     -64.765 | -17.223 |
 | S&P 500     | (d) oracle: high realized next-week volume          | spread only   |        -7.978 |    -1.080 |        6.587 |          0.000 |         3.294 |     -11.083 |  -1.527 |
 | S&P 500     | (d) oracle: high realized next-week volume          | $10m per leg  |        -7.978 |    -1.080 |       27.493 |         20.905 |         3.294 |     -20.271 |  -3.011 |
 | S&P 500     | (d) oracle: high realized next-week volume          | $100m per leg |        -7.978 |    -1.080 |       72.696 |         66.108 |         3.294 |     -37.070 |  -6.419 |
@@ -1128,10 +1132,10 @@ Strategy results (full sample; all periods in `cost_test_v5.csv`):
 | S&P 400+600 | (b) high predicted volume, volume-only model        | $10m per leg  |        11.523 |     1.519 |       97.421 |         72.792 |         3.402 |     -32.897 |  -6.076 |
 | S&P 400+600 | (b) high predicted volume, volume-only model        | $100m per leg |        11.523 |     1.519 |      254.817 |        230.188 |         3.402 |     -70.780 | -19.750 |
 | S&P 400+600 | (b) high predicted volume, volume-only model        | $1bn per leg  |        11.523 |     1.519 |      752.547 |        727.918 |         3.402 |     -98.075 | -31.073 |
-| S&P 400+600 | (c) high predicted volume, volume + Wikipedia model | spread only   |        12.123 |     1.559 |       24.634 |          0.000 |         3.403 |      -1.345 |  -0.184 |
-| S&P 400+600 | (c) high predicted volume, volume + Wikipedia model | $10m per leg  |        12.123 |     1.559 |       97.432 |         72.798 |         3.403 |     -32.536 |  -5.868 |
-| S&P 400+600 | (c) high predicted volume, volume + Wikipedia model | $100m per leg |        12.123 |     1.559 |      254.842 |        230.209 |         3.403 |     -70.623 | -19.503 |
-| S&P 400+600 | (c) high predicted volume, volume + Wikipedia model | $1bn per leg  |        12.123 |     1.559 |      752.617 |        727.984 |         3.403 |     -98.065 | -31.669 |
+| S&P 400+600 | (c) high predicted volume, volume + Wikipedia model | spread only   |        12.175 |     1.569 |       24.639 |          0.000 |         3.403 |      -1.302 |  -0.179 |
+| S&P 400+600 | (c) high predicted volume, volume + Wikipedia model | $10m per leg  |        12.175 |     1.569 |       97.456 |         72.818 |         3.403 |     -32.513 |  -5.880 |
+| S&P 400+600 | (c) high predicted volume, volume + Wikipedia model | $100m per leg |        12.175 |     1.569 |      254.908 |        230.269 |         3.403 |     -70.619 | -19.584 |
+| S&P 400+600 | (c) high predicted volume, volume + Wikipedia model | $1bn per leg  |        12.175 |     1.569 |      752.814 |        728.175 |         3.403 |     -98.066 | -31.689 |
 | S&P 400+600 | (d) oracle: high realized next-week volume          | spread only   |        -8.588 |    -1.143 |       23.667 |          0.000 |         3.274 |     -19.202 |  -2.714 |
 | S&P 400+600 | (d) oracle: high realized next-week volume          | $10m per leg  |        -8.588 |    -1.143 |       95.410 |         71.743 |         3.274 |     -44.521 |  -8.030 |
 | S&P 400+600 | (d) oracle: high realized next-week volume          | $100m per leg |        -8.588 |    -1.143 |      250.537 |        226.870 |         3.274 |     -75.622 | -19.859 |
@@ -1141,30 +1145,30 @@ Like-for-like test, (c) minus (b): same number of stocks, so any difference come
 
 | universe    | costs         | period                  |   same_stocks_% |   c_minus_b_net_bp_wk |      t |   c_minus_b_cost_bp_wk |
 |:------------|:--------------|:------------------------|----------------:|----------------------:|-------:|-----------------------:|
-| S&P 500     | spread only   | full                    |          98.852 |                -0.839 | -1.253 |                 -0.002 |
-| S&P 500     | spread only   | pyun (2016-10..2023-12) |          98.852 |                -0.093 | -0.115 |                  0.002 |
-| S&P 500     | spread only   | holdout (2024..2026)    |          98.852 |                -2.510 | -2.125 |                 -0.010 |
-| S&P 500     | $10m per leg  | full                    |          98.852 |                -0.855 | -1.279 |                  0.014 |
-| S&P 500     | $10m per leg  | pyun (2016-10..2023-12) |          98.852 |                -0.133 | -0.165 |                  0.042 |
-| S&P 500     | $10m per leg  | holdout (2024..2026)    |          98.852 |                -2.465 | -2.092 |                 -0.055 |
-| S&P 500     | $100m per leg | full                    |          98.852 |                -0.888 | -1.334 |                  0.047 |
-| S&P 500     | $100m per leg | pyun (2016-10..2023-12) |          98.852 |                -0.221 | -0.273 |                  0.129 |
-| S&P 500     | $100m per leg | holdout (2024..2026)    |          98.852 |                -2.367 | -2.017 |                 -0.154 |
-| S&P 500     | $1bn per leg  | full                    |          98.852 |                -0.992 | -1.483 |                  0.152 |
-| S&P 500     | $1bn per leg  | pyun (2016-10..2023-12) |          98.852 |                -0.497 | -0.608 |                  0.406 |
-| S&P 500     | $1bn per leg  | holdout (2024..2026)    |          98.852 |                -2.056 | -1.744 |                 -0.464 |
-| S&P 400+600 | spread only   | full                    |          98.715 |                 1.030 |  1.029 |                  0.005 |
-| S&P 400+600 | spread only   | pyun (2016-10..2023-12) |          98.715 |                 1.346 |  1.078 |                  0.001 |
-| S&P 400+600 | spread only   | holdout (2024..2026)    |          98.715 |                 0.111 |  0.068 |                  0.016 |
-| S&P 400+600 | $10m per leg  | full                    |          98.715 |                 1.023 |  1.015 |                  0.011 |
-| S&P 400+600 | $10m per leg  | pyun (2016-10..2023-12) |          98.715 |                 1.389 |  1.099 |                 -0.041 |
-| S&P 400+600 | $10m per leg  | holdout (2024..2026)    |          98.715 |                -0.018 | -0.011 |                  0.145 |
-| S&P 400+600 | $100m per leg | full                    |          98.715 |                 1.009 |  0.967 |                  0.025 |
-| S&P 400+600 | $100m per leg | pyun (2016-10..2023-12) |          98.715 |                 1.480 |  1.119 |                 -0.132 |
-| S&P 400+600 | $100m per leg | holdout (2024..2026)    |          98.715 |                -0.297 | -0.187 |                  0.424 |
-| S&P 400+600 | $1bn per leg  | full                    |          98.715 |                 0.964 |  0.740 |                  0.070 |
-| S&P 400+600 | $1bn per leg  | pyun (2016-10..2023-12) |          98.715 |                 1.769 |  1.030 |                 -0.421 |
-| S&P 400+600 | $1bn per leg  | holdout (2024..2026)    |          98.715 |                -1.179 | -0.766 |                  1.306 |
+| S&P 500     | spread only   | full                    |          98.888 |                -0.987 | -1.528 |                 -0.002 |
+| S&P 500     | spread only   | pyun (2016-10..2023-12) |          98.888 |                -0.215 | -0.278 |                  0.001 |
+| S&P 500     | spread only   | holdout (2024..2026)    |          98.888 |                -2.780 | -2.407 |                 -0.011 |
+| S&P 500     | $10m per leg  | full                    |          98.888 |                -0.998 | -1.548 |                  0.009 |
+| S&P 500     | $10m per leg  | pyun (2016-10..2023-12) |          98.888 |                -0.253 | -0.326 |                  0.038 |
+| S&P 500     | $10m per leg  | holdout (2024..2026)    |          98.888 |                -2.728 | -2.366 |                 -0.063 |
+| S&P 500     | $100m per leg | full                    |          98.888 |                -1.022 | -1.588 |                  0.033 |
+| S&P 500     | $100m per leg | pyun (2016-10..2023-12) |          98.888 |                -0.334 | -0.430 |                  0.119 |
+| S&P 500     | $100m per leg | holdout (2024..2026)    |          98.888 |                -2.616 | -2.274 |                 -0.176 |
+| S&P 500     | $1bn per leg  | full                    |          98.888 |                -1.097 | -1.687 |                  0.108 |
+| S&P 500     | $1bn per leg  | pyun (2016-10..2023-12) |          98.888 |                -0.589 | -0.745 |                  0.375 |
+| S&P 500     | $1bn per leg  | holdout (2024..2026)    |          98.888 |                -2.259 | -1.947 |                 -0.532 |
+| S&P 400+600 | spread only   | full                    |          98.756 |                 1.114 |  1.147 |                  0.010 |
+| S&P 400+600 | spread only   | pyun (2016-10..2023-12) |          98.756 |                 1.541 |  1.285 |                  0.007 |
+| S&P 400+600 | spread only   | holdout (2024..2026)    |          98.756 |                 0.077 |  0.047 |                  0.017 |
+| S&P 400+600 | $10m per leg  | full                    |          98.756 |                 1.088 |  1.115 |                  0.035 |
+| S&P 400+600 | $10m per leg  | pyun (2016-10..2023-12) |          98.756 |                 1.560 |  1.290 |                 -0.013 |
+| S&P 400+600 | $10m per leg  | holdout (2024..2026)    |          98.756 |                -0.064 | -0.039 |                  0.159 |
+| S&P 400+600 | $100m per leg | full                    |          98.756 |                 1.033 |  1.026 |                  0.091 |
+| S&P 400+600 | $100m per leg | pyun (2016-10..2023-12) |          98.756 |                 1.602 |  1.270 |                 -0.055 |
+| S&P 400+600 | $100m per leg | holdout (2024..2026)    |          98.756 |                -0.370 | -0.232 |                  0.465 |
+| S&P 400+600 | $1bn per leg  | full                    |          98.756 |                 0.857 |  0.689 |                  0.267 |
+| S&P 400+600 | $1bn per leg  | pyun (2016-10..2023-12) |          98.756 |                 1.735 |  1.066 |                 -0.188 |
+| S&P 400+600 | $1bn per leg  | holdout (2024..2026)    |          98.756 |                -1.337 | -0.864 |                  1.431 |
 
 ## 5. Earnings announcements: announcement premium and post-earnings drift
 
@@ -1174,170 +1178,170 @@ Events: 8-K item 2.02 filings (one per company-quarter), reaction day t0 = first
 
 | universe    |   expected announcer-weeks |   announced in expected week_% |
 |:------------|---------------------------:|-------------------------------:|
-| S&P 500     |                      18686 |                         67.981 |
-| S&P 400+600 |                      17801 |                         67.356 |
+| S&P 500     |                      18685 |                         67.942 |
+| S&P 400+600 |                      17802 |                         67.330 |
 
 | universe    | strategy                               | costs        | period                  |   gross_ann_% |   gross_t |   alpha7f_t |   turnover_wk |   net_ann_% |   net_t |
 |:------------|:---------------------------------------|:-------------|:------------------------|--------------:|----------:|------------:|--------------:|------------:|--------:|
-| S&P 500     | all expected announcers                | spread only  | full                    |        -0.944 |    -0.202 |      -0.043 |         2.263 |      -3.942 |  -0.857 |
-| S&P 500     | all expected announcers                | spread only  | pyun (2016-10..2023-12) |         1.107 |     0.218 |       0.350 |         2.266 |      -2.105 |  -0.420 |
-| S&P 500     | all expected announcers                | spread only  | holdout (2024..2026)    |        -6.968 |    -0.684 |      -0.964 |         2.258 |      -9.427 |  -0.939 |
-| S&P 500     | all expected announcers                | $10m per leg | full                    |        -0.944 |    -0.202 |     nan     |         2.263 |     -13.604 |  -3.123 |
-| S&P 500     | all expected announcers                | $10m per leg | pyun (2016-10..2023-12) |         1.107 |     0.218 |     nan     |         2.266 |     -12.254 |  -2.658 |
-| S&P 500     | all expected announcers                | $10m per leg | holdout (2024..2026)    |        -6.968 |    -0.684 |     nan     |         2.258 |     -17.919 |  -1.818 |
-| S&P 500     | high expected Wikipedia attention (T3) | spread only  | full                    |        -3.478 |    -0.509 |      -0.485 |         2.390 |      -6.475 |  -0.963 |
-| S&P 500     | high expected Wikipedia attention (T3) | spread only  | pyun (2016-10..2023-12) |        -0.464 |    -0.073 |      -0.091 |         2.393 |      -3.723 |  -0.595 |
-| S&P 500     | high expected Wikipedia attention (T3) | spread only  | holdout (2024..2026)    |       -10.103 |    -0.609 |      -0.527 |         2.382 |     -12.538 |  -0.765 |
-| S&P 500     | high expected Wikipedia attention (T3) | $10m per leg | full                    |        -3.478 |    -0.509 |     nan     |         2.390 |     -16.907 |  -2.656 |
-| S&P 500     | high expected Wikipedia attention (T3) | $10m per leg | pyun (2016-10..2023-12) |        -0.464 |    -0.073 |     nan     |         2.393 |     -15.068 |  -2.532 |
-| S&P 500     | high expected Wikipedia attention (T3) | $10m per leg | holdout (2024..2026)    |       -10.103 |    -0.609 |     nan     |         2.382 |     -21.007 |  -1.346 |
-| S&P 500     | low expected Wikipedia attention (T1)  | spread only  | full                    |        11.724 |     1.449 |       1.481 |         2.409 |       8.251 |   1.034 |
-| S&P 500     | low expected Wikipedia attention (T1)  | spread only  | pyun (2016-10..2023-12) |        -1.007 |    -0.164 |      -0.002 |         2.408 |      -4.247 |  -0.703 |
-| S&P 500     | low expected Wikipedia attention (T1)  | spread only  | holdout (2024..2026)    |        51.249 |     2.056 |       1.865 |         2.413 |      47.172 |   1.918 |
-| S&P 500     | low expected Wikipedia attention (T1)  | $10m per leg | full                    |        11.724 |     1.449 |     nan     |         2.409 |      -5.200 |  -0.701 |
-| S&P 500     | low expected Wikipedia attention (T1)  | $10m per leg | pyun (2016-10..2023-12) |        -1.007 |    -0.164 |     nan     |         2.408 |     -16.019 |  -2.919 |
-| S&P 500     | low expected Wikipedia attention (T1)  | $10m per leg | holdout (2024..2026)    |        51.249 |     2.056 |     nan     |         2.413 |      28.398 |   1.228 |
-| S&P 500     | high expected volume (T3)              | spread only  | full                    |        -1.443 |    -0.214 |      -0.230 |         2.331 |      -4.622 |  -0.698 |
-| S&P 500     | high expected volume (T3)              | spread only  | pyun (2016-10..2023-12) |        -5.612 |    -0.739 |      -0.872 |         2.329 |      -8.832 |  -1.182 |
-| S&P 500     | high expected volume (T3)              | spread only  | holdout (2024..2026)    |         6.566 |     0.461 |       0.252 |         2.332 |       3.622 |   0.258 |
-| S&P 500     | high expected volume (T3)              | $10m per leg | full                    |        -1.443 |    -0.214 |     nan     |         2.331 |     -16.369 |  -2.616 |
-| S&P 500     | high expected volume (T3)              | $10m per leg | pyun (2016-10..2023-12) |        -5.612 |    -0.739 |     nan     |         2.329 |     -20.641 |  -2.937 |
-| S&P 500     | high expected volume (T3)              | $10m per leg | holdout (2024..2026)    |         6.566 |     0.461 |     nan     |         2.332 |      -7.601 |  -0.571 |
-| S&P 500     | low expected volume (T1)               | spread only  | full                    |        -0.911 |    -0.192 |      -0.173 |         2.468 |      -3.859 |  -0.823 |
-| S&P 500     | low expected volume (T1)               | spread only  | pyun (2016-10..2023-12) |        -5.672 |    -1.131 |      -1.177 |         2.480 |      -8.625 |  -1.744 |
-| S&P 500     | low expected volume (T1)               | spread only  | holdout (2024..2026)    |         9.241 |     0.851 |       1.000 |         2.455 |       6.369 |   0.595 |
-| S&P 500     | low expected volume (T1)               | $10m per leg | full                    |        -0.911 |    -0.192 |     nan     |         2.468 |     -13.148 |  -2.861 |
-| S&P 500     | low expected volume (T1)               | $10m per leg | pyun (2016-10..2023-12) |        -5.672 |    -1.131 |     nan     |         2.480 |     -17.973 |  -3.677 |
-| S&P 500     | low expected volume (T1)               | $10m per leg | holdout (2024..2026)    |         9.241 |     0.851 |     nan     |         2.455 |      -2.772 |  -0.269 |
-| S&P 400+600 | all expected announcers                | spread only  | full                    |         1.966 |     0.351 |       0.687 |         2.246 |      -5.884 |  -1.090 |
-| S&P 400+600 | all expected announcers                | spread only  | pyun (2016-10..2023-12) |         1.714 |     0.256 |       0.515 |         2.244 |      -5.739 |  -0.887 |
-| S&P 400+600 | all expected announcers                | spread only  | holdout (2024..2026)    |         3.464 |     0.330 |       0.512 |         2.245 |      -5.331 |  -0.531 |
-| S&P 400+600 | all expected announcers                | $10m per leg | full                    |         1.966 |     0.351 |     nan     |         2.246 |     -35.844 |  -7.380 |
-| S&P 400+600 | all expected announcers                | $10m per leg | pyun (2016-10..2023-12) |         1.714 |     0.256 |     nan     |         2.244 |     -37.562 |  -6.315 |
-| S&P 400+600 | all expected announcers                | $10m per leg | holdout (2024..2026)    |         3.464 |     0.330 |     nan     |         2.245 |     -32.040 |  -3.682 |
-| S&P 400+600 | high expected Wikipedia attention (T3) | spread only  | full                    |       -11.056 |    -1.061 |      -0.911 |         2.331 |     -18.147 |  -1.815 |
-| S&P 400+600 | high expected Wikipedia attention (T3) | spread only  | pyun (2016-10..2023-12) |       -17.017 |    -1.672 |      -1.722 |         2.343 |     -23.313 |  -2.382 |
-| S&P 400+600 | high expected Wikipedia attention (T3) | spread only  | holdout (2024..2026)    |        -1.185 |    -0.054 |       0.234 |         2.313 |      -9.636 |  -0.461 |
-| S&P 400+600 | high expected Wikipedia attention (T3) | $10m per leg | full                    |       -11.056 |    -1.061 |     nan     |         2.331 |     -46.100 |  -5.305 |
-| S&P 400+600 | high expected Wikipedia attention (T3) | $10m per leg | pyun (2016-10..2023-12) |       -17.017 |    -1.672 |     nan     |         2.343 |     -50.868 |  -5.810 |
-| S&P 400+600 | high expected Wikipedia attention (T3) | $10m per leg | holdout (2024..2026)    |        -1.185 |    -0.054 |     nan     |         2.313 |     -37.974 |  -2.118 |
-| S&P 400+600 | low expected Wikipedia attention (T1)  | spread only  | full                    |         9.787 |     1.058 |       1.405 |         2.423 |       0.412 |   0.046 |
-| S&P 400+600 | low expected Wikipedia attention (T1)  | spread only  | pyun (2016-10..2023-12) |         9.370 |     0.831 |       1.485 |         2.434 |       0.414 |   0.038 |
-| S&P 400+600 | low expected Wikipedia attention (T1)  | spread only  | holdout (2024..2026)    |        10.478 |     0.675 |       0.508 |         2.404 |       0.407 |   0.027 |
-| S&P 400+600 | low expected Wikipedia attention (T1)  | $10m per leg | full                    |         9.787 |     1.058 |     nan     |         2.423 |     -35.031 |  -4.628 |
-| S&P 400+600 | low expected Wikipedia attention (T1)  | $10m per leg | pyun (2016-10..2023-12) |         9.370 |     0.831 |     nan     |         2.434 |     -35.956 |  -3.743 |
-| S&P 400+600 | low expected Wikipedia attention (T1)  | $10m per leg | holdout (2024..2026)    |        10.478 |     0.675 |     nan     |         2.404 |     -33.476 |  -2.784 |
-| S&P 400+600 | high expected volume (T3)              | spread only  | full                    |         5.866 |     0.589 |       0.907 |         2.307 |      -2.539 |  -0.266 |
-| S&P 400+600 | high expected volume (T3)              | spread only  | pyun (2016-10..2023-12) |         2.007 |     0.167 |       0.308 |         2.325 |      -5.787 |  -0.500 |
-| S&P 400+600 | high expected volume (T3)              | spread only  | holdout (2024..2026)    |        12.107 |     0.724 |       1.095 |         2.280 |       2.691 |   0.168 |
-| S&P 400+600 | high expected volume (T3)              | $10m per leg | full                    |         5.866 |     0.589 |     nan     |         2.307 |     -36.724 |  -4.498 |
-| S&P 400+600 | high expected volume (T3)              | $10m per leg | pyun (2016-10..2023-12) |         2.007 |     0.167 |     nan     |         2.325 |     -40.135 |  -4.085 |
-| S&P 400+600 | high expected volume (T3)              | $10m per leg | holdout (2024..2026)    |        12.107 |     0.724 |     nan     |         2.280 |     -31.081 |  -2.224 |
-| S&P 400+600 | low expected volume (T1)               | spread only  | full                    |         5.537 |     0.658 |       0.475 |         2.444 |      -3.508 |  -0.437 |
-| S&P 400+600 | low expected volume (T1)               | spread only  | pyun (2016-10..2023-12) |         0.787 |     0.072 |       0.069 |         2.443 |      -7.428 |  -0.709 |
-| S&P 400+600 | low expected volume (T1)               | spread only  | holdout (2024..2026)    |        16.190 |     1.462 |       1.504 |         2.445 |       5.224 |   0.496 |
-| S&P 400+600 | low expected volume (T1)               | $10m per leg | full                    |         5.537 |     0.658 |     nan     |         2.444 |     -36.242 |  -5.141 |
-| S&P 400+600 | low expected volume (T1)               | $10m per leg | pyun (2016-10..2023-12) |         0.787 |     0.072 |     nan     |         2.443 |     -40.642 |  -4.409 |
-| S&P 400+600 | low expected volume (T1)               | $10m per leg | holdout (2024..2026)    |        16.190 |     1.462 |     nan     |         2.445 |     -25.983 |  -3.053 |
+| S&P 500     | all expected announcers                | spread only  | full                    |        -1.248 |    -0.272 |      -0.116 |         2.263 |      -4.238 |  -0.938 |
+| S&P 500     | all expected announcers                | spread only  | pyun (2016-10..2023-12) |         0.572 |     0.115 |       0.244 |         2.266 |      -2.625 |  -0.537 |
+| S&P 500     | all expected announcers                | spread only  | holdout (2024..2026)    |        -6.790 |    -0.672 |      -0.942 |         2.258 |      -9.253 |  -0.929 |
+| S&P 500     | all expected announcers                | $10m per leg | full                    |        -1.248 |    -0.272 |     nan     |         2.263 |     -13.904 |  -3.245 |
+| S&P 500     | all expected announcers                | $10m per leg | pyun (2016-10..2023-12) |         0.572 |     0.115 |     nan     |         2.266 |     -12.771 |  -2.833 |
+| S&P 500     | all expected announcers                | $10m per leg | holdout (2024..2026)    |        -6.790 |    -0.672 |     nan     |         2.258 |     -17.759 |  -1.816 |
+| S&P 500     | high expected Wikipedia attention (T3) | spread only  | full                    |        -2.990 |    -0.445 |      -0.410 |         2.389 |      -6.011 |  -0.909 |
+| S&P 500     | high expected Wikipedia attention (T3) | spread only  | pyun (2016-10..2023-12) |         0.269 |     0.044 |       0.053 |         2.392 |      -3.027 |  -0.503 |
+| S&P 500     | high expected Wikipedia attention (T3) | spread only  | holdout (2024..2026)    |       -10.127 |    -0.613 |      -0.551 |         2.382 |     -12.561 |  -0.770 |
+| S&P 500     | high expected Wikipedia attention (T3) | $10m per leg | full                    |        -2.990 |    -0.445 |     nan     |         2.389 |     -16.549 |  -2.650 |
+| S&P 500     | high expected Wikipedia attention (T3) | $10m per leg | pyun (2016-10..2023-12) |         0.269 |     0.044 |     nan     |         2.392 |     -14.541 |  -2.554 |
+| S&P 500     | high expected Wikipedia attention (T3) | $10m per leg | holdout (2024..2026)    |       -10.127 |    -0.613 |     nan     |         2.382 |     -21.012 |  -1.353 |
+| S&P 500     | low expected Wikipedia attention (T1)  | spread only  | full                    |        10.531 |     1.304 |       1.383 |         2.409 |       7.098 |   0.891 |
+| S&P 500     | low expected Wikipedia attention (T1)  | spread only  | pyun (2016-10..2023-12) |        -2.950 |    -0.493 |      -0.230 |         2.408 |      -6.128 |  -1.040 |
+| S&P 500     | low expected Wikipedia attention (T1)  | spread only  | holdout (2024..2026)    |        52.789 |     2.118 |       1.983 |         2.413 |      48.683 |   1.979 |
+| S&P 500     | low expected Wikipedia attention (T1)  | $10m per leg | full                    |        10.531 |     1.304 |     nan     |         2.409 |      -6.199 |  -0.837 |
+| S&P 500     | low expected Wikipedia attention (T1)  | $10m per leg | pyun (2016-10..2023-12) |        -2.950 |    -0.493 |     nan     |         2.408 |     -17.646 |  -3.304 |
+| S&P 500     | low expected Wikipedia attention (T1)  | $10m per leg | holdout (2024..2026)    |        52.789 |     2.118 |     nan     |         2.413 |      29.689 |   1.282 |
+| S&P 500     | high expected volume (T3)              | spread only  | full                    |        -0.493 |    -0.074 |      -0.086 |         2.330 |      -3.708 |  -0.564 |
+| S&P 500     | high expected volume (T3)              | spread only  | pyun (2016-10..2023-12) |        -4.446 |    -0.594 |      -0.721 |         2.327 |      -7.713 |  -1.048 |
+| S&P 500     | high expected volume (T3)              | spread only  | holdout (2024..2026)    |         6.934 |     0.484 |       0.284 |         2.332 |       3.981 |   0.282 |
+| S&P 500     | high expected volume (T3)              | $10m per leg | full                    |        -0.493 |    -0.074 |     nan     |         2.330 |     -15.573 |  -2.511 |
+| S&P 500     | high expected volume (T3)              | $10m per leg | pyun (2016-10..2023-12) |        -4.446 |    -0.594 |     nan     |         2.327 |     -19.672 |  -2.843 |
+| S&P 500     | high expected volume (T3)              | $10m per leg | holdout (2024..2026)    |         6.934 |     0.484 |     nan     |         2.332 |      -7.275 |  -0.542 |
+| S&P 500     | low expected volume (T1)               | spread only  | full                    |        -1.532 |    -0.319 |      -0.286 |         2.470 |      -4.483 |  -0.946 |
+| S&P 500     | low expected volume (T1)               | spread only  | pyun (2016-10..2023-12) |        -6.817 |    -1.319 |      -1.339 |         2.483 |      -9.760 |  -1.916 |
+| S&P 500     | low expected volume (T1)               | spread only  | holdout (2024..2026)    |         9.846 |     0.937 |       1.065 |         2.455 |       6.943 |   0.670 |
+| S&P 500     | low expected volume (T1)               | $10m per leg | full                    |        -1.532 |    -0.319 |     nan     |         2.470 |     -13.561 |  -2.916 |
+| S&P 500     | low expected volume (T1)               | $10m per leg | pyun (2016-10..2023-12) |        -6.817 |    -1.319 |     nan     |         2.483 |     -18.747 |  -3.728 |
+| S&P 500     | low expected volume (T1)               | $10m per leg | holdout (2024..2026)    |         9.846 |     0.937 |     nan     |         2.455 |      -2.342 |  -0.234 |
+| S&P 400+600 | all expected announcers                | spread only  | full                    |         0.161 |     0.029 |       0.338 |         2.245 |      -7.550 |  -1.422 |
+| S&P 400+600 | all expected announcers                | spread only  | pyun (2016-10..2023-12) |        -1.695 |    -0.262 |      -0.001 |         2.242 |      -8.901 |  -1.424 |
+| S&P 400+600 | all expected announcers                | spread only  | holdout (2024..2026)    |         4.802 |     0.451 |       0.604 |         2.245 |      -4.105 |  -0.403 |
+| S&P 400+600 | all expected announcers                | $10m per leg | full                    |         0.161 |     0.029 |     nan     |         2.245 |     -36.948 |  -7.720 |
+| S&P 400+600 | all expected announcers                | $10m per leg | pyun (2016-10..2023-12) |        -1.695 |    -0.262 |     nan     |         2.242 |     -39.603 |  -6.894 |
+| S&P 400+600 | all expected announcers                | $10m per leg | holdout (2024..2026)    |         4.802 |     0.451 |     nan     |         2.245 |     -31.111 |  -3.524 |
+| S&P 400+600 | high expected Wikipedia attention (T3) | spread only  | full                    |        -8.982 |    -0.878 |      -0.709 |         2.329 |     -16.233 |  -1.655 |
+| S&P 400+600 | high expected Wikipedia attention (T3) | spread only  | pyun (2016-10..2023-12) |       -14.603 |    -1.437 |      -1.501 |         2.340 |     -21.069 |  -2.158 |
+| S&P 400+600 | high expected Wikipedia attention (T3) | spread only  | holdout (2024..2026)    |         0.324 |     0.015 |       0.319 |         2.313 |      -8.269 |  -0.407 |
+| S&P 400+600 | high expected Wikipedia attention (T3) | $10m per leg | full                    |        -8.982 |    -0.878 |     nan     |         2.329 |     -44.881 |  -5.278 |
+| S&P 400+600 | high expected Wikipedia attention (T3) | $10m per leg | pyun (2016-10..2023-12) |       -14.603 |    -1.437 |     nan     |         2.340 |     -49.547 |  -5.698 |
+| S&P 400+600 | high expected Wikipedia attention (T3) | $10m per leg | holdout (2024..2026)    |         0.324 |     0.015 |     nan     |         2.313 |     -36.914 |  -2.123 |
+| S&P 400+600 | low expected Wikipedia attention (T1)  | spread only  | full                    |         5.869 |     0.700 |       1.070 |         2.422 |      -3.177 |  -0.396 |
+| S&P 400+600 | low expected Wikipedia attention (T1)  | spread only  | pyun (2016-10..2023-12) |         6.084 |     0.577 |       1.306 |         2.428 |      -2.618 |  -0.259 |
+| S&P 400+600 | low expected Wikipedia attention (T1)  | spread only  | holdout (2024..2026)    |         5.490 |     0.401 |       0.109 |         2.413 |      -4.153 |  -0.317 |
+| S&P 400+600 | low expected Wikipedia attention (T1)  | $10m per leg | full                    |         5.869 |     0.700 |     nan     |         2.422 |     -37.101 |  -5.315 |
+| S&P 400+600 | low expected Wikipedia attention (T1)  | $10m per leg | pyun (2016-10..2023-12) |         6.084 |     0.577 |     nan     |         2.428 |     -37.786 |  -4.142 |
+| S&P 400+600 | low expected Wikipedia attention (T1)  | $10m per leg | holdout (2024..2026)    |         5.490 |     0.401 |     nan     |         2.413 |     -35.875 |  -3.388 |
+| S&P 400+600 | high expected volume (T3)              | spread only  | full                    |         5.906 |     0.601 |       0.908 |         2.307 |      -2.510 |  -0.266 |
+| S&P 400+600 | high expected volume (T3)              | spread only  | pyun (2016-10..2023-12) |         3.130 |     0.260 |       0.384 |         2.326 |      -4.759 |  -0.411 |
+| S&P 400+600 | high expected volume (T3)              | spread only  | holdout (2024..2026)    |        10.312 |     0.633 |       1.003 |         2.280 |       1.042 |   0.067 |
+| S&P 400+600 | high expected volume (T3)              | $10m per leg | full                    |         5.906 |     0.601 |     nan     |         2.307 |     -36.666 |  -4.527 |
+| S&P 400+600 | high expected volume (T3)              | $10m per leg | pyun (2016-10..2023-12) |         3.130 |     0.260 |     nan     |         2.326 |     -39.504 |  -4.005 |
+| S&P 400+600 | high expected volume (T3)              | $10m per leg | holdout (2024..2026)    |        10.312 |     0.633 |     nan     |         2.280 |     -32.054 |  -2.341 |
+| S&P 400+600 | low expected volume (T1)               | spread only  | full                    |         6.612 |     0.809 |       0.501 |         2.446 |      -2.539 |  -0.327 |
+| S&P 400+600 | low expected volume (T1)               | spread only  | pyun (2016-10..2023-12) |        -0.054 |    -0.005 |      -0.037 |         2.445 |      -8.202 |  -0.823 |
+| S&P 400+600 | low expected volume (T1)               | spread only  | holdout (2024..2026)    |        21.870 |     2.001 |       1.842 |         2.449 |      10.330 |   0.994 |
+| S&P 400+600 | low expected volume (T1)               | $10m per leg | full                    |         6.612 |     0.809 |     nan     |         2.446 |     -34.797 |  -4.951 |
+| S&P 400+600 | low expected volume (T1)               | $10m per leg | pyun (2016-10..2023-12) |        -0.054 |    -0.005 |     nan     |         2.445 |     -40.154 |  -4.423 |
+| S&P 400+600 | low expected volume (T1)               | $10m per leg | holdout (2024..2026)    |        21.870 |     2.001 |     nan     |         2.449 |     -22.132 |  -2.618 |
 
 **5b. Post-earnings drift by attention at the announcement.** Event level: mean CAR of top minus bottom EAR quintile, by attention tercile (T1 = lowest); t-stats from the quarterly series.
 
 | universe    | conditioned_on      | window   | attention group   |   drift_Q5_minus_Q1_% |      t |   quarters |
 |:------------|:--------------------|:---------|:------------------|----------------------:|-------:|-----------:|
-| S&P 500     | Wikipedia attention | car_2_21 | T1                |                 0.149 |  0.330 |         45 |
-| S&P 500     | Wikipedia attention | car_2_21 | T2                |                 0.198 |  0.653 |         44 |
-| S&P 500     | Wikipedia attention | car_2_21 | T3                |                -0.327 | -1.095 |         44 |
-| S&P 500     | Wikipedia attention | car_2_21 | low-high          |                 0.615 |  1.155 |         44 |
-| S&P 500     | Wikipedia attention | car_2_61 | T1                |                 0.308 |  0.406 |         44 |
-| S&P 500     | Wikipedia attention | car_2_61 | T2                |                 0.245 |  0.391 |         44 |
-| S&P 500     | Wikipedia attention | car_2_61 | T3                |                 0.023 |  0.032 |         44 |
-| S&P 500     | Wikipedia attention | car_2_61 | low-high          |                 0.286 |  0.310 |         44 |
-| S&P 500     | volume              | car_2_21 | T1                |                -0.857 | -1.789 |         44 |
-| S&P 500     | volume              | car_2_21 | T2                |                 0.151 |  0.430 |         44 |
-| S&P 500     | volume              | car_2_21 | T3                |                 0.052 |  0.131 |         46 |
-| S&P 500     | volume              | car_2_21 | low-high          |                -0.752 | -1.350 |         44 |
-| S&P 500     | volume              | car_2_61 | T1                |                 0.135 |  0.145 |         44 |
-| S&P 500     | volume              | car_2_61 | T2                |                -0.017 | -0.038 |         44 |
-| S&P 500     | volume              | car_2_61 | T3                |                 0.359 |  0.665 |         45 |
-| S&P 500     | volume              | car_2_61 | low-high          |                -0.139 | -0.137 |         44 |
-| S&P 400+600 | Wikipedia attention | car_2_21 | T1                |                -0.600 | -1.069 |         43 |
-| S&P 400+600 | Wikipedia attention | car_2_21 | T2                |                -0.097 | -0.171 |         45 |
-| S&P 400+600 | Wikipedia attention | car_2_21 | T3                |                -0.464 | -1.272 |         45 |
-| S&P 400+600 | Wikipedia attention | car_2_21 | low-high          |                -0.190 | -0.319 |         43 |
-| S&P 400+600 | Wikipedia attention | car_2_61 | T1                |                 0.515 |  1.060 |         42 |
-| S&P 400+600 | Wikipedia attention | car_2_61 | T2                |                -0.424 | -0.535 |         44 |
-| S&P 400+600 | Wikipedia attention | car_2_61 | T3                |                -0.526 | -0.513 |         44 |
-| S&P 400+600 | Wikipedia attention | car_2_61 | low-high          |                 0.909 |  0.802 |         42 |
-| S&P 400+600 | volume              | car_2_21 | T1                |                 0.257 |  0.299 |         45 |
-| S&P 400+600 | volume              | car_2_21 | T2                |                -0.578 | -1.589 |         45 |
-| S&P 400+600 | volume              | car_2_21 | T3                |                -1.431 | -2.277 |         45 |
-| S&P 400+600 | volume              | car_2_21 | low-high          |                 1.688 |  1.720 |         45 |
-| S&P 400+600 | volume              | car_2_61 | T1                |                 0.237 |  0.183 |         44 |
-| S&P 400+600 | volume              | car_2_61 | T2                |                 0.067 |  0.098 |         44 |
-| S&P 400+600 | volume              | car_2_61 | T3                |                -1.651 | -1.588 |         44 |
-| S&P 400+600 | volume              | car_2_61 | low-high          |                 1.888 |  1.091 |         44 |
+| S&P 500     | Wikipedia attention | car_2_21 | T1                |                 0.111 |  0.246 |         45 |
+| S&P 500     | Wikipedia attention | car_2_21 | T2                |                 0.186 |  0.670 |         44 |
+| S&P 500     | Wikipedia attention | car_2_21 | T3                |                -0.186 | -0.681 |         44 |
+| S&P 500     | Wikipedia attention | car_2_21 | low-high          |                 0.434 |  0.784 |         44 |
+| S&P 500     | Wikipedia attention | car_2_61 | T1                |                 0.232 |  0.304 |         44 |
+| S&P 500     | Wikipedia attention | car_2_61 | T2                |                 0.380 |  0.667 |         44 |
+| S&P 500     | Wikipedia attention | car_2_61 | T3                |                 0.095 |  0.136 |         44 |
+| S&P 500     | Wikipedia attention | car_2_61 | low-high          |                 0.137 |  0.148 |         44 |
+| S&P 500     | volume              | car_2_21 | T1                |                -0.786 | -1.547 |         44 |
+| S&P 500     | volume              | car_2_21 | T2                |                 0.208 |  0.623 |         44 |
+| S&P 500     | volume              | car_2_21 | T3                |                 0.017 |  0.043 |         46 |
+| S&P 500     | volume              | car_2_21 | low-high          |                -0.641 | -1.097 |         44 |
+| S&P 500     | volume              | car_2_61 | T1                |                -0.043 | -0.043 |         44 |
+| S&P 500     | volume              | car_2_61 | T2                |                 0.108 |  0.229 |         44 |
+| S&P 500     | volume              | car_2_61 | T3                |                 0.383 |  0.731 |         45 |
+| S&P 500     | volume              | car_2_61 | low-high          |                -0.337 | -0.313 |         44 |
+| S&P 400+600 | Wikipedia attention | car_2_21 | T1                |                -0.982 | -1.323 |         43 |
+| S&P 400+600 | Wikipedia attention | car_2_21 | T2                |                -0.031 | -0.055 |         45 |
+| S&P 400+600 | Wikipedia attention | car_2_21 | T3                |                -0.541 | -1.425 |         45 |
+| S&P 400+600 | Wikipedia attention | car_2_21 | low-high          |                -0.479 | -0.572 |         43 |
+| S&P 400+600 | Wikipedia attention | car_2_61 | T1                |                 0.195 |  0.288 |         42 |
+| S&P 400+600 | Wikipedia attention | car_2_61 | T2                |                -0.318 | -0.413 |         44 |
+| S&P 400+600 | Wikipedia attention | car_2_61 | T3                |                -0.623 | -0.637 |         44 |
+| S&P 400+600 | Wikipedia attention | car_2_61 | low-high          |                 0.716 |  0.601 |         42 |
+| S&P 400+600 | volume              | car_2_21 | T1                |                 0.116 |  0.132 |         45 |
+| S&P 400+600 | volume              | car_2_21 | T2                |                -0.431 | -1.197 |         45 |
+| S&P 400+600 | volume              | car_2_21 | T3                |                -1.378 | -2.189 |         45 |
+| S&P 400+600 | volume              | car_2_21 | low-high          |                 1.494 |  1.504 |         45 |
+| S&P 400+600 | volume              | car_2_61 | T1                |                -0.496 | -0.377 |         44 |
+| S&P 400+600 | volume              | car_2_61 | T2                |                 0.569 |  0.847 |         44 |
+| S&P 400+600 | volume              | car_2_61 | T3                |                -1.672 | -1.660 |         44 |
+| S&P 400+600 | volume              | car_2_61 | low-high          |                 1.176 |  0.684 |         44 |
 
 Calendar-time strategy: enter at the first Friday close after day +1, hold 8 weeks, long top-EAR quintile, short bottom quintile (equal-weighted).
 
 | universe    | strategy                      | costs        | period                  |   gross_ann_% |   gross_t |   alpha7f_t |   turnover_wk |   net_ann_% |   net_t |
 |:------------|:------------------------------|:-------------|:------------------------|--------------:|----------:|------------:|--------------:|------------:|--------:|
-| S&P 500     | all events                    | spread only  | full                    |        -0.007 |    -0.003 |      -0.231 |         1.012 |      -1.444 |  -0.657 |
-| S&P 500     | all events                    | spread only  | pyun (2016-10..2023-12) |        -1.244 |    -0.444 |      -0.602 |         1.013 |      -2.743 |  -0.984 |
-| S&P 500     | all events                    | spread only  | holdout (2024..2026)    |         1.101 |     0.234 |      -0.090 |         1.008 |      -0.080 |  -0.017 |
-| S&P 500     | all events                    | $10m per leg | full                    |        -0.007 |    -0.003 |     nan     |         1.012 |      -4.196 |  -1.911 |
-| S&P 500     | all events                    | $10m per leg | pyun (2016-10..2023-12) |        -1.244 |    -0.444 |     nan     |         1.013 |      -5.618 |  -2.015 |
-| S&P 500     | all events                    | $10m per leg | holdout (2024..2026)    |         1.101 |     0.234 |     nan     |         1.008 |      -2.404 |  -0.516 |
-| S&P 500     | low Wikipedia attention (T1)  | spread only  | full                    |         2.785 |     0.767 |       0.934 |         0.996 |       1.349 |   0.373 |
-| S&P 500     | low Wikipedia attention (T1)  | spread only  | pyun (2016-10..2023-12) |         0.354 |     0.084 |       0.163 |         0.988 |      -1.108 |  -0.265 |
-| S&P 500     | low Wikipedia attention (T1)  | spread only  | holdout (2024..2026)    |         8.061 |     0.886 |       0.834 |         1.043 |       6.800 |   0.751 |
-| S&P 500     | low Wikipedia attention (T1)  | $10m per leg | full                    |         2.785 |     0.767 |     nan     |         0.996 |      -4.035 |  -1.164 |
-| S&P 500     | low Wikipedia attention (T1)  | $10m per leg | pyun (2016-10..2023-12) |         0.354 |     0.084 |     nan     |         0.988 |      -6.080 |  -1.484 |
-| S&P 500     | low Wikipedia attention (T1)  | $10m per leg | holdout (2024..2026)    |         8.061 |     0.886 |     nan     |         1.043 |      -0.057 |  -0.007 |
-| S&P 500     | high Wikipedia attention (T3) | spread only  | full                    |        -1.956 |    -0.591 |      -1.151 |         0.994 |      -3.391 |  -1.032 |
-| S&P 500     | high Wikipedia attention (T3) | spread only  | pyun (2016-10..2023-12) |        -6.989 |    -1.800 |      -2.038 |         1.005 |      -8.441 |  -2.188 |
-| S&P 500     | high Wikipedia attention (T3) | spread only  | holdout (2024..2026)    |         5.519 |     0.845 |       0.247 |         0.945 |       4.315 |   0.666 |
-| S&P 500     | high Wikipedia attention (T3) | $10m per leg | full                    |        -1.956 |    -0.591 |     nan     |         0.994 |      -7.482 |  -2.307 |
-| S&P 500     | high Wikipedia attention (T3) | $10m per leg | pyun (2016-10..2023-12) |        -6.989 |    -1.800 |     nan     |         1.005 |     -12.701 |  -3.319 |
-| S&P 500     | high Wikipedia attention (T3) | $10m per leg | holdout (2024..2026)    |         5.519 |     0.845 |     nan     |         0.945 |       1.274 |   0.202 |
-| S&P 500     | low volume (T1)               | spread only  | full                    |         0.642 |     0.137 |       0.120 |         0.933 |      -0.561 |  -0.120 |
-| S&P 500     | low volume (T1)               | spread only  | pyun (2016-10..2023-12) |        -0.575 |    -0.098 |      -0.203 |         0.930 |      -1.810 |  -0.310 |
-| S&P 500     | low volume (T1)               | spread only  | holdout (2024..2026)    |         5.083 |     0.491 |       0.099 |         0.924 |       3.993 |   0.388 |
-| S&P 500     | low volume (T1)               | $10m per leg | full                    |         0.642 |     0.137 |     nan     |         0.933 |      -6.678 |  -1.512 |
-| S&P 500     | low volume (T1)               | $10m per leg | pyun (2016-10..2023-12) |        -0.575 |    -0.098 |     nan     |         0.930 |      -7.436 |  -1.317 |
-| S&P 500     | low volume (T1)               | $10m per leg | holdout (2024..2026)    |         5.083 |     0.491 |     nan     |         0.924 |      -4.214 |  -0.448 |
-| S&P 500     | high volume (T3)              | spread only  | full                    |         2.125 |     0.689 |       0.431 |         0.945 |       0.666 |   0.217 |
-| S&P 500     | high volume (T3)              | spread only  | pyun (2016-10..2023-12) |        -2.816 |    -0.873 |      -1.097 |         0.951 |      -4.292 |  -1.337 |
-| S&P 500     | high volume (T3)              | spread only  | holdout (2024..2026)    |        12.001 |     1.406 |       1.154 |         0.933 |      10.744 |   1.269 |
-| S&P 500     | high volume (T3)              | $10m per leg | full                    |         2.125 |     0.689 |     nan     |         0.945 |      -2.856 |  -0.940 |
-| S&P 500     | high volume (T3)              | $10m per leg | pyun (2016-10..2023-12) |        -2.816 |    -0.873 |     nan     |         0.951 |      -7.848 |  -2.451 |
-| S&P 500     | high volume (T3)              | $10m per leg | holdout (2024..2026)    |        12.001 |     1.406 |     nan     |         0.933 |       7.599 |   0.916 |
-| S&P 400+600 | all events                    | spread only  | full                    |         4.825 |     1.701 |       1.825 |         0.993 |       1.140 |   0.409 |
-| S&P 400+600 | all events                    | spread only  | pyun (2016-10..2023-12) |         3.704 |     1.079 |       1.000 |         0.972 |       0.231 |   0.069 |
-| S&P 400+600 | all events                    | spread only  | holdout (2024..2026)    |         5.445 |     0.943 |       0.853 |         1.050 |       1.057 |   0.185 |
-| S&P 400+600 | all events                    | $10m per leg | full                    |         4.825 |     1.701 |     nan     |         0.993 |      -8.737 |  -3.249 |
-| S&P 400+600 | all events                    | $10m per leg | pyun (2016-10..2023-12) |         3.704 |     1.079 |     nan     |         0.972 |      -9.753 |  -3.023 |
-| S&P 400+600 | all events                    | $10m per leg | holdout (2024..2026)    |         5.445 |     0.943 |     nan     |         1.050 |      -7.963 |  -1.410 |
-| S&P 400+600 | low Wikipedia attention (T1)  | spread only  | full                    |         0.077 |     0.015 |      -0.116 |         1.014 |      -3.818 |  -0.749 |
-| S&P 400+600 | low Wikipedia attention (T1)  | spread only  | pyun (2016-10..2023-12) |        -0.758 |    -0.116 |       0.003 |         0.983 |      -4.466 |  -0.698 |
-| S&P 400+600 | low Wikipedia attention (T1)  | spread only  | holdout (2024..2026)    |         3.145 |     0.312 |       0.387 |         1.085 |      -1.436 |  -0.144 |
-| S&P 400+600 | low Wikipedia attention (T1)  | $10m per leg | full                    |         0.077 |     0.015 |     nan     |         1.014 |     -21.794 |  -4.034 |
-| S&P 400+600 | low Wikipedia attention (T1)  | $10m per leg | pyun (2016-10..2023-12) |        -0.758 |    -0.116 |     nan     |         0.983 |     -21.721 |  -3.569 |
-| S&P 400+600 | low Wikipedia attention (T1)  | $10m per leg | holdout (2024..2026)    |         3.145 |     0.312 |     nan     |         1.085 |     -22.297 |  -1.847 |
-| S&P 400+600 | high Wikipedia attention (T3) | spread only  | full                    |         0.542 |     0.115 |       0.330 |         0.981 |      -2.939 |  -0.633 |
-| S&P 400+600 | high Wikipedia attention (T3) | spread only  | pyun (2016-10..2023-12) |        -1.092 |    -0.197 |      -0.187 |         0.966 |      -4.354 |  -0.800 |
-| S&P 400+600 | high Wikipedia attention (T3) | spread only  | holdout (2024..2026)    |         2.481 |     0.254 |      -0.112 |         1.003 |      -1.494 |  -0.155 |
-| S&P 400+600 | high Wikipedia attention (T3) | $10m per leg | full                    |         0.542 |     0.115 |     nan     |         0.981 |     -16.050 |  -3.605 |
-| S&P 400+600 | high Wikipedia attention (T3) | $10m per leg | pyun (2016-10..2023-12) |        -1.092 |    -0.197 |     nan     |         0.966 |     -17.956 |  -3.468 |
-| S&P 400+600 | high Wikipedia attention (T3) | $10m per leg | holdout (2024..2026)    |         2.481 |     0.254 |     nan     |         1.003 |     -13.051 |  -1.399 |
-| S&P 400+600 | low volume (T1)               | spread only  | full                    |        16.504 |     2.270 |       2.331 |         0.973 |      12.069 |   1.701 |
-| S&P 400+600 | low volume (T1)               | spread only  | pyun (2016-10..2023-12) |        10.307 |     1.041 |       0.890 |         0.986 |       6.129 |   0.636 |
-| S&P 400+600 | low volume (T1)               | spread only  | holdout (2024..2026)    |        25.164 |     2.390 |       2.755 |         0.991 |      20.009 |   1.936 |
-| S&P 400+600 | low volume (T1)               | $10m per leg | full                    |        16.504 |     2.270 |     nan     |         0.973 |     -16.996 |  -2.480 |
-| S&P 400+600 | low volume (T1)               | $10m per leg | pyun (2016-10..2023-12) |        10.307 |     1.041 |     nan     |         0.986 |     -23.059 |  -2.795 |
-| S&P 400+600 | low volume (T1)               | $10m per leg | holdout (2024..2026)    |        25.164 |     2.390 |     nan     |         0.991 |      -9.390 |  -0.763 |
-| S&P 400+600 | high volume (T3)              | spread only  | full                    |        -2.135 |    -0.636 |      -0.754 |         0.928 |      -5.310 |  -1.606 |
-| S&P 400+600 | high volume (T3)              | spread only  | pyun (2016-10..2023-12) |        -4.440 |    -1.171 |      -1.377 |         0.921 |      -7.437 |  -1.988 |
-| S&P 400+600 | high volume (T3)              | spread only  | holdout (2024..2026)    |         1.417 |     0.181 |      -0.298 |         0.954 |      -2.347 |  -0.305 |
-| S&P 400+600 | high volume (T3)              | $10m per leg | full                    |        -2.135 |    -0.636 |     nan     |         0.928 |     -15.336 |  -4.756 |
-| S&P 400+600 | high volume (T3)              | $10m per leg | pyun (2016-10..2023-12) |        -4.440 |    -1.171 |     nan     |         0.921 |     -17.756 |  -4.831 |
-| S&P 400+600 | high volume (T3)              | $10m per leg | holdout (2024..2026)    |         1.417 |     0.181 |     nan     |         0.954 |     -11.419 |  -1.544 |
+| S&P 500     | all events                    | spread only  | full                    |         0.404 |     0.184 |      -0.026 |         1.012 |      -1.041 |  -0.478 |
+| S&P 500     | all events                    | spread only  | pyun (2016-10..2023-12) |        -0.872 |    -0.317 |      -0.457 |         1.013 |      -2.378 |  -0.869 |
+| S&P 500     | all events                    | spread only  | holdout (2024..2026)    |         1.237 |     0.265 |      -0.070 |         1.008 |       0.054 |   0.012 |
+| S&P 500     | all events                    | $10m per leg | full                    |         0.404 |     0.184 |     nan     |         1.012 |      -3.815 |  -1.754 |
+| S&P 500     | all events                    | $10m per leg | pyun (2016-10..2023-12) |        -0.872 |    -0.317 |     nan     |         1.013 |      -5.265 |  -1.924 |
+| S&P 500     | all events                    | $10m per leg | holdout (2024..2026)    |         1.237 |     0.265 |     nan     |         1.008 |      -2.298 |  -0.497 |
+| S&P 500     | low Wikipedia attention (T1)  | spread only  | full                    |         3.585 |     0.987 |       1.180 |         1.001 |       2.131 |   0.591 |
+| S&P 500     | low Wikipedia attention (T1)  | spread only  | pyun (2016-10..2023-12) |         0.240 |     0.058 |       0.215 |         0.992 |      -1.223 |  -0.297 |
+| S&P 500     | low Wikipedia attention (T1)  | spread only  | holdout (2024..2026)    |         9.081 |     1.003 |       0.943 |         1.044 |       7.806 |   0.867 |
+| S&P 500     | low Wikipedia attention (T1)  | $10m per leg | full                    |         3.585 |     0.987 |     nan     |         1.001 |      -3.380 |  -0.977 |
+| S&P 500     | low Wikipedia attention (T1)  | $10m per leg | pyun (2016-10..2023-12) |         0.240 |     0.058 |     nan     |         0.992 |      -6.208 |  -1.537 |
+| S&P 500     | low Wikipedia attention (T1)  | $10m per leg | holdout (2024..2026)    |         9.081 |     1.003 |     nan     |         1.044 |       0.696 |   0.085 |
+| S&P 500     | high Wikipedia attention (T3) | spread only  | full                    |        -2.128 |    -0.656 |      -1.237 |         0.993 |      -3.556 |  -1.103 |
+| S&P 500     | high Wikipedia attention (T3) | spread only  | pyun (2016-10..2023-12) |        -6.602 |    -1.716 |      -1.924 |         1.005 |      -8.057 |  -2.107 |
+| S&P 500     | high Wikipedia attention (T3) | spread only  | holdout (2024..2026)    |         5.567 |     0.843 |       0.252 |         0.945 |       4.363 |   0.666 |
+| S&P 500     | high Wikipedia attention (T3) | $10m per leg | full                    |        -2.128 |    -0.656 |     nan     |         0.993 |      -7.634 |  -2.388 |
+| S&P 500     | high Wikipedia attention (T3) | $10m per leg | pyun (2016-10..2023-12) |        -6.602 |    -1.716 |     nan     |         1.005 |     -12.343 |  -3.249 |
+| S&P 500     | high Wikipedia attention (T3) | $10m per leg | holdout (2024..2026)    |         5.567 |     0.843 |     nan     |         0.945 |       1.320 |   0.206 |
+| S&P 500     | low volume (T1)               | spread only  | full                    |        -1.068 |    -0.251 |      -0.306 |         0.935 |      -2.251 |  -0.532 |
+| S&P 500     | low volume (T1)               | spread only  | pyun (2016-10..2023-12) |        -3.124 |    -0.618 |      -0.768 |         0.935 |      -4.331 |  -0.857 |
+| S&P 500     | low volume (T1)               | spread only  | holdout (2024..2026)    |         3.681 |     0.374 |      -0.014 |         0.924 |       2.606 |   0.266 |
+| S&P 500     | low volume (T1)               | $10m per leg | full                    |        -1.068 |    -0.251 |     nan     |         0.935 |      -7.809 |  -1.902 |
+| S&P 500     | low volume (T1)               | $10m per leg | pyun (2016-10..2023-12) |        -3.124 |    -0.618 |     nan     |         0.935 |      -9.523 |  -1.882 |
+| S&P 500     | low volume (T1)               | $10m per leg | holdout (2024..2026)    |         3.681 |     0.374 |     nan     |         0.924 |      -4.480 |  -0.491 |
+| S&P 500     | high volume (T3)              | spread only  | full                    |         2.383 |     0.766 |       0.526 |         0.946 |       0.912 |   0.295 |
+| S&P 500     | high volume (T3)              | spread only  | pyun (2016-10..2023-12) |        -2.552 |    -0.789 |      -0.991 |         0.951 |      -4.037 |  -1.254 |
+| S&P 500     | high volume (T3)              | spread only  | holdout (2024..2026)    |        11.984 |     1.380 |       1.118 |         0.933 |      10.725 |   1.245 |
+| S&P 500     | high volume (T3)              | $10m per leg | full                    |         2.383 |     0.766 |     nan     |         0.946 |      -2.649 |  -0.865 |
+| S&P 500     | high volume (T3)              | $10m per leg | pyun (2016-10..2023-12) |        -2.552 |    -0.789 |     nan     |         0.951 |      -7.612 |  -2.367 |
+| S&P 500     | high volume (T3)              | $10m per leg | holdout (2024..2026)    |        11.984 |     1.380 |     nan     |         0.933 |       7.500 |   0.890 |
+| S&P 400+600 | all events                    | spread only  | full                    |         4.764 |     1.674 |       1.831 |         0.996 |       1.074 |   0.384 |
+| S&P 400+600 | all events                    | spread only  | pyun (2016-10..2023-12) |         3.655 |     1.075 |       0.989 |         0.976 |       0.174 |   0.052 |
+| S&P 400+600 | all events                    | spread only  | holdout (2024..2026)    |         4.713 |     0.789 |       0.728 |         1.051 |       0.351 |   0.059 |
+| S&P 400+600 | all events                    | $10m per leg | full                    |         4.764 |     1.674 |     nan     |         0.996 |      -8.853 |  -3.282 |
+| S&P 400+600 | all events                    | $10m per leg | pyun (2016-10..2023-12) |         3.655 |     1.075 |     nan     |         0.976 |      -9.896 |  -3.097 |
+| S&P 400+600 | all events                    | $10m per leg | holdout (2024..2026)    |         4.713 |     0.789 |     nan     |         1.051 |      -8.625 |  -1.479 |
+| S&P 400+600 | low Wikipedia attention (T1)  | spread only  | full                    |         0.607 |     0.118 |       0.010 |         1.011 |      -3.296 |  -0.649 |
+| S&P 400+600 | low Wikipedia attention (T1)  | spread only  | pyun (2016-10..2023-12) |        -0.621 |    -0.095 |       0.067 |         0.972 |      -4.283 |  -0.673 |
+| S&P 400+600 | low Wikipedia attention (T1)  | spread only  | holdout (2024..2026)    |         3.521 |     0.347 |       0.454 |         1.099 |      -1.142 |  -0.114 |
+| S&P 400+600 | low Wikipedia attention (T1)  | $10m per leg | full                    |         0.607 |     0.118 |     nan     |         1.011 |     -21.653 |  -3.899 |
+| S&P 400+600 | low Wikipedia attention (T1)  | $10m per leg | pyun (2016-10..2023-12) |        -0.621 |    -0.095 |     nan     |         0.972 |     -21.201 |  -3.483 |
+| S&P 400+600 | low Wikipedia attention (T1)  | $10m per leg | holdout (2024..2026)    |         3.521 |     0.347 |     nan     |         1.099 |     -23.552 |  -1.835 |
+| S&P 400+600 | high Wikipedia attention (T3) | spread only  | full                    |         0.448 |     0.094 |       0.321 |         0.979 |      -3.021 |  -0.644 |
+| S&P 400+600 | high Wikipedia attention (T3) | spread only  | pyun (2016-10..2023-12) |        -0.736 |    -0.133 |      -0.149 |         0.965 |      -4.003 |  -0.735 |
+| S&P 400+600 | high Wikipedia attention (T3) | spread only  | holdout (2024..2026)    |         1.433 |     0.144 |      -0.152 |         1.000 |      -2.492 |  -0.253 |
+| S&P 400+600 | high Wikipedia attention (T3) | $10m per leg | full                    |         0.448 |     0.094 |     nan     |         0.979 |     -16.210 |  -3.582 |
+| S&P 400+600 | high Wikipedia attention (T3) | $10m per leg | pyun (2016-10..2023-12) |        -0.736 |    -0.133 |     nan     |         0.965 |     -17.852 |  -3.412 |
+| S&P 400+600 | high Wikipedia attention (T3) | $10m per leg | holdout (2024..2026)    |         1.433 |     0.144 |     nan     |         1.000 |     -13.790 |  -1.441 |
+| S&P 400+600 | low volume (T1)               | spread only  | full                    |        11.695 |     1.626 |       1.699 |         0.977 |       7.398 |   1.055 |
+| S&P 400+600 | low volume (T1)               | spread only  | pyun (2016-10..2023-12) |         6.504 |     0.649 |       0.459 |         0.988 |       2.450 |   0.251 |
+| S&P 400+600 | low volume (T1)               | spread only  | holdout (2024..2026)    |        26.687 |     2.525 |       3.011 |         1.015 |      21.315 |   2.066 |
+| S&P 400+600 | low volume (T1)               | $10m per leg | full                    |        11.695 |     1.626 |     nan     |         0.977 |     -20.402 |  -3.011 |
+| S&P 400+600 | low volume (T1)               | $10m per leg | pyun (2016-10..2023-12) |         6.504 |     0.649 |     nan     |         0.988 |     -25.788 |  -3.084 |
+| S&P 400+600 | low volume (T1)               | $10m per leg | holdout (2024..2026)    |        26.687 |     2.525 |     nan     |         1.015 |      -9.030 |  -0.752 |
+| S&P 400+600 | high volume (T3)              | spread only  | full                    |        -1.963 |    -0.581 |      -0.693 |         0.931 |      -5.149 |  -1.548 |
+| S&P 400+600 | high volume (T3)              | spread only  | pyun (2016-10..2023-12) |        -4.144 |    -1.098 |      -1.291 |         0.925 |      -7.153 |  -1.918 |
+| S&P 400+600 | high volume (T3)              | spread only  | holdout (2024..2026)    |         1.027 |     0.128 |      -0.356 |         0.956 |      -2.732 |  -0.347 |
+| S&P 400+600 | high volume (T3)              | $10m per leg | full                    |        -1.963 |    -0.581 |     nan     |         0.931 |     -15.322 |  -4.714 |
+| S&P 400+600 | high volume (T3)              | $10m per leg | pyun (2016-10..2023-12) |        -4.144 |    -1.098 |     nan     |         0.925 |     -17.648 |  -4.799 |
+| S&P 400+600 | high volume (T3)              | $10m per leg | holdout (2024..2026)    |         1.027 |     0.128 |     nan     |         0.956 |     -11.738 |  -1.550 |

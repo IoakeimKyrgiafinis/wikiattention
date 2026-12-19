@@ -20,10 +20,14 @@ stocks (2015–2026, holdout 2024–2026). Results:
 - **Attention follows risk more than it leads it.** In a weekly panel VAR, high volatility Granger-causes
   Wikipedia attention (p < 0.001), and attention Granger-causes trading volume (p < 0.001). Attention
   does not Granger-cause volatility or returns.
+- **Its lead on volume is statistically robust but economically negligible.** Beyond a volume
+  baseline with three lags and last-day volume, one SD of abnormal views predicts about 0.5% more
+  volume next week (t ≈ 6) and adds about 0.02 percentage points of out-of-sample R² (22.00% →
+  22.02% for the S&P 500).
 
 For a risk manager the practical message is that market-based models with volume already absorb
-almost all the information in public-attention data. Attention is mainly useful as a liquidity
-(volume) signal and possibly as a tail-event flag, not as a volatility input.
+almost all the information in public-attention data. Attention is at most a possible tail-event
+flag; even as a volume signal it adds little once recent volume is modelled well.
 
 ---
 
@@ -222,12 +226,20 @@ suggestive.
 
 Two-way fixed effects, coefficient per one-SD attention shock:
 
-| Next week's outcome | Wikipedia only | Adding volume and controls | Wikipedia × 8-K news |
-|---|---|---|---|
-| Abnormal volume, S&P 500 | 0.027 (t 19.2) | 0.004 (t 4.9) | −0.007 (t −4.5) |
-| Abnormal volume, S&P 400+600 | 0.029 (t 18.3) | 0.005 (t 6.0) | −0.008 (t −4.2) |
-| Log realised volatility | n.s. in both | n.s. | −0.007 to −0.011 (t −2.9 to −4.0) |
-| Return | n.s. in both | n.s. | n.s. |
+| Next week's outcome | Wikipedia only | Adding volume and controls | Adding rich volume and controls | Wikipedia × 8-K news |
+|---|---|---|---|---|
+| Abnormal volume, S&P 500 | 0.027 (t 19.2) | 0.004 (t 4.9) | 0.005 (t 5.7) | −0.007 (t −4.5) |
+| Abnormal volume, S&P 400+600 | 0.029 (t 18.3) | 0.005 (t 6.0) | 0.006 (t 6.7) | −0.008 (t −4.2) |
+| Log realised volatility | n.s. in both | n.s. | | −0.007 to −0.011 (t −2.9 to −4.0) |
+| Return | n.s. in both | n.s. | | n.s. |
+
+"Rich volume" adds three lags of abnormal volume and the window's last-day volume. **Size of the
+volume effect.** The outcome is in log points, so 0.005 means about 0.5% more volume for a one-SD
+attention shock. Dropping Wikipedia from the rich-volume regression lowers the within R² by 0.02
+percentage points (out of a within R² of 21.6% for the S&P 500 and 23.0% for the S&P 400+600). In
+out-of-sample volume forecasts, Wikipedia raises the cross-sectional R² from 22.00% to 22.02% (S&P
+500) and from 22.77% to 22.79% (S&P 400+600). Last-day volume and volume lags add about 2.5
+points. The lead is real but economically negligible.
 
 Panel VAR Granger tests, two-way clustered p-values for S&P 500 / S&P 400+600:
 
@@ -256,8 +268,7 @@ This matches the fixed-effects result (0.004–0.005 after controls).
 
 **What it means.** Attention is partly a consequence of risk: turbulent weeks draw readers. Its
 forward-looking content is about trading activity, especially in weeks without company news (the
-negative interaction). For a risk manager, that makes it a liquidity signal more than a volatility
-signal.
+negative interaction), but it is very small next to what recent volume already tells you.
 
 ## 6. Robustness and limitations
 
@@ -289,15 +300,18 @@ signal.
    cluster, and it fails conditional-coverage tests for 40–70% of stocks.
 3. **Free attention data add essentially nothing to these models on average**, because trading
    volume already reflects the attention that matters for prices.
-4. **Possible niche uses for attention data:** a flag for tail events at the 1% level (recent sample
-   only), and a lead indicator of trading volume, useful for liquidity and execution-cost planning.
+4. **Possible niche use for attention data:** a flag for tail events at the 1% level (recent sample
+   only, a hypothesis). Its lead on trading volume is too small to matter for liquidity or
+   execution-cost planning once recent volume is modelled.
 
 ## Appendix A. Earlier tests on returns (summary)
 
 The project first tested attention as a return signal: weekly long-short sorts, Fama-MacBeth
 regressions, factor alphas, news splits, trading costs, the earnings announcement premium and
 post-earnings drift. None gave robust after-cost returns:
-- Wikipedia predicts next-week abnormal volume (t = 3.7 for the S&P 500, 5.1 for the S&P 400/600).
+- Wikipedia predicts next-week abnormal volume beyond this week's volume (Fama-MacBeth t = 3.7 for
+  the S&P 500, 5.1 for the S&P 400/600; two-way fixed effects t = 4.9 / 6.0 in section 5.3), but
+  the effect is economically tiny.
 - It does not predict returns.
 - Gross mid/small-cap effects disappear after realistic trading costs.
 
@@ -311,7 +325,7 @@ uv run python -m wikiattention all          # data, panel, analyses (several hou
 uv run python -m wikiattention volatility   # daily data, HAR, GARCH, VaR/ES forecasts (tens of minutes)
 uv run python -m wikiattention risk         # tests and tables -> reports/risk_v6.md + CSVs
 uv run python -m wikiattention charts       # figures 1-3 -> reports/fig_*.png
-uv run pytest                               # 49 unit tests
+uv run pytest                               # 51 unit tests
 ```
 
 ## References

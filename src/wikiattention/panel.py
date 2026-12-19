@@ -12,6 +12,12 @@ Timing (no look-ahead). Each row is a (stock, Friday F) pair; F is the trade dat
 Abnormal attention (Da, Engelberg & Gao 2011): abn_x = log(1 + x_F) - median of log(1 + x)
 over the previous 8 weeks (at least 6 available). Forward abnormal volume uses the same baseline.
 
+Richer volume history (a stronger baseline for "does Wikipedia add anything beyond volume?"):
+  * abn_vol_l1..l3: abnormal volume of the three previous attention windows.
+  * vol_lastday: log(1 + volume on the window's last trading day, usually Thursday) minus
+    log(1 + mean daily volume in the window). Captures a volume spike late in the window that the
+    weekly sum dilutes.
+
 Wikipedia days before an article's first recorded view are missing (article did not exist yet),
 not zero attention. One row per article per week: for multiple share classes of one company
 (GOOG/GOOGL, FOX/FOXA, ...) the class with the higher dollar volume is kept.
@@ -96,12 +102,17 @@ def build() -> pd.DataFrame:
 
     px["att_week"] = attention_week(px["date"])
     px["ret_week"] = return_week(px["date"])
-    vol = (px.groupby(["symbol", "att_week"])
-             .agg(volume=("volume", "sum"), dollar_vol=("dollar_vol", "sum"))
+    vol = (px.sort_values(["symbol", "date"]).groupby(["symbol", "att_week"])
+             .agg(volume=("volume", "sum"), dollar_vol=("dollar_vol", "sum"),
+                  last_volume=("volume", "last"), mean_volume=("volume", "mean"))
              .reset_index().rename(columns={"att_week": "week"}))
+    vol["vol_lastday"] = np.log1p(vol["last_volume"]) - np.log1p(vol["mean_volume"])
+    vol = vol.drop(columns=["last_volume", "mean_volume"])
     vol = _complete_weeks(vol, "symbol", start - pd.Timedelta(weeks=60), last_friday)
     vol = vol.sort_values(["symbol", "week"])
     vol["abn_vol"], vol["base_vol"] = abnormal(vol, "symbol", "volume")
+    for lag in (1, 2, 3):  # rows are complete calendar weeks per symbol, so shift = calendar lag
+        vol[f"abn_vol_l{lag}"] = vol.groupby("symbol")["abn_vol"].shift(lag)
 
     lr = np.log1p(px["ret"])
     rets = (px.assign(lr=lr, r2=px["ret"] ** 2)
@@ -136,7 +147,8 @@ def build() -> pd.DataFrame:
 
     panel = (panel
              .merge(wiki[["page", "week", "views", "abn_wiki"]], on=["page", "week"], how="left")
-             .merge(vol[["symbol", "week", "volume", "dollar_vol", "abn_vol", "base_vol"]],
+             .merge(vol[["symbol", "week", "volume", "dollar_vol", "abn_vol", "base_vol", "abn_vol_l1",
+                         "abn_vol_l2", "abn_vol_l3", "vol_lastday"]],
                     on=["symbol", "week"], how="left")
              .merge(rets[["symbol", "week", "ret", "rv", "mom", "rv_past4", "close", "ret_fwd",
                           "rv_fwd", "ndays_fwd", "volume_fwd_raw"]], on=["symbol", "week"], how="left"))
@@ -181,7 +193,7 @@ def build() -> pd.DataFrame:
                   .drop_duplicates(["page", "week"]).sort_values(["week", "symbol"]))
 
     keep = ["week", "sp_index", "ticker", "symbol", "page", "views", "abn_wiki", "volume", "dollar_vol",
-            "abn_vol", "google_svi", "abn_google", "google_ambiguous", "ret", "rv", "mom", "rv_past4", "mcap", "log_mcap",
+            "abn_vol", "abn_vol_l1", "abn_vol_l2", "abn_vol_l3", "vol_lastday", "google_svi", "abn_google", "google_ambiguous", "ret", "rv", "mom", "rv_past4", "mcap", "log_mcap",
             "n_8k", "earn_8k", "other_8k", "ret_fwd", "rv_fwd", "abn_vol_fwd"]
     panel = panel[keep].reset_index(drop=True)
     panel.to_parquet(PANEL, index=False)

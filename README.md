@@ -21,10 +21,14 @@ out-of-sample **holdout**.
 
 ## Key findings
 
-1. **Attention predicts trading volume, not returns.** Abnormal Wikipedia views predict next
-   week's trading volume in every universe and in the holdout. They do not robustly predict
-   returns, and the best gross strategy (+5.8% a year in mid and small caps) turns into about
-   −9.5% a year after realistic trading costs.
+1. **Attention adds almost nothing beyond trading volume, and does not predict returns.** On its
+   own, Wikipedia predicts next week's volume strongly (t ≈ 19). Once recent volume is controlled
+   for, about 85% of that effect disappears. The remainder is statistically robust (t ≈ 5–7, also
+   with three volume lags and last-day volume) but economically negligible: one SD of abnormal
+   views means about 0.5% more volume next week. It raises the out-of-sample R² of a volume
+   forecast by about 0.02 percentage points (22.00% → 22.02%). Wikipedia does not robustly
+   predict returns, and the best gross strategy (+5.8% a year in mid and small caps) turns into
+   about −9.5% a year after realistic trading costs.
 2. **Volume improves volatility forecasts; Wikipedia adds little beyond it.** A HAR model with
    abnormal volume beats the plain model for 80–93% of stocks (Diebold-Mariano t up to −7).
    Adding Wikipedia on top changes forecast error by less than ±1% on average.
@@ -38,9 +42,13 @@ out-of-sample **holdout**.
 5. **A possible niche:** in the 2024–26 holdout, Wikipedia slightly improves 1% VaR forecasts
    (about 0.2%, t ≈ −3.5). This was absent in 2018–23, so it is a hypothesis, not a finding.
 
-**In one sentence:** public attention is real, but it shows up mainly in trading volume, which markets
-and risk models already use, so free Wikipedia data neither makes money nor substantially improves
-risk forecasts.
+**In one sentence:** Wikipedia views are a noisy record of the same news shocks that drive trading
+volume and volatility. The useful part is already in volume, so free Wikipedia data neither makes
+money nor meaningfully improves volume or risk forecasts.
+
+This is a careful negative result: the project tests a popular claim (Moat et al. 2013) under
+point-in-time data, a holdout, trading costs and a strong volume baseline, and finds that it does
+not survive.
 
 ---
 
@@ -76,6 +84,16 @@ Volatility responds only in the same week.
 
 ## Main numbers
 
+**Next-week volume forecasts** (out of sample, cross-sectional R², same stock-weeks for all models):
+
+| Universe | Volume this week | + Wikipedia | Rich volume (this week, 3 lags, last day) | + Wikipedia |
+|---|---|---|---|---|
+| S&P 500 | 19.54% | 19.57% | **22.00%** | 22.02% |
+| S&P 400+600 | 20.03% | 20.05% | **22.77%** | 22.79% |
+
+A better use of free market data (last-day volume and volume lags) adds about 2.5 points of R²;
+Wikipedia adds about 0.02.
+
 **Volatility forecasting** (out of sample, 2018–2026, 1.88 million stock-days, 1,286 stocks).
 Average QLIKE, lower is better:
 
@@ -97,7 +115,7 @@ S&P 500 / S&P 400+600):
 
 | Direction | p-value | Meaning |
 |---|---|---|
-| Wikipedia → volume | < 0.001 / < 0.001 | Attention leads trading |
+| Wikipedia → volume | < 0.001 / < 0.001 | Significant but tiny (see volume forecasts above) |
 | Wikipedia → volatility | 0.07 / 0.67 | No effect |
 | Wikipedia → return | 0.24 / 0.19 | No effect |
 | Volatility → Wikipedia | < 0.001 / < 0.001 | Turbulence draws readers |
@@ -119,7 +137,7 @@ The project ran in four phases. Each is explained in detail in the
 **Safeguards:** strict timing so no information is used before it was available, point-in-time
 index membership, a 2024–26 holdout, results checked across universes, periods and loss functions,
 share-of-stocks statistics so a few stocks can't drive results, Newey-West and two-way clustered
-standard errors, and 49 unit tests.
+standard errors, and 51 unit tests.
 
 ---
 
@@ -168,7 +186,7 @@ uv run python -m wikiattention analysis    # return-side tests -> reports/result
 uv run python -m wikiattention volatility  # HAR / GARCH-X forecasts and VaR/ES (tens of minutes)
 uv run python -m wikiattention risk        # risk-side tests -> reports/risk_v6.md
 uv run python -m wikiattention charts      # figures -> reports/fig_*.png
-uv run pytest                              # 49 unit tests
+uv run pytest                              # 51 unit tests
 ```
 
 Downloaded and processed data go to `data/` (git-ignored, all re-creatable). Hand-curated files in

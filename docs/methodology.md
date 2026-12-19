@@ -120,7 +120,9 @@ article titles move.
   file for material events: earnings, mergers, executive changes and so on.
 - **Item 2.02** marks an earnings release.
 - **Timing rule:** a filing accepted at or after 16:00 New York time counts from the next day,
-  because the market had already closed.
+  because the market had already closed. EDGAR's acceptance times are UTC (earnings 8-Ks cluster at
+  20:00 UTC in summer and 21:00 UTC in winter, both 16:00 in New York), so they are converted to New
+  York time, daylight saving included, before the rule is applied.
 
 ### 1.6 The weekly panel (`panel`)
 
@@ -325,11 +327,12 @@ Earnings announcements are when attention should matter most.
 
 ### Phase 3 results
 - **Costs:** Pyun's mid/small-cap strategy goes from about +5.8% a year gross to about −9.5% net.
-- **Volume filter:** Wikipedia adds almost nothing to volume forecasts (R² rises by 0.03 percentage
-  points), and the two filters pick 99% of the same stocks.
-- **Earnings:** no announcement premium and no overall drift. A low-attention mid/small-cap drift
-  strategy earns 16.5% a year gross (t = 2.3), but it isn't significant in the Pyun period and costs
-  remove it at $10 million.
+- **Volume filter:** Wikipedia adds almost nothing to volume forecasts (R² rises by 0.02-0.03
+  percentage points, also on top of a rich volume baseline with lags and last-day volume), and the
+  two filters pick 99% of the same stocks.
+- **Earnings:** no announcement premium and no overall drift. A low-attention (low abnormal volume)
+  mid/small-cap drift strategy earns 11.7% a year gross (t = 1.6), not significant, and costs remove
+  it at $10 million.
 
 **Conclusion of the return side:** attention is real and predicts trading activity, but there's no
 robust profit in it after costs. That pointed to the risk side.
@@ -511,11 +514,16 @@ correlated with each other. Clustering by both stock and week gives honest stand
 either makes t-statistics too large.
 
 **Specifications:** Wikipedia alone; plus volume, volatility, return, momentum and a news dummy;
-plus a Wikipedia × news interaction. Outcomes: next week's abnormal volume, log volatility, return.
+plus a Wikipedia × news interaction; and a "rich volume" version that adds three lags of abnormal
+volume and the last-day volume of the window (a volume spike on Thursday is diluted in the weekly
+sum). For each specification the table also reports how much within R² is lost when Wikipedia is
+dropped. Outcomes: next week's abnormal volume, log volatility, return.
 
 **Results:**
-- Wikipedia's coefficient on next week's volume is 0.027 (t ≈ 19) alone, and 0.004-0.005 (t ≈ 5-6)
-  once this week's volume is in: still significant, about a sixth of the size.
+- Wikipedia's coefficient on next week's volume is 0.027 (t ≈ 19) alone, and 0.004-0.006 (t ≈ 5-7)
+  once this week's volume (or the rich volume history) is in: still significant, about a sixth of
+  the size. In economic terms it is negligible: about 0.5% more volume per one-SD attention shock,
+  and 0.02 percentage points of R². Last-day volume alone matters far more (t ≈ 48).
 - Nothing for volatility or returns.
 - The Wikipedia × news term is negative: Wikipedia predicts volume mainly in no-news weeks.
 
@@ -566,7 +574,7 @@ causality" at 5%. About 5% would reject by chance.
 | Overconfident standard errors | Newey-West, two-way clustering, cluster bootstrap |
 | Mistaking a known effect for attention | Controls for volume, past returns, momentum, volatility, size and news; factor alphas including short-term reversal |
 | Unrealistic profits | Explicit trading-cost model at several portfolio sizes |
-| Code errors | 49 unit tests (timing rules, estimators, backtests, tests against statsmodels) |
+| Code errors | 51 unit tests (timing rules, estimators, backtests, tests against statsmodels) |
 
 **Known limitations:** no intraday data (so a noisier volatility proxy), survivorship bias early in
 the sample, S&P 400/600 membership at monthly precision, the S&P 600 only from 2021, imperfect bot

@@ -148,14 +148,17 @@ def fetch(workers: int = 4, refresh: bool = False) -> pd.DataFrame:
 
 
 def available_date(accepted: pd.Series) -> pd.Series:
-    """Calendar date from which a filing is public, in New York time.
+    """Calendar date (New York) from which a filing is public.
 
-    EDGAR acceptance times are Eastern (the API labels them with a "Z" suffix regardless). Filings
-    accepted at or after 16:00 count from the next calendar day. Since the window ends Thursday and
-    the trade is at Friday's close, this only moves after-hours Thursday filings into the next week,
-    which is conservative.
+    EDGAR acceptance times in the submissions API are UTC: earnings 8-Ks cluster at 20:00 UTC in
+    summer and 21:00 UTC in winter, i.e. 16:00 New York time in both. Times are converted to
+    America/New_York (handling daylight saving) and filings accepted at or after 16:00 New York
+    time count from the next calendar day. Since the window ends Thursday and the trade is at
+    Friday's close, this moves after-hours Thursday filings into the next week, which is
+    conservative.
     """
-    t = pd.to_datetime(accepted.str[:19], errors="coerce")
+    t = pd.to_datetime(accepted.str[:19], errors="coerce").dt.tz_localize("UTC")
+    t = t.dt.tz_convert("America/New_York").dt.tz_localize(None)
     d = t.dt.normalize()
     return d + pd.to_timedelta((t.dt.hour >= 16).astype(int), unit="D")
 
