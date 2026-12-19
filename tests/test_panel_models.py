@@ -57,3 +57,19 @@ def test_var_data_skips_gaps():
                       "a": [1.0, 2.0, 3.0, 4.0]})
     Y, X, _, _ = var_data(d, ["a"], lags=1)
     assert len(Y) == 2                                # 01-10 (lag 01-03) and 01-31 (lag 01-24)
+
+
+def test_fe_regression_reports_wikipedia_r2_gain():
+    from wikiattention.panel_models import fe_regression
+    rng = np.random.default_rng(3)
+    n_s, n_w = 50, 60
+    d = pd.DataFrame({"symbol": np.repeat(np.arange(n_s), n_w),
+                      "week": np.tile(pd.date_range("2020-01-03", periods=n_w, freq="7D"), n_s)})
+    d["abn_vol"] = rng.normal(size=len(d))
+    d["abn_wiki"] = rng.normal(size=len(d))
+    d["y_noise"] = d["abn_vol"] + rng.normal(size=len(d))
+    d["y_wiki"] = d["abn_vol"] + 0.5 * d["abn_wiki"] + rng.normal(size=len(d))
+    g0 = fe_regression(d, "y_noise", ["abn_wiki", "abn_vol"])["r2_gain_wiki"].iloc[0]
+    g1 = fe_regression(d, "y_wiki", ["abn_wiki", "abn_vol"])["r2_gain_wiki"].iloc[0]
+    assert abs(g0) < 0.005 and g1 > 0.1
+    assert np.isnan(fe_regression(d, "y_noise", ["abn_vol"])["r2_gain_wiki"].iloc[0])

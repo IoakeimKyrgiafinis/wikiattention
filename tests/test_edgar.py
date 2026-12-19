@@ -7,13 +7,24 @@ from wikiattention.panel import attention_week
 
 
 def test_after_close_filing_moves_to_next_day_and_window():
-    acc = pd.Series(["2024-01-25T09:15:00.000Z",   # Thu morning -> Thu -> window of Fri 01-26
-                     "2024-01-25T17:30:00.000Z",   # Thu after close -> Fri -> window of Fri 02-02
-                     "2024-01-26T08:00:00.000Z"])  # Fri pre-open -> Fri -> window of Fri 02-02
+    # EDGAR acceptance times are UTC. January = EST (UTC-5), July = EDT (UTC-4).
+    acc = pd.Series(["2024-01-25T14:15:00.000Z",   # Thu 09:15 NY -> Thu -> window of Fri 01-26
+                     "2024-01-25T18:30:00.000Z",   # Thu 13:30 NY (intraday) -> Thu -> Fri 01-26
+                     "2024-01-25T21:05:00.000Z",   # Thu 16:05 NY after close -> Fri -> Fri 02-02
+                     "2024-01-26T02:00:00.000Z",   # Thu 21:00 NY (Fri in UTC) -> Fri -> Fri 02-02
+                     "2024-01-26T12:00:00.000Z"])  # Fri 07:00 NY pre-open -> Fri -> Fri 02-02
     d = available_date(acc)
-    assert list(d.dt.strftime("%Y-%m-%d")) == ["2024-01-25", "2024-01-26", "2024-01-26"]
+    assert list(d.dt.strftime("%Y-%m-%d")) == ["2024-01-25", "2024-01-25", "2024-01-26",
+                                               "2024-01-26", "2024-01-26"]
     wk = attention_week(d)
-    assert list(wk.dt.strftime("%Y-%m-%d")) == ["2024-01-26", "2024-02-02", "2024-02-02"]
+    assert list(wk.dt.strftime("%Y-%m-%d")) == ["2024-01-26", "2024-01-26", "2024-02-02",
+                                                "2024-02-02", "2024-02-02"]
+
+
+def test_available_date_handles_daylight_saving():
+    # 20:05 UTC is 16:05 NY in summer (after close) but 15:05 NY in winter (before close).
+    acc = pd.Series(["2024-07-25T20:05:00.000Z", "2024-01-25T20:05:00.000Z"])
+    assert list(available_date(acc).dt.strftime("%Y-%m-%d")) == ["2024-07-26", "2024-01-25"]
 
 
 def test_news_overlap_higher_in_top_decile():

@@ -1,253 +1,253 @@
 universe,sample,y,period,var,coef,t,weeks
-S&P 500,news week (8-K filed),ret_fwd,full,ret,-1.09168276134324,-0.29977930901382216,565
-S&P 500,news week (8-K filed),ret_fwd,full,abn_wiki,2.9761322168962723,1.5445847231834011,565
-S&P 500,news week (8-K filed),ret_fwd,full,abn_vol,0.7324763471619521,0.318312138112929,565
-S&P 500,news week (8-K filed),ret_fwd,full,ret x abn_wiki,-1.7392125934649847,-0.9386312420897557,565
-S&P 500,news week (8-K filed),ret_fwd,pyun (2016-10..2023-12),ret,-1.8252730616031534,-0.3707413061263549,372
-S&P 500,news week (8-K filed),ret_fwd,pyun (2016-10..2023-12),abn_wiki,1.8120988184530278,0.8586221711432845,372
-S&P 500,news week (8-K filed),ret_fwd,pyun (2016-10..2023-12),abn_vol,1.8680869249078607,0.7789721542116409,372
-S&P 500,news week (8-K filed),ret_fwd,pyun (2016-10..2023-12),ret x abn_wiki,-0.7907593684242749,-0.33263548657261366,372
-S&P 500,news week (8-K filed),ret_fwd,holdout (2024..2026),ret,-4.752634075666759,-0.8347667034468278,147
-S&P 500,news week (8-K filed),ret_fwd,holdout (2024..2026),abn_wiki,8.944252749538512,1.9640275564390082,147
-S&P 500,news week (8-K filed),ret_fwd,holdout (2024..2026),abn_vol,-3.549393722496352,-0.5837804232590801,147
-S&P 500,news week (8-K filed),ret_fwd,holdout (2024..2026),ret x abn_wiki,-2.0596698415686956,-0.6103862958866061,147
-S&P 500,news week (8-K filed),abn_vol_fwd,full,ret,-0.024913848465459253,-14.450451004216276,565
-S&P 500,news week (8-K filed),abn_vol_fwd,full,abn_wiki,0.0023852736398714794,1.755918939300757,565
-S&P 500,news week (8-K filed),abn_vol_fwd,full,abn_vol,0.1409084375632305,56.872788336347746,565
-S&P 500,news week (8-K filed),abn_vol_fwd,pyun (2016-10..2023-12),ret,-0.02536421376813467,-11.457606197627252,372
-S&P 500,news week (8-K filed),abn_vol_fwd,pyun (2016-10..2023-12),abn_wiki,0.0012267949109370574,0.7476069924707313,372
-S&P 500,news week (8-K filed),abn_vol_fwd,pyun (2016-10..2023-12),abn_vol,0.13847067618023515,45.682580808646314,372
-S&P 500,news week (8-K filed),abn_vol_fwd,holdout (2024..2026),ret,-0.023828900721213003,-7.351797100954927,147
-S&P 500,news week (8-K filed),abn_vol_fwd,holdout (2024..2026),abn_wiki,0.006548189564802296,2.467564898335859,147
-S&P 500,news week (8-K filed),abn_vol_fwd,holdout (2024..2026),abn_vol,0.14550880777746975,29.20448836736678,147
-S&P 500,earnings week (8-K item 2.02),ret_fwd,full,ret,5.4447362094709515,1.1693502544774328,195
-S&P 500,earnings week (8-K item 2.02),ret_fwd,full,abn_wiki,1.6602646466364601,0.487826106161193,195
-S&P 500,earnings week (8-K item 2.02),ret_fwd,full,abn_vol,-7.936783396497428,-1.9082905968339312,195
-S&P 500,earnings week (8-K item 2.02),ret_fwd,full,ret x abn_wiki,-5.268081322050146,-1.390329259721294,195
-S&P 500,earnings week (8-K item 2.02),ret_fwd,pyun (2016-10..2023-12),ret,7.799917976931253,1.4894026129554228,129
-S&P 500,earnings week (8-K item 2.02),ret_fwd,pyun (2016-10..2023-12),abn_wiki,7.035438953082666,1.679672696423704,129
-S&P 500,earnings week (8-K item 2.02),ret_fwd,pyun (2016-10..2023-12),abn_vol,-11.969784313273664,-2.3424117354894465,129
-S&P 500,earnings week (8-K item 2.02),ret_fwd,pyun (2016-10..2023-12),ret x abn_wiki,-4.335533592929212,-0.9519852239000443,129
-S&P 500,earnings week (8-K item 2.02),ret_fwd,holdout (2024..2026),ret,-0.16760378908512183,-0.016440685474183484,53
-S&P 500,earnings week (8-K item 2.02),ret_fwd,holdout (2024..2026),abn_wiki,-9.507572513036159,-2.3361218689748315,53
-S&P 500,earnings week (8-K item 2.02),ret_fwd,holdout (2024..2026),abn_vol,-0.11558333989067793,-0.014572367408377088,53
-S&P 500,earnings week (8-K item 2.02),ret_fwd,holdout (2024..2026),ret x abn_wiki,-3.673916107485314,-0.47428562904836247,53
-S&P 500,earnings week (8-K item 2.02),abn_vol_fwd,full,ret,-0.030029654856031637,-11.166634725443593,195
-S&P 500,earnings week (8-K item 2.02),abn_vol_fwd,full,abn_wiki,0.0015533007022937684,0.7248933430882258,195
-S&P 500,earnings week (8-K item 2.02),abn_vol_fwd,full,abn_vol,0.12357999412082833,35.45747473356043,195
-S&P 500,earnings week (8-K item 2.02),abn_vol_fwd,pyun (2016-10..2023-12),ret,-0.029736096316646872,-9.183105880064367,129
-S&P 500,earnings week (8-K item 2.02),abn_vol_fwd,pyun (2016-10..2023-12),abn_wiki,-0.0005230694213495565,-0.22125122955554355,129
-S&P 500,earnings week (8-K item 2.02),abn_vol_fwd,pyun (2016-10..2023-12),abn_vol,0.1222346178105755,27.47820574681695,129
-S&P 500,earnings week (8-K item 2.02),abn_vol_fwd,holdout (2024..2026),ret,-0.032228134651874366,-5.886413786589467,53
-S&P 500,earnings week (8-K item 2.02),abn_vol_fwd,holdout (2024..2026),abn_wiki,0.005808991116856942,1.2294117386910288,53
-S&P 500,earnings week (8-K item 2.02),abn_vol_fwd,holdout (2024..2026),abn_vol,0.12841932813710047,19.73712745216097,53
-S&P 500,no-news week,ret_fwd,full,ret,-4.9294901443917825,-1.580620386868638,574
-S&P 500,no-news week,ret_fwd,full,abn_wiki,1.863532901370541,1.7316009777864854,574
-S&P 500,no-news week,ret_fwd,full,abn_vol,-0.8737261461982893,-0.7468236895094814,574
-S&P 500,no-news week,ret_fwd,full,ret x abn_wiki,0.2536148297548806,0.2853885235590384,574
-S&P 500,no-news week,ret_fwd,pyun (2016-10..2023-12),ret,-8.377724571423759,-1.9608342375865964,378
-S&P 500,no-news week,ret_fwd,pyun (2016-10..2023-12),abn_wiki,2.8661747345916493,2.1979169333192092,378
-S&P 500,no-news week,ret_fwd,pyun (2016-10..2023-12),abn_vol,-0.937871283397573,-0.7286294921579299,378
-S&P 500,no-news week,ret_fwd,pyun (2016-10..2023-12),ret x abn_wiki,0.7732834800648326,0.7051970344002211,378
-S&P 500,no-news week,ret_fwd,holdout (2024..2026),ret,0.4202378466322626,0.0935962437626835,149
-S&P 500,no-news week,ret_fwd,holdout (2024..2026),abn_wiki,0.27682924749653,0.13109618187874894,149
-S&P 500,no-news week,ret_fwd,holdout (2024..2026),abn_vol,0.3077903191340967,0.10351597997922858,149
-S&P 500,no-news week,ret_fwd,holdout (2024..2026),ret x abn_wiki,0.026573926117487844,0.014250492877912052,149
-S&P 500,no-news week,abn_vol_fwd,full,ret,-0.014534012470359781,-11.27216148997289,574
-S&P 500,no-news week,abn_vol_fwd,full,abn_wiki,0.003240914046111471,4.491550105273028,574
-S&P 500,no-news week,abn_vol_fwd,full,abn_vol,0.12180066846763318,85.03558203488458,574
-S&P 500,no-news week,abn_vol_fwd,pyun (2016-10..2023-12),ret,-0.015020505817602456,-9.183118893964263,378
-S&P 500,no-news week,abn_vol_fwd,pyun (2016-10..2023-12),abn_wiki,0.002913477461538461,3.2984783206462507,378
-S&P 500,no-news week,abn_vol_fwd,pyun (2016-10..2023-12),abn_vol,0.11999173585987365,68.13522749679952,378
-S&P 500,no-news week,abn_vol_fwd,holdout (2024..2026),ret,-0.011473500832480997,-4.923091325980942,149
-S&P 500,no-news week,abn_vol_fwd,holdout (2024..2026),abn_wiki,0.004533388117720901,3.1573534927125633,149
-S&P 500,no-news week,abn_vol_fwd,holdout (2024..2026),abn_vol,0.12502718580442831,50.55735738384866,149
-S&P 400,news week (8-K filed),ret_fwd,full,ret,-7.955556195085942,-1.4433761472511302,500
-S&P 400,news week (8-K filed),ret_fwd,full,abn_wiki,1.5282528140154301,0.5205867916212742,500
-S&P 400,news week (8-K filed),ret_fwd,full,abn_vol,-0.302536328000029,-0.08883446488275183,500
-S&P 400,news week (8-K filed),ret_fwd,full,ret x abn_wiki,-7.224591743943669,-1.9715430184443703,500
-S&P 400,news week (8-K filed),ret_fwd,pyun (2016-10..2023-12),ret,-9.255952690680758,-1.2273152231061644,329
-S&P 400,news week (8-K filed),ret_fwd,pyun (2016-10..2023-12),abn_wiki,0.7001301080900773,0.20392216084879047,329
-S&P 400,news week (8-K filed),ret_fwd,pyun (2016-10..2023-12),abn_vol,1.3244482736239185,0.30855667450466456,329
-S&P 400,news week (8-K filed),ret_fwd,pyun (2016-10..2023-12),ret x abn_wiki,-6.36527354613471,-1.51691873146375,329
-S&P 400,news week (8-K filed),ret_fwd,holdout (2024..2026),ret,-6.293844658568668,-0.8249951579761953,138
-S&P 400,news week (8-K filed),ret_fwd,holdout (2024..2026),abn_wiki,4.1137449639118,0.6233611263051283,138
-S&P 400,news week (8-K filed),ret_fwd,holdout (2024..2026),abn_vol,0.6499211609297693,0.10348912150796026,138
-S&P 400,news week (8-K filed),ret_fwd,holdout (2024..2026),ret x abn_wiki,-11.43643898688998,-1.347893838698526,138
-S&P 400,news week (8-K filed),abn_vol_fwd,full,ret,-0.01997096525905081,-7.642764228751702,500
-S&P 400,news week (8-K filed),abn_vol_fwd,full,abn_wiki,0.00040136557492023787,0.1885315902534213,500
-S&P 400,news week (8-K filed),abn_vol_fwd,full,abn_vol,0.17042870881802263,47.49387896493418,500
-S&P 400,news week (8-K filed),abn_vol_fwd,pyun (2016-10..2023-12),ret,-0.016092213380337544,-5.147785927383645,329
-S&P 400,news week (8-K filed),abn_vol_fwd,pyun (2016-10..2023-12),abn_wiki,0.003969400310607266,1.5948984303505667,329
-S&P 400,news week (8-K filed),abn_vol_fwd,pyun (2016-10..2023-12),abn_vol,0.17045070777719964,35.55533517370004,329
-S&P 400,news week (8-K filed),abn_vol_fwd,holdout (2024..2026),ret,-0.027876735896738624,-6.453940102357429,138
-S&P 400,news week (8-K filed),abn_vol_fwd,holdout (2024..2026),abn_wiki,-0.006257518879966799,-1.5566648467207675,138
-S&P 400,news week (8-K filed),abn_vol_fwd,holdout (2024..2026),abn_vol,0.16546930301614457,31.812432280202717,138
-S&P 400,earnings week (8-K item 2.02),ret_fwd,full,ret,2.4599730185945745,0.32596615868218054,157
-S&P 400,earnings week (8-K item 2.02),ret_fwd,full,abn_wiki,-9.267711611555338,-1.821828732717732,157
-S&P 400,earnings week (8-K item 2.02),ret_fwd,full,abn_vol,-4.022114846467547,-0.7434445733906604,157
-S&P 400,earnings week (8-K item 2.02),ret_fwd,full,ret x abn_wiki,-8.387898187191182,-1.0670966960111716,157
-S&P 400,earnings week (8-K item 2.02),ret_fwd,pyun (2016-10..2023-12),ret,10.046324313269285,1.0022069810696452,106
-S&P 400,earnings week (8-K item 2.02),ret_fwd,pyun (2016-10..2023-12),abn_wiki,-13.363834693999449,-1.9490371007939657,106
-S&P 400,earnings week (8-K item 2.02),ret_fwd,pyun (2016-10..2023-12),abn_vol,-2.472380698717121,-0.41040144433988174,106
-S&P 400,earnings week (8-K item 2.02),ret_fwd,pyun (2016-10..2023-12),ret x abn_wiki,-9.695565623037163,-1.133173834523454,106
-S&P 400,earnings week (8-K item 2.02),ret_fwd,holdout (2024..2026),ret,-21.38501082807899,-2.5623903211187002,43
-S&P 400,earnings week (8-K item 2.02),ret_fwd,holdout (2024..2026),abn_wiki,1.091123809826526,0.17609743046831086,43
-S&P 400,earnings week (8-K item 2.02),ret_fwd,holdout (2024..2026),abn_vol,-10.443362501460815,-0.875987625053288,43
-S&P 400,earnings week (8-K item 2.02),ret_fwd,holdout (2024..2026),ret x abn_wiki,-12.864006835617431,-0.7056030507762089,43
-S&P 400,earnings week (8-K item 2.02),abn_vol_fwd,full,ret,-0.024170928215321453,-5.815786287778115,157
-S&P 400,earnings week (8-K item 2.02),abn_vol_fwd,full,abn_wiki,-0.0005938238465500097,-0.1683299395105377,157
-S&P 400,earnings week (8-K item 2.02),abn_vol_fwd,full,abn_vol,0.14352003607247396,36.01323198691956,157
-S&P 400,earnings week (8-K item 2.02),abn_vol_fwd,pyun (2016-10..2023-12),ret,-0.02164264387464648,-4.187601755104176,106
-S&P 400,earnings week (8-K item 2.02),abn_vol_fwd,pyun (2016-10..2023-12),abn_wiki,-0.0023561778339731346,-0.5667465974496794,106
-S&P 400,earnings week (8-K item 2.02),abn_vol_fwd,pyun (2016-10..2023-12),abn_vol,0.1434770420471965,28.656043276148427,106
-S&P 400,earnings week (8-K item 2.02),abn_vol_fwd,holdout (2024..2026),ret,-0.0341649394730207,-5.622089916095217,43
-S&P 400,earnings week (8-K item 2.02),abn_vol_fwd,holdout (2024..2026),abn_wiki,0.0017556687804524277,0.21041386449658028,43
-S&P 400,earnings week (8-K item 2.02),abn_vol_fwd,holdout (2024..2026),abn_vol,0.13977879343373592,20.27220513801019,43
-S&P 400,no-news week,ret_fwd,full,ret,-6.128257889420452,-1.7839623234544448,574
-S&P 400,no-news week,ret_fwd,full,abn_wiki,0.5814826281783272,0.4452933221394817,574
-S&P 400,no-news week,ret_fwd,full,abn_vol,2.30933897171553,1.898634900720446,574
-S&P 400,no-news week,ret_fwd,full,ret x abn_wiki,-0.7101642517818716,-0.49247799711949036,574
-S&P 400,no-news week,ret_fwd,pyun (2016-10..2023-12),ret,-10.239787110363517,-2.1631189299006266,378
-S&P 400,no-news week,ret_fwd,pyun (2016-10..2023-12),abn_wiki,0.04491368952037161,0.027312137337381623,378
-S&P 400,no-news week,ret_fwd,pyun (2016-10..2023-12),abn_vol,1.9729074744971178,1.2969848356340896,378
-S&P 400,no-news week,ret_fwd,pyun (2016-10..2023-12),ret x abn_wiki,-1.7524160252009944,-0.9457933641683557,378
-S&P 400,no-news week,ret_fwd,holdout (2024..2026),ret,0.7527048856528036,0.1527207924422876,149
-S&P 400,no-news week,ret_fwd,holdout (2024..2026),abn_wiki,2.4131989860411123,0.9952593390355643,149
-S&P 400,no-news week,ret_fwd,holdout (2024..2026),abn_vol,3.503515257864539,1.446082611809511,149
-S&P 400,no-news week,ret_fwd,holdout (2024..2026),ret x abn_wiki,2.262669689388618,0.8267997234114576,149
-S&P 400,no-news week,abn_vol_fwd,full,ret,-0.01188150939492015,-7.3931516625363765,574
-S&P 400,no-news week,abn_vol_fwd,full,abn_wiki,0.004538031239623001,5.179643531465004,574
-S&P 400,no-news week,abn_vol_fwd,full,abn_vol,0.1430222444515527,101.28516741331127,574
-S&P 400,no-news week,abn_vol_fwd,pyun (2016-10..2023-12),ret,-0.012717969339425534,-6.226172436624782,378
-S&P 400,no-news week,abn_vol_fwd,pyun (2016-10..2023-12),abn_wiki,0.004634713552863647,4.34649053967469,378
-S&P 400,no-news week,abn_vol_fwd,pyun (2016-10..2023-12),abn_vol,0.14301269833716582,79.43040626618316,378
-S&P 400,no-news week,abn_vol_fwd,holdout (2024..2026),ret,-0.010409412187420478,-4.302707226093039,149
-S&P 400,no-news week,abn_vol_fwd,holdout (2024..2026),abn_wiki,0.004711131769423439,3.052656179986731,149
-S&P 400,no-news week,abn_vol_fwd,holdout (2024..2026),abn_vol,0.14203184441894187,52.669035600919564,149
-S&P 600,news week (8-K filed),ret_fwd,full,ret,-0.9974541785477565,-0.1436749674028043,250
-S&P 600,news week (8-K filed),ret_fwd,full,abn_wiki,0.4390246679713825,0.09946639964044615,250
-S&P 600,news week (8-K filed),ret_fwd,full,abn_vol,-7.349144678006464,-1.2406753455626698,250
-S&P 600,news week (8-K filed),ret_fwd,full,ret x abn_wiki,-7.686637073845839,-1.395397051631006,250
-S&P 600,news week (8-K filed),ret_fwd,pyun (2016-10..2023-12),ret,-3.662312672576416,-0.3674434239813556,116
-S&P 600,news week (8-K filed),ret_fwd,pyun (2016-10..2023-12),abn_wiki,1.458465051145414,0.2397115258785205,116
-S&P 600,news week (8-K filed),ret_fwd,pyun (2016-10..2023-12),abn_vol,-16.946888820738376,-1.834900076803886,116
-S&P 600,news week (8-K filed),ret_fwd,pyun (2016-10..2023-12),ret x abn_wiki,-9.456128995601414,-1.2542985391733037,116
-S&P 600,news week (8-K filed),ret_fwd,holdout (2024..2026),ret,1.309438249118842,0.13574437434399053,134
-S&P 600,news week (8-K filed),ret_fwd,holdout (2024..2026),abn_wiki,-0.4434759622389721,-0.07026506605544235,134
-S&P 600,news week (8-K filed),ret_fwd,holdout (2024..2026),abn_vol,0.9593502515226556,0.13264396564797276,134
-S&P 600,news week (8-K filed),ret_fwd,holdout (2024..2026),ret x abn_wiki,-6.1548380968037,-0.7790723945157662,134
-S&P 600,news week (8-K filed),abn_vol_fwd,full,ret,-0.015372010119442387,-4.407718676583432,250
-S&P 600,news week (8-K filed),abn_vol_fwd,full,abn_wiki,0.006580548125253042,2.1774123955945273,250
-S&P 600,news week (8-K filed),abn_vol_fwd,full,abn_vol,0.18706948603156373,41.609490982539896,250
-S&P 600,news week (8-K filed),abn_vol_fwd,pyun (2016-10..2023-12),ret,-0.008983681515712213,-1.657595383576241,116
-S&P 600,news week (8-K filed),abn_vol_fwd,pyun (2016-10..2023-12),abn_wiki,0.0052870159839700556,1.195588469980658,116
-S&P 600,news week (8-K filed),abn_vol_fwd,pyun (2016-10..2023-12),abn_vol,0.18572640460773662,28.140567494401672,116
-S&P 600,news week (8-K filed),abn_vol_fwd,holdout (2024..2026),ret,-0.020902205030134173,-4.93883747462008,134
-S&P 600,news week (8-K filed),abn_vol_fwd,holdout (2024..2026),abn_wiki,0.007700322217706969,1.872149858349332,134
-S&P 600,news week (8-K filed),abn_vol_fwd,holdout (2024..2026),abn_vol,0.1882321535327872,30.87206502674555,134
-S&P 600,earnings week (8-K item 2.02),ret_fwd,full,ret,10.45798642836025,1.211117739856648,85
-S&P 600,earnings week (8-K item 2.02),ret_fwd,full,abn_wiki,1.9912997911342287,0.2429454431637217,85
-S&P 600,earnings week (8-K item 2.02),ret_fwd,full,abn_vol,-7.205824125895711,-0.9553978150382884,85
-S&P 600,earnings week (8-K item 2.02),ret_fwd,full,ret x abn_wiki,-16.54080008804327,-1.4410323386559114,85
-S&P 600,earnings week (8-K item 2.02),ret_fwd,pyun (2016-10..2023-12),ret,23.947173844673717,2.434946928509292,37
-S&P 600,earnings week (8-K item 2.02),ret_fwd,pyun (2016-10..2023-12),abn_wiki,1.0531117674776844,0.06934818864578648,37
-S&P 600,earnings week (8-K item 2.02),ret_fwd,pyun (2016-10..2023-12),abn_vol,-4.3225058558184895,-0.3236096898951883,37
-S&P 600,earnings week (8-K item 2.02),ret_fwd,pyun (2016-10..2023-12),ret x abn_wiki,-21.245127270421374,-1.2307653469790616,37
-S&P 600,earnings week (8-K item 2.02),ret_fwd,holdout (2024..2026),ret,0.06007112828529003,0.004909453459105341,48
-S&P 600,earnings week (8-K item 2.02),ret_fwd,holdout (2024..2026),abn_wiki,2.714486392702814,0.31693429638807286,48
-S&P 600,earnings week (8-K item 2.02),ret_fwd,holdout (2024..2026),abn_vol,-9.428381959080228,-1.1213194104946531,48
-S&P 600,earnings week (8-K item 2.02),ret_fwd,holdout (2024..2026),ret x abn_wiki,-12.914547884960161,-0.8410183455590352,48
-S&P 600,earnings week (8-K item 2.02),abn_vol_fwd,full,ret,-0.019420277051589684,-3.0901953756733946,85
-S&P 600,earnings week (8-K item 2.02),abn_vol_fwd,full,abn_wiki,0.005434961807176116,1.131754879026948,85
-S&P 600,earnings week (8-K item 2.02),abn_vol_fwd,full,abn_vol,0.1582622048407003,29.80332513115516,85
-S&P 600,earnings week (8-K item 2.02),abn_vol_fwd,pyun (2016-10..2023-12),ret,-0.0016326051609413031,-0.23857487082855544,37
-S&P 600,earnings week (8-K item 2.02),abn_vol_fwd,pyun (2016-10..2023-12),abn_wiki,0.0076152600624495,0.9231838747873237,37
-S&P 600,earnings week (8-K item 2.02),abn_vol_fwd,pyun (2016-10..2023-12),abn_vol,0.16941384428262346,24.302422036347796,37
-S&P 600,earnings week (8-K item 2.02),abn_vol_fwd,holdout (2024..2026),ret,-0.03313160746729781,-4.663627134661724,48
-S&P 600,earnings week (8-K item 2.02),abn_vol_fwd,holdout (2024..2026),abn_wiki,0.0037543152354028845,0.5984421306993253,48
-S&P 600,earnings week (8-K item 2.02),abn_vol_fwd,holdout (2024..2026),abn_vol,0.14966614943755124,22.658577089396882,48
-S&P 600,no-news week,ret_fwd,full,ret,1.2403721701222372,0.33467398577696117,293
-S&P 600,no-news week,ret_fwd,full,abn_wiki,1.9809778307580304,1.0029745600382296,293
-S&P 600,no-news week,ret_fwd,full,abn_vol,3.2735559773473355,1.275379656925697,293
-S&P 600,no-news week,ret_fwd,full,ret x abn_wiki,0.9783330033823092,0.41007490341363,293
-S&P 600,no-news week,ret_fwd,pyun (2016-10..2023-12),ret,0.5368055646361777,0.10219244796450483,144
-S&P 600,no-news week,ret_fwd,pyun (2016-10..2023-12),abn_wiki,1.1010247276126126,0.37607478535080385,144
-S&P 600,no-news week,ret_fwd,pyun (2016-10..2023-12),abn_vol,4.660988084988951,1.2680633013263072,144
-S&P 600,no-news week,ret_fwd,pyun (2016-10..2023-12),ret x abn_wiki,-1.120152931103213,-0.29602451580980516,144
-S&P 600,no-news week,ret_fwd,holdout (2024..2026),ret,1.9203291579745343,0.3670040665514844,149
-S&P 600,no-news week,ret_fwd,holdout (2024..2026),abn_wiki,2.831402306281117,1.0538731467123401,149
-S&P 600,no-news week,ret_fwd,holdout (2024..2026),abn_vol,1.9326819941232223,0.5457962657458862,149
-S&P 600,no-news week,ret_fwd,holdout (2024..2026),ret x abn_wiki,3.0063999467777136,1.0392803621794395,149
-S&P 600,no-news week,abn_vol_fwd,full,ret,-0.011620315103617244,-5.262375094216418,293
-S&P 600,no-news week,abn_vol_fwd,full,abn_wiki,0.0046799366063086534,3.7743013161314756,293
-S&P 600,no-news week,abn_vol_fwd,full,abn_vol,0.15841400865607952,74.15716671484638,293
-S&P 600,no-news week,abn_vol_fwd,pyun (2016-10..2023-12),ret,-0.015754692392143242,-4.691044237159919,144
-S&P 600,no-news week,abn_vol_fwd,pyun (2016-10..2023-12),abn_wiki,0.0037718640492726816,2.019629817401717,144
-S&P 600,no-news week,abn_vol_fwd,pyun (2016-10..2023-12),abn_vol,0.1568950559418268,52.21219943539827,144
-S&P 600,no-news week,abn_vol_fwd,holdout (2024..2026),ret,-0.007624675307994788,-2.9050978342985365,149
-S&P 600,no-news week,abn_vol_fwd,holdout (2024..2026),abn_wiki,0.005557536929887039,3.44938913211364,149
-S&P 600,no-news week,abn_vol_fwd,holdout (2024..2026),abn_vol,0.1598819898027397,52.97856352409641,149
-S&P 400+600,news week (8-K filed),ret_fwd,full,ret,-9.032676770823498,-1.7736579259856702,522
-S&P 400+600,news week (8-K filed),ret_fwd,full,abn_wiki,-1.5237800794349297,-0.6802474894363875,522
-S&P 400+600,news week (8-K filed),ret_fwd,full,abn_vol,-1.584635542727567,-0.5083157363250453,522
-S&P 400+600,news week (8-K filed),ret_fwd,full,ret x abn_wiki,-5.100677857106646,-1.7844317381395067,522
-S&P 400+600,news week (8-K filed),ret_fwd,pyun (2016-10..2023-12),ret,-13.584003185841144,-1.9038295249655843,340
-S&P 400+600,news week (8-K filed),ret_fwd,pyun (2016-10..2023-12),abn_wiki,-1.6452502840789347,-0.5822304503408203,340
-S&P 400+600,news week (8-K filed),ret_fwd,pyun (2016-10..2023-12),abn_vol,0.1279897812639001,0.031014997939171823,340
-S&P 400+600,news week (8-K filed),ret_fwd,pyun (2016-10..2023-12),ret x abn_wiki,-4.304830140112006,-1.1206027410772255,340
-S&P 400+600,news week (8-K filed),ret_fwd,holdout (2024..2026),ret,-0.21796705877418904,-0.03749344479026185,149
-S&P 400+600,news week (8-K filed),ret_fwd,holdout (2024..2026),abn_wiki,-1.35647584768085,-0.31826823490775097,149
-S&P 400+600,news week (8-K filed),ret_fwd,holdout (2024..2026),abn_vol,-1.3019833067310294,-0.26319027205904133,149
-S&P 400+600,news week (8-K filed),ret_fwd,holdout (2024..2026),ret x abn_wiki,-8.449793950797927,-1.8773919143671403,149
-S&P 400+600,news week (8-K filed),abn_vol_fwd,full,ret,-0.016451167735886535,-7.171774619246542,522
-S&P 400+600,news week (8-K filed),abn_vol_fwd,full,abn_wiki,0.003208605736552814,1.7359415583784064,522
-S&P 400+600,news week (8-K filed),abn_vol_fwd,full,abn_vol,0.177651064292391,56.33782591649616,522
-S&P 400+600,news week (8-K filed),abn_vol_fwd,pyun (2016-10..2023-12),ret,-0.014130555524245112,-4.799147615833464,340
-S&P 400+600,news week (8-K filed),abn_vol_fwd,pyun (2016-10..2023-12),abn_wiki,0.004802422090121265,2.1124189306377796,340
-S&P 400+600,news week (8-K filed),abn_vol_fwd,pyun (2016-10..2023-12),abn_vol,0.17462979847518842,41.59795856934277,340
-S&P 400+600,news week (8-K filed),abn_vol_fwd,holdout (2024..2026),ret,-0.01972460272647663,-6.107727669981806,149
-S&P 400+600,news week (8-K filed),abn_vol_fwd,holdout (2024..2026),abn_wiki,0.0019045704237153828,0.6512824343001631,149
-S&P 400+600,news week (8-K filed),abn_vol_fwd,holdout (2024..2026),abn_vol,0.18160010969784846,39.75590457287179,149
-S&P 400+600,earnings week (8-K item 2.02),ret_fwd,full,ret,4.402652094424772,0.6618151019231386,176
-S&P 400+600,earnings week (8-K item 2.02),ret_fwd,full,abn_wiki,-8.529908119532259,-1.6851241851619987,176
-S&P 400+600,earnings week (8-K item 2.02),ret_fwd,full,abn_vol,-4.531279277848545,-0.9719237191166611,176
-S&P 400+600,earnings week (8-K item 2.02),ret_fwd,full,ret x abn_wiki,-9.540661055082806,-1.5482168438486987,176
-S&P 400+600,earnings week (8-K item 2.02),ret_fwd,pyun (2016-10..2023-12),ret,10.562540727202371,1.1251464031628315,113
-S&P 400+600,earnings week (8-K item 2.02),ret_fwd,pyun (2016-10..2023-12),abn_wiki,-12.796938677287432,-2.0325652573662354,113
-S&P 400+600,earnings week (8-K item 2.02),ret_fwd,pyun (2016-10..2023-12),abn_vol,-1.1805541099494314,-0.2093839889372808,113
-S&P 400+600,earnings week (8-K item 2.02),ret_fwd,pyun (2016-10..2023-12),ret x abn_wiki,-15.264501297081031,-2.299323156126132,113
-S&P 400+600,earnings week (8-K item 2.02),ret_fwd,holdout (2024..2026),ret,-11.992021561369251,-1.652260767451044,55
-S&P 400+600,earnings week (8-K item 2.02),ret_fwd,holdout (2024..2026),abn_wiki,0.5485965594289031,0.06014736963422583,55
-S&P 400+600,earnings week (8-K item 2.02),ret_fwd,holdout (2024..2026),abn_vol,-13.523044531063322,-1.6405220230750603,55
-S&P 400+600,earnings week (8-K item 2.02),ret_fwd,holdout (2024..2026),ret x abn_wiki,-3.9681806128889225,-0.30295115823142876,55
-S&P 400+600,earnings week (8-K item 2.02),abn_vol_fwd,full,ret,-0.022415679352132123,-6.172765681625227,176
-S&P 400+600,earnings week (8-K item 2.02),abn_vol_fwd,full,abn_wiki,0.002131713931679574,0.7284825821030635,176
-S&P 400+600,earnings week (8-K item 2.02),abn_vol_fwd,full,abn_vol,0.14944091857342096,41.82323845256349,176
-S&P 400+600,earnings week (8-K item 2.02),abn_vol_fwd,pyun (2016-10..2023-12),ret,-0.01907496275993292,-3.924482659821387,113
-S&P 400+600,earnings week (8-K item 2.02),abn_vol_fwd,pyun (2016-10..2023-12),abn_wiki,-0.00042246121888428787,-0.10740080182078271,113
-S&P 400+600,earnings week (8-K item 2.02),abn_vol_fwd,pyun (2016-10..2023-12),abn_vol,0.14812473243607244,31.507599664592977,113
-S&P 400+600,earnings week (8-K item 2.02),abn_vol_fwd,holdout (2024..2026),ret,-0.03196483076999597,-7.329913274666064,55
-S&P 400+600,earnings week (8-K item 2.02),abn_vol_fwd,holdout (2024..2026),abn_wiki,0.00621616401411242,1.4788754201145962,55
-S&P 400+600,earnings week (8-K item 2.02),abn_vol_fwd,holdout (2024..2026),abn_vol,0.14999846936219918,26.239800357436415,55
-S&P 400+600,no-news week,ret_fwd,full,ret,-5.29975410858463,-1.582066798502087,574
-S&P 400+600,no-news week,ret_fwd,full,abn_wiki,0.3511520041590767,0.2978641054525854,574
-S&P 400+600,no-news week,ret_fwd,full,abn_vol,2.1591157302190744,1.7728176296616813,574
-S&P 400+600,no-news week,ret_fwd,full,ret x abn_wiki,-0.25417186503306344,-0.20320066694550037,574
-S&P 400+600,no-news week,ret_fwd,pyun (2016-10..2023-12),ret,-9.388609669756518,-2.0173239934652316,378
-S&P 400+600,no-news week,ret_fwd,pyun (2016-10..2023-12),abn_wiki,-0.3424701420410548,-0.22139074244331736,378
-S&P 400+600,no-news week,ret_fwd,pyun (2016-10..2023-12),abn_vol,2.1411792814655835,1.3781688050730023,378
-S&P 400+600,no-news week,ret_fwd,pyun (2016-10..2023-12),ret x abn_wiki,-0.9959226245560525,-0.6053341341466091,378
-S&P 400+600,no-news week,ret_fwd,holdout (2024..2026),ret,1.7850276886750593,0.3924657073942361,149
-S&P 400+600,no-news week,ret_fwd,holdout (2024..2026),abn_wiki,2.5086440205590277,1.4030619473627894,149
-S&P 400+600,no-news week,ret_fwd,holdout (2024..2026),abn_vol,2.4979120118709472,1.0861435857623285,149
-S&P 400+600,no-news week,ret_fwd,holdout (2024..2026),ret x abn_wiki,2.100153746771357,0.9725730420780352,149
-S&P 400+600,no-news week,abn_vol_fwd,full,ret,-0.011319408380759058,-7.2445546992922605,574
-S&P 400+600,no-news week,abn_vol_fwd,full,abn_wiki,0.004882737958232031,6.159792881405818,574
-S&P 400+600,no-news week,abn_vol_fwd,full,abn_vol,0.14787805106619079,109.26224315420978,574
-S&P 400+600,no-news week,abn_vol_fwd,pyun (2016-10..2023-12),ret,-0.012335666381870286,-6.2259908699891024,378
-S&P 400+600,no-news week,abn_vol_fwd,pyun (2016-10..2023-12),abn_wiki,0.005024970581635666,5.159941292654936,378
-S&P 400+600,no-news week,abn_vol_fwd,pyun (2016-10..2023-12),abn_vol,0.14660507422318134,85.32619736518792,378
-S&P 400+600,no-news week,abn_vol_fwd,holdout (2024..2026),ret,-0.009213872159416563,-4.082315848139814,149
-S&P 400+600,no-news week,abn_vol_fwd,holdout (2024..2026),abn_wiki,0.005049014317113103,4.136013150895292,149
-S&P 400+600,no-news week,abn_vol_fwd,holdout (2024..2026),abn_vol,0.15162456194839416,60.604814056161025,149
+S&P 500,news week (8-K filed),ret_fwd,full,ret,-1.2477721668940442,-0.347629021695576,564
+S&P 500,news week (8-K filed),ret_fwd,full,abn_wiki,3.090965454660492,1.6185840330229433,564
+S&P 500,news week (8-K filed),ret_fwd,full,abn_vol,1.0348782602735551,0.45772020154771503,564
+S&P 500,news week (8-K filed),ret_fwd,full,ret x abn_wiki,-2.243927458247769,-1.2334843048888402,564
+S&P 500,news week (8-K filed),ret_fwd,pyun (2016-10..2023-12),ret,-1.9547017791192787,-0.4027923471675729,371
+S&P 500,news week (8-K filed),ret_fwd,pyun (2016-10..2023-12),abn_wiki,1.808719861203991,0.8691820961292267,371
+S&P 500,news week (8-K filed),ret_fwd,pyun (2016-10..2023-12),abn_vol,2.4155568942283625,1.0486778656169748,371
+S&P 500,news week (8-K filed),ret_fwd,pyun (2016-10..2023-12),ret x abn_wiki,-1.068286654491159,-0.45801476972216937,371
+S&P 500,news week (8-K filed),ret_fwd,holdout (2024..2026),ret,-4.496569353610928,-0.7865797111592457,147
+S&P 500,news week (8-K filed),ret_fwd,holdout (2024..2026),abn_wiki,8.875993452673685,1.9338970648936937,147
+S&P 500,news week (8-K filed),ret_fwd,holdout (2024..2026),abn_vol,-3.4866305876262427,-0.5713114142317031,147
+S&P 500,news week (8-K filed),ret_fwd,holdout (2024..2026),ret x abn_wiki,-2.595106308807706,-0.7774407991481945,147
+S&P 500,news week (8-K filed),abn_vol_fwd,full,ret,-0.025009624398815072,-14.343829148594073,564
+S&P 500,news week (8-K filed),abn_vol_fwd,full,abn_wiki,0.0021762550492440353,1.5812535720811125,564
+S&P 500,news week (8-K filed),abn_vol_fwd,full,abn_vol,0.14087299746998758,56.613538364376694,564
+S&P 500,news week (8-K filed),abn_vol_fwd,pyun (2016-10..2023-12),ret,-0.025542885696264405,-11.393087221892282,371
+S&P 500,news week (8-K filed),abn_vol_fwd,pyun (2016-10..2023-12),abn_wiki,0.001085296466840186,0.6561016134608844,371
+S&P 500,news week (8-K filed),abn_vol_fwd,pyun (2016-10..2023-12),abn_vol,0.1384669116368978,45.606161055663776,371
+S&P 500,news week (8-K filed),abn_vol_fwd,holdout (2024..2026),ret,-0.023818682789469955,-7.332303579281313,147
+S&P 500,news week (8-K filed),abn_vol_fwd,holdout (2024..2026),abn_wiki,0.00622337819767069,2.3401386850120502,147
+S&P 500,news week (8-K filed),abn_vol_fwd,holdout (2024..2026),abn_vol,0.14532485303797854,29.06129865380622,147
+S&P 500,earnings week (8-K item 2.02),ret_fwd,full,ret,5.686033785599056,1.2190567067505267,195
+S&P 500,earnings week (8-K item 2.02),ret_fwd,full,abn_wiki,1.795193569288382,0.5153881370294405,195
+S&P 500,earnings week (8-K item 2.02),ret_fwd,full,abn_vol,-8.756212967941,-2.1321038035262485,195
+S&P 500,earnings week (8-K item 2.02),ret_fwd,full,ret x abn_wiki,-5.1250736004755835,-1.3700118621473272,195
+S&P 500,earnings week (8-K item 2.02),ret_fwd,pyun (2016-10..2023-12),ret,7.8059028290256505,1.4919497568876774,129
+S&P 500,earnings week (8-K item 2.02),ret_fwd,pyun (2016-10..2023-12),abn_wiki,7.40395969293031,1.7168471549141926,129
+S&P 500,earnings week (8-K item 2.02),ret_fwd,pyun (2016-10..2023-12),abn_vol,-12.696073590024273,-2.5070516785235446,129
+S&P 500,earnings week (8-K item 2.02),ret_fwd,pyun (2016-10..2023-12),ret x abn_wiki,-3.7072932782501127,-0.8190841640222968,129
+S&P 500,earnings week (8-K item 2.02),ret_fwd,holdout (2024..2026),ret,0.2215512065884428,0.021614324167738536,53
+S&P 500,earnings week (8-K item 2.02),ret_fwd,holdout (2024..2026),abn_wiki,-9.716746134698008,-2.362189723138115,53
+S&P 500,earnings week (8-K item 2.02),ret_fwd,holdout (2024..2026),abn_vol,-0.2018367732063873,-0.025455531437648834,53
+S&P 500,earnings week (8-K item 2.02),ret_fwd,holdout (2024..2026),ret x abn_wiki,-3.984722806521531,-0.529626159353581,53
+S&P 500,earnings week (8-K item 2.02),abn_vol_fwd,full,ret,-0.030141556802047036,-11.257784697378028,195
+S&P 500,earnings week (8-K item 2.02),abn_vol_fwd,full,abn_wiki,0.0016827800835470005,0.7902267878534652,195
+S&P 500,earnings week (8-K item 2.02),abn_vol_fwd,full,abn_vol,0.12281223194738594,33.81322910330338,195
+S&P 500,earnings week (8-K item 2.02),abn_vol_fwd,pyun (2016-10..2023-12),ret,-0.03014446490366622,-9.30258363995486,129
+S&P 500,earnings week (8-K item 2.02),abn_vol_fwd,pyun (2016-10..2023-12),abn_wiki,-0.0003999620313384433,-0.16736661478235976,129
+S&P 500,earnings week (8-K item 2.02),abn_vol_fwd,pyun (2016-10..2023-12),abn_vol,0.12117400193567297,25.83415915649066,129
+S&P 500,earnings week (8-K item 2.02),abn_vol_fwd,holdout (2024..2026),ret,-0.03149071581938928,-5.812236844367191,53
+S&P 500,earnings week (8-K item 2.02),abn_vol_fwd,holdout (2024..2026),abn_wiki,0.005951095003692469,1.2835991977578172,53
+S&P 500,earnings week (8-K item 2.02),abn_vol_fwd,holdout (2024..2026),abn_vol,0.1283325089132932,19.680293704537377,53
+S&P 500,no-news week,ret_fwd,full,ret,-4.95315434742761,-1.585735100436573,574
+S&P 500,no-news week,ret_fwd,full,abn_wiki,1.8453945959247384,1.7158124738751028,574
+S&P 500,no-news week,ret_fwd,full,abn_vol,-0.8796297985230468,-0.7514777141229823,574
+S&P 500,no-news week,ret_fwd,full,ret x abn_wiki,0.29500648096965276,0.3323838189011644,574
+S&P 500,no-news week,ret_fwd,pyun (2016-10..2023-12),ret,-8.442721424185875,-1.9738411555805406,378
+S&P 500,no-news week,ret_fwd,pyun (2016-10..2023-12),abn_wiki,2.8419955373470707,2.188493932589014,378
+S&P 500,no-news week,ret_fwd,pyun (2016-10..2023-12),abn_vol,-1.067998052741314,-0.8315347854541706,378
+S&P 500,no-news week,ret_fwd,pyun (2016-10..2023-12),ret x abn_wiki,0.730228936477549,0.663683015905107,378
+S&P 500,no-news week,ret_fwd,holdout (2024..2026),ret,0.35443137678445447,0.07890406560043496,149
+S&P 500,no-news week,ret_fwd,holdout (2024..2026),abn_wiki,0.26843371502548463,0.12695090858429472,149
+S&P 500,no-news week,ret_fwd,holdout (2024..2026),abn_vol,0.4882747328093193,0.16307718401201662,149
+S&P 500,no-news week,ret_fwd,holdout (2024..2026),ret x abn_wiki,0.19991920743830505,0.10842900480122827,149
+S&P 500,no-news week,abn_vol_fwd,full,ret,-0.0144278462782415,-11.188927351811339,574
+S&P 500,no-news week,abn_vol_fwd,full,abn_wiki,0.0032496993839512102,4.519161766071612,574
+S&P 500,no-news week,abn_vol_fwd,full,abn_vol,0.12175764960349314,85.20662923658463,574
+S&P 500,no-news week,abn_vol_fwd,pyun (2016-10..2023-12),ret,-0.014923780263513974,-9.079541229693493,378
+S&P 500,no-news week,abn_vol_fwd,pyun (2016-10..2023-12),abn_wiki,0.002887977215459953,3.2567456292754113,378
+S&P 500,no-news week,abn_vol_fwd,pyun (2016-10..2023-12),abn_vol,0.11991226068353801,68.10907234147099,378
+S&P 500,no-news week,abn_vol_fwd,holdout (2024..2026),ret,-0.011458363747826088,-4.959098605157442,149
+S&P 500,no-news week,abn_vol_fwd,holdout (2024..2026),abn_wiki,0.0046301785038207685,3.2981635668014344,149
+S&P 500,no-news week,abn_vol_fwd,holdout (2024..2026),abn_vol,0.12510013940258716,50.79870062468298,149
+S&P 400,news week (8-K filed),ret_fwd,full,ret,-7.208479627087715,-1.300125598632019,494
+S&P 400,news week (8-K filed),ret_fwd,full,abn_wiki,1.2245573437276192,0.41876112747985417,494
+S&P 400,news week (8-K filed),ret_fwd,full,abn_vol,-0.38139850830290994,-0.1133746824528865,494
+S&P 400,news week (8-K filed),ret_fwd,full,ret x abn_wiki,-6.9226427616335675,-1.8823150873372692,494
+S&P 400,news week (8-K filed),ret_fwd,pyun (2016-10..2023-12),ret,-9.354395157453721,-1.2296480183313494,326
+S&P 400,news week (8-K filed),ret_fwd,pyun (2016-10..2023-12),abn_wiki,-0.11868359805386236,-0.0351730596187159,326
+S&P 400,news week (8-K filed),ret_fwd,pyun (2016-10..2023-12),abn_vol,0.6095398166361607,0.1407992199034737,326
+S&P 400,news week (8-K filed),ret_fwd,pyun (2016-10..2023-12),ret x abn_wiki,-5.533443905046707,-1.3173068556673193,326
+S&P 400,news week (8-K filed),ret_fwd,holdout (2024..2026),ret,-4.505404948081216,-0.6013204023575676,137
+S&P 400,news week (8-K filed),ret_fwd,holdout (2024..2026),abn_wiki,4.581924834172094,0.689245571323213,137
+S&P 400,news week (8-K filed),ret_fwd,holdout (2024..2026),abn_vol,0.3736759518486399,0.060792437777490875,137
+S&P 400,news week (8-K filed),ret_fwd,holdout (2024..2026),ret x abn_wiki,-9.996268676575857,-1.1905629829254503,137
+S&P 400,news week (8-K filed),abn_vol_fwd,full,ret,-0.01971376041099473,-7.338275244799984,494
+S&P 400,news week (8-K filed),abn_vol_fwd,full,abn_wiki,0.0008954385433088732,0.4227429615963619,494
+S&P 400,news week (8-K filed),abn_vol_fwd,full,abn_vol,0.1698212876407104,47.246006170146075,494
+S&P 400,news week (8-K filed),abn_vol_fwd,pyun (2016-10..2023-12),ret,-0.016280811301372038,-5.041303898059484,326
+S&P 400,news week (8-K filed),abn_vol_fwd,pyun (2016-10..2023-12),abn_wiki,0.0047795611090717515,1.9099042393303682,326
+S&P 400,news week (8-K filed),abn_vol_fwd,pyun (2016-10..2023-12),abn_vol,0.16943125245077562,35.27016161255564,326
+S&P 400,news week (8-K filed),abn_vol_fwd,holdout (2024..2026),ret,-0.027666392588506686,-6.2122032632620625,137
+S&P 400,news week (8-K filed),abn_vol_fwd,holdout (2024..2026),abn_wiki,-0.006794857368313826,-1.7120071222843918,137
+S&P 400,news week (8-K filed),abn_vol_fwd,holdout (2024..2026),abn_vol,0.16577075954038942,32.13822297027894,137
+S&P 400,earnings week (8-K item 2.02),ret_fwd,full,ret,2.780553179600469,0.362036281629933,156
+S&P 400,earnings week (8-K item 2.02),ret_fwd,full,abn_wiki,-9.408220856630772,-1.772477538628927,156
+S&P 400,earnings week (8-K item 2.02),ret_fwd,full,abn_vol,-4.860756854038879,-0.9081486402336291,156
+S&P 400,earnings week (8-K item 2.02),ret_fwd,full,ret x abn_wiki,-9.123811699824115,-1.2061270785026883,156
+S&P 400,earnings week (8-K item 2.02),ret_fwd,pyun (2016-10..2023-12),ret,10.43167876070769,1.0344609223769596,106
+S&P 400,earnings week (8-K item 2.02),ret_fwd,pyun (2016-10..2023-12),abn_wiki,-13.444642431043263,-1.8816961903823726,106
+S&P 400,earnings week (8-K item 2.02),ret_fwd,pyun (2016-10..2023-12),abn_vol,-2.286799722317476,-0.3793307500542025,106
+S&P 400,earnings week (8-K item 2.02),ret_fwd,pyun (2016-10..2023-12),ret x abn_wiki,-9.305611350595601,-1.1000870635515596,106
+S&P 400,earnings week (8-K item 2.02),ret_fwd,holdout (2024..2026),ret,-21.710083110407574,-2.5076536785566215,43
+S&P 400,earnings week (8-K item 2.02),ret_fwd,holdout (2024..2026),abn_wiki,0.2954260683887337,0.04579636378960762,43
+S&P 400,earnings week (8-K item 2.02),ret_fwd,holdout (2024..2026),abn_vol,-10.522519773758233,-0.8867656295541676,43
+S&P 400,earnings week (8-K item 2.02),ret_fwd,holdout (2024..2026),ret x abn_wiki,-11.336895344457997,-0.654040940685883,43
+S&P 400,earnings week (8-K item 2.02),abn_vol_fwd,full,ret,-0.02414998367211481,-5.7808624071559,156
+S&P 400,earnings week (8-K item 2.02),abn_vol_fwd,full,abn_wiki,-0.0009898278529631755,-0.2739400724418591,156
+S&P 400,earnings week (8-K item 2.02),abn_vol_fwd,full,abn_vol,0.14260508110423403,35.63107624061371,156
+S&P 400,earnings week (8-K item 2.02),abn_vol_fwd,pyun (2016-10..2023-12),ret,-0.021132250379697893,-4.107410607724148,106
+S&P 400,earnings week (8-K item 2.02),abn_vol_fwd,pyun (2016-10..2023-12),abn_wiki,-0.00281516765638131,-0.6540864086878595,106
+S&P 400,earnings week (8-K item 2.02),abn_vol_fwd,pyun (2016-10..2023-12),abn_vol,0.1434855981201017,28.262091671755105,106
+S&P 400,earnings week (8-K item 2.02),abn_vol_fwd,holdout (2024..2026),ret,-0.035331091584175245,-5.851459034984429,43
+S&P 400,earnings week (8-K item 2.02),abn_vol_fwd,holdout (2024..2026),abn_wiki,0.0023123529628710374,0.2774693612363563,43
+S&P 400,earnings week (8-K item 2.02),abn_vol_fwd,holdout (2024..2026),abn_vol,0.13778549382704672,20.483046903193987,43
+S&P 400,no-news week,ret_fwd,full,ret,-6.265899291567372,-1.8244876322136905,574
+S&P 400,no-news week,ret_fwd,full,abn_wiki,0.655802779622082,0.4983534760514859,574
+S&P 400,no-news week,ret_fwd,full,abn_vol,2.4789305489798146,2.029662011877336,574
+S&P 400,no-news week,ret_fwd,full,ret x abn_wiki,-0.7378206686068395,-0.509499552284587,574
+S&P 400,no-news week,ret_fwd,pyun (2016-10..2023-12),ret,-10.36491495516815,-2.194194360905269,378
+S&P 400,no-news week,ret_fwd,pyun (2016-10..2023-12),abn_wiki,0.13139293883855957,0.07918016855263896,378
+S&P 400,no-news week,ret_fwd,pyun (2016-10..2023-12),abn_vol,2.2031079822403163,1.4436596146397522,378
+S&P 400,no-news week,ret_fwd,pyun (2016-10..2023-12),ret x abn_wiki,-1.6592397988741343,-0.8878414347126234,378
+S&P 400,no-news week,ret_fwd,holdout (2024..2026),ret,0.6632492573519585,0.1342201037429106,149
+S&P 400,no-news week,ret_fwd,holdout (2024..2026),abn_wiki,2.57248462932024,1.0393008414110296,149
+S&P 400,no-news week,ret_fwd,holdout (2024..2026),abn_vol,3.4430406996637415,1.405664645317183,149
+S&P 400,no-news week,ret_fwd,holdout (2024..2026),ret x abn_wiki,1.9273689043351452,0.7086493036169932,149
+S&P 400,no-news week,abn_vol_fwd,full,ret,-0.011903141371359666,-7.4190518592540355,574
+S&P 400,no-news week,abn_vol_fwd,full,abn_wiki,0.004548756476051353,5.128330196726174,574
+S&P 400,no-news week,abn_vol_fwd,full,abn_vol,0.1428293592346434,100.79634020502252,574
+S&P 400,no-news week,abn_vol_fwd,pyun (2016-10..2023-12),ret,-0.012676077668136441,-6.2197010160891,378
+S&P 400,no-news week,abn_vol_fwd,pyun (2016-10..2023-12),abn_wiki,0.004568453803228201,4.211785284209234,378
+S&P 400,no-news week,abn_vol_fwd,pyun (2016-10..2023-12),abn_vol,0.14276738550370566,78.89394211701202,378
+S&P 400,no-news week,abn_vol_fwd,holdout (2024..2026),ret,-0.01035656798000325,-4.265495835939315,149
+S&P 400,no-news week,abn_vol_fwd,holdout (2024..2026),abn_wiki,0.004783963733698853,3.0638669247539845,149
+S&P 400,no-news week,abn_vol_fwd,holdout (2024..2026),abn_vol,0.1420163209634398,52.23159217244867,149
+S&P 600,news week (8-K filed),ret_fwd,full,ret,-1.4034491788843255,-0.21059268660163333,249
+S&P 600,news week (8-K filed),ret_fwd,full,abn_wiki,1.2807751339310447,0.28595743970541093,249
+S&P 600,news week (8-K filed),ret_fwd,full,abn_vol,-7.009543021430002,-1.1639405385363042,249
+S&P 600,news week (8-K filed),ret_fwd,full,ret x abn_wiki,-5.986475218853436,-1.057356881840014,249
+S&P 600,news week (8-K filed),ret_fwd,pyun (2016-10..2023-12),ret,-1.8834103436003156,-0.18970544417753327,116
+S&P 600,news week (8-K filed),ret_fwd,pyun (2016-10..2023-12),abn_wiki,1.916387354245592,0.29532391785495826,116
+S&P 600,news week (8-K filed),ret_fwd,pyun (2016-10..2023-12),abn_vol,-15.793672595883123,-1.6385387596804704,116
+S&P 600,news week (8-K filed),ret_fwd,pyun (2016-10..2023-12),ret x abn_wiki,-9.38751000811546,-1.1468964259096517,116
+S&P 600,news week (8-K filed),ret_fwd,holdout (2024..2026),ret,-0.9848364337185016,-0.10956374489484864,133
+S&P 600,news week (8-K filed),ret_fwd,holdout (2024..2026),abn_wiki,0.7264065808747516,0.11748397654048001,133
+S&P 600,news week (8-K filed),ret_fwd,holdout (2024..2026),abn_vol,0.6518030735817401,0.09092547789117503,133
+S&P 600,news week (8-K filed),ret_fwd,holdout (2024..2026),ret x abn_wiki,-3.020159162053474,-0.38947456366236566,133
+S&P 600,news week (8-K filed),abn_vol_fwd,full,ret,-0.01546357245639448,-4.594855058766665,249
+S&P 600,news week (8-K filed),abn_vol_fwd,full,abn_wiki,0.007690548250951178,2.6039106486220973,249
+S&P 600,news week (8-K filed),abn_vol_fwd,full,abn_vol,0.18751507164881598,41.292554010532626,249
+S&P 600,news week (8-K filed),abn_vol_fwd,pyun (2016-10..2023-12),ret,-0.00939186767754521,-1.7750388487102677,116
+S&P 600,news week (8-K filed),abn_vol_fwd,pyun (2016-10..2023-12),abn_wiki,0.007212268718629673,1.717831836795177,116
+S&P 600,news week (8-K filed),abn_vol_fwd,pyun (2016-10..2023-12),abn_vol,0.18607500045896333,27.768244711638886,116
+S&P 600,news week (8-K filed),abn_vol_fwd,holdout (2024..2026),ret,-0.020759194669526186,-5.118346766570969,133
+S&P 600,news week (8-K filed),abn_vol_fwd,holdout (2024..2026),abn_wiki,0.008107694309216554,1.960954472124072,133
+S&P 600,news week (8-K filed),abn_vol_fwd,holdout (2024..2026),abn_vol,0.18877107358883788,30.838634996571862,133
+S&P 600,earnings week (8-K item 2.02),ret_fwd,full,ret,8.297270889180277,0.9627642880889107,86
+S&P 600,earnings week (8-K item 2.02),ret_fwd,full,abn_wiki,3.3081717472254715,0.39571221704743004,86
+S&P 600,earnings week (8-K item 2.02),ret_fwd,full,abn_vol,-8.185507844798845,-1.0236348808673201,86
+S&P 600,earnings week (8-K item 2.02),ret_fwd,full,ret x abn_wiki,-16.341926081155634,-1.4459335992177147,86
+S&P 600,earnings week (8-K item 2.02),ret_fwd,pyun (2016-10..2023-12),ret,24.316753304247282,2.4900857818177173,37
+S&P 600,earnings week (8-K item 2.02),ret_fwd,pyun (2016-10..2023-12),abn_wiki,1.8767273233770498,0.12065628269591377,37
+S&P 600,earnings week (8-K item 2.02),ret_fwd,pyun (2016-10..2023-12),abn_vol,-1.6823091838048259,-0.12195739926170306,37
+S&P 600,earnings week (8-K item 2.02),ret_fwd,pyun (2016-10..2023-12),ret x abn_wiki,-21.915057464657355,-1.2543383843234646,37
+S&P 600,earnings week (8-K item 2.02),ret_fwd,holdout (2024..2026),ret,-3.7990729752580727,-0.3207992274180578,49
+S&P 600,earnings week (8-K item 2.02),ret_fwd,holdout (2024..2026),abn_wiki,4.38905835298856,0.5015061946750492,49
+S&P 600,earnings week (8-K item 2.02),ret_fwd,holdout (2024..2026),abn_vol,-13.096086425549421,-1.4536822222205672,49
+S&P 600,earnings week (8-K item 2.02),ret_fwd,holdout (2024..2026),ret x abn_wiki,-12.133643199735952,-0.8209475778133383,49
+S&P 600,earnings week (8-K item 2.02),abn_vol_fwd,full,ret,-0.018803988531007586,-2.978171592332613,86
+S&P 600,earnings week (8-K item 2.02),abn_vol_fwd,full,abn_wiki,0.005478596976439351,1.14272265682491,86
+S&P 600,earnings week (8-K item 2.02),abn_vol_fwd,full,abn_vol,0.1573083793777009,28.92468629661854,86
+S&P 600,earnings week (8-K item 2.02),abn_vol_fwd,pyun (2016-10..2023-12),ret,-0.0011644302932631802,-0.16969243291224256,37
+S&P 600,earnings week (8-K item 2.02),abn_vol_fwd,pyun (2016-10..2023-12),abn_wiki,0.007522045916481576,0.9345478391578413,37
+S&P 600,earnings week (8-K item 2.02),abn_vol_fwd,pyun (2016-10..2023-12),abn_vol,0.16941826225973888,23.780013658755305,37
+S&P 600,earnings week (8-K item 2.02),abn_vol_fwd,holdout (2024..2026),ret,-0.032123654955426816,-4.403197048984742,49
+S&P 600,earnings week (8-K item 2.02),abn_vol_fwd,holdout (2024..2026),abn_wiki,0.003935584511509506,0.6220306394167181,49
+S&P 600,earnings week (8-K item 2.02),abn_vol_fwd,holdout (2024..2026),abn_vol,0.14816418209942725,21.94734033552005,49
+S&P 600,no-news week,ret_fwd,full,ret,1.3440776354733102,0.36120904965133155,293
+S&P 600,no-news week,ret_fwd,full,abn_wiki,2.0196843187810516,1.014407183496637,293
+S&P 600,no-news week,ret_fwd,full,abn_vol,3.2274879385883892,1.2714243857691883,293
+S&P 600,no-news week,ret_fwd,full,ret x abn_wiki,0.7791875665319304,0.3192866416639177,293
+S&P 600,no-news week,ret_fwd,pyun (2016-10..2023-12),ret,0.5548457411905401,0.10543199865063373,144
+S&P 600,no-news week,ret_fwd,pyun (2016-10..2023-12),abn_wiki,1.1721986073420083,0.3969979017345956,144
+S&P 600,no-news week,ret_fwd,pyun (2016-10..2023-12),abn_vol,4.4646732465187355,1.2278784980087725,144
+S&P 600,no-news week,ret_fwd,pyun (2016-10..2023-12),ret x abn_wiki,-1.2769906559559427,-0.32572097226008506,144
+S&P 600,no-news week,ret_fwd,holdout (2024..2026),ret,2.106825238001626,0.400340288655785,149
+S&P 600,no-news week,ret_fwd,holdout (2024..2026),abn_wiki,2.8387309123865663,1.0486587457473346,149
+S&P 600,no-news week,ret_fwd,holdout (2024..2026),abn_vol,2.0318189161590587,0.5795014688763003,149
+S&P 600,no-news week,ret_fwd,holdout (2024..2026),ret x abn_wiki,2.7663665198088023,0.9533244670910911,149
+S&P 600,no-news week,abn_vol_fwd,full,ret,-0.01173471404465658,-5.305813450203369,293
+S&P 600,no-news week,abn_vol_fwd,full,abn_wiki,0.004533915603440176,3.711106506529751,293
+S&P 600,no-news week,abn_vol_fwd,full,abn_vol,0.15820219408590502,74.5604547584882,293
+S&P 600,no-news week,abn_vol_fwd,pyun (2016-10..2023-12),ret,-0.01595677581093893,-4.783096518845655,144
+S&P 600,no-news week,abn_vol_fwd,pyun (2016-10..2023-12),abn_wiki,0.0035979962316318725,1.9662187873730674,144
+S&P 600,no-news week,abn_vol_fwd,pyun (2016-10..2023-12),abn_vol,0.1566904350092167,52.634166824074484,144
+S&P 600,no-news week,abn_vol_fwd,holdout (2024..2026),ret,-0.007654332203417251,-2.8838365623825433,149
+S&P 600,no-news week,abn_vol_fwd,holdout (2024..2026),abn_wiki,0.005438428284919338,3.404699444745931,149
+S&P 600,no-news week,abn_vol_fwd,holdout (2024..2026),abn_vol,0.15966322299223454,53.115108886893395,149
+S&P 400+600,news week (8-K filed),ret_fwd,full,ret,-9.13788188300088,-1.7862288578270824,517
+S&P 400+600,news week (8-K filed),ret_fwd,full,abn_wiki,-1.572777040869981,-0.6893875130930152,517
+S&P 400+600,news week (8-K filed),ret_fwd,full,abn_vol,-2.0245910773113174,-0.6441569159145025,517
+S&P 400+600,news week (8-K filed),ret_fwd,full,ret x abn_wiki,-4.783877985087408,-1.637265138123164,517
+S&P 400+600,news week (8-K filed),ret_fwd,pyun (2016-10..2023-12),ret,-13.56471218019129,-1.8786944909964416,337
+S&P 400+600,news week (8-K filed),ret_fwd,pyun (2016-10..2023-12),abn_wiki,-1.9843007947748472,-0.6848800451889366,337
+S&P 400+600,news week (8-K filed),ret_fwd,pyun (2016-10..2023-12),abn_vol,-0.954908926232885,-0.22421867741494175,337
+S&P 400+600,news week (8-K filed),ret_fwd,pyun (2016-10..2023-12),ret x abn_wiki,-3.282907255460566,-0.846524381335224,337
+S&P 400+600,news week (8-K filed),ret_fwd,holdout (2024..2026),ret,-1.7366529679375562,-0.3099044463977585,149
+S&P 400+600,news week (8-K filed),ret_fwd,holdout (2024..2026),abn_wiki,-1.0759385286985488,-0.25108413877808194,149
+S&P 400+600,news week (8-K filed),ret_fwd,holdout (2024..2026),abn_vol,-1.9234552355783858,-0.3927111632307666,149
+S&P 400+600,news week (8-K filed),ret_fwd,holdout (2024..2026),ret x abn_wiki,-7.520343427443714,-1.6350578814378867,149
+S&P 400+600,news week (8-K filed),abn_vol_fwd,full,ret,-0.01624127884292608,-6.987483132902892,517
+S&P 400+600,news week (8-K filed),abn_vol_fwd,full,abn_wiki,0.0037547511210671335,1.97804642860021,517
+S&P 400+600,news week (8-K filed),abn_vol_fwd,full,abn_vol,0.17718881026341118,56.002642644450376,517
+S&P 400+600,news week (8-K filed),abn_vol_fwd,pyun (2016-10..2023-12),ret,-0.01434654367818416,-4.749988573795255,337
+S&P 400+600,news week (8-K filed),abn_vol_fwd,pyun (2016-10..2023-12),abn_wiki,0.005485811803964292,2.3176540599764928,337
+S&P 400+600,news week (8-K filed),abn_vol_fwd,pyun (2016-10..2023-12),abn_vol,0.17399628335960915,41.347035314987174,337
+S&P 400+600,news week (8-K filed),abn_vol_fwd,holdout (2024..2026),ret,-0.01960535951735586,-6.1010264356672685,149
+S&P 400+600,news week (8-K filed),abn_vol_fwd,holdout (2024..2026),abn_wiki,0.0018616280091245322,0.62134108618674,149
+S&P 400+600,news week (8-K filed),abn_vol_fwd,holdout (2024..2026),abn_vol,0.18136465554007097,40.4991428351285,149
+S&P 400+600,earnings week (8-K item 2.02),ret_fwd,full,ret,4.807078978581236,0.7115661953054286,175
+S&P 400+600,earnings week (8-K item 2.02),ret_fwd,full,abn_wiki,-7.870056970520397,-1.4981391133523834,175
+S&P 400+600,earnings week (8-K item 2.02),ret_fwd,full,abn_vol,-5.3363588289802415,-1.1241235365193294,175
+S&P 400+600,earnings week (8-K item 2.02),ret_fwd,full,ret x abn_wiki,-10.176558263022331,-1.700216012132286,175
+S&P 400+600,earnings week (8-K item 2.02),ret_fwd,pyun (2016-10..2023-12),ret,11.029382793286596,1.1597086914162211,113
+S&P 400+600,earnings week (8-K item 2.02),ret_fwd,pyun (2016-10..2023-12),abn_wiki,-11.91978240482876,-1.8026700367197277,113
+S&P 400+600,earnings week (8-K item 2.02),ret_fwd,pyun (2016-10..2023-12),abn_vol,-0.7377321455129814,-0.12843574685026807,113
+S&P 400+600,earnings week (8-K item 2.02),ret_fwd,pyun (2016-10..2023-12),ret x abn_wiki,-14.433820934646759,-2.182466604010918,113
+S&P 400+600,earnings week (8-K item 2.02),ret_fwd,holdout (2024..2026),ret,-12.12042464581549,-1.7037785225526205,55
+S&P 400+600,earnings week (8-K item 2.02),ret_fwd,holdout (2024..2026),abn_wiki,0.453256705256552,0.049269989416283744,55
+S&P 400+600,earnings week (8-K item 2.02),ret_fwd,holdout (2024..2026),abn_vol,-14.310729349741212,-1.6598657556123666,55
+S&P 400+600,earnings week (8-K item 2.02),ret_fwd,holdout (2024..2026),ret x abn_wiki,-3.6444110584743497,-0.28362005395612766,55
+S&P 400+600,earnings week (8-K item 2.02),abn_vol_fwd,full,ret,-0.022801359771766172,-6.336079672035524,175
+S&P 400+600,earnings week (8-K item 2.02),abn_vol_fwd,full,abn_wiki,0.0017005329147373725,0.5676211644291491,175
+S&P 400+600,earnings week (8-K item 2.02),abn_vol_fwd,full,abn_vol,0.14849557152862003,41.03867994484295,175
+S&P 400+600,earnings week (8-K item 2.02),abn_vol_fwd,pyun (2016-10..2023-12),ret,-0.019420221719061482,-4.105667321601128,113
+S&P 400+600,earnings week (8-K item 2.02),abn_vol_fwd,pyun (2016-10..2023-12),abn_wiki,-0.0008270461160756088,-0.20717921925095917,113
+S&P 400+600,earnings week (8-K item 2.02),abn_vol_fwd,pyun (2016-10..2023-12),abn_vol,0.1477541298843965,30.74924064189862,113
+S&P 400+600,earnings week (8-K item 2.02),abn_vol_fwd,holdout (2024..2026),ret,-0.032502016933140636,-7.093474781035531,55
+S&P 400+600,earnings week (8-K item 2.02),abn_vol_fwd,holdout (2024..2026),abn_wiki,0.0062997458560886364,1.4220563899490761,55
+S&P 400+600,earnings week (8-K item 2.02),abn_vol_fwd,holdout (2024..2026),abn_vol,0.14869755133827264,25.9546331842328,55
+S&P 400+600,no-news week,ret_fwd,full,ret,-5.367550370431295,-1.602179017990245,574
+S&P 400+600,no-news week,ret_fwd,full,abn_wiki,0.34993919878430485,0.29735126973309894,574
+S&P 400+600,no-news week,ret_fwd,full,abn_vol,2.286063093488424,1.8745697916786406,574
+S&P 400+600,no-news week,ret_fwd,full,ret x abn_wiki,-0.30930708174165034,-0.2444423360290516,574
+S&P 400+600,no-news week,ret_fwd,pyun (2016-10..2023-12),ret,-9.4520163430446,-2.035448296171471,378
+S&P 400+600,no-news week,ret_fwd,pyun (2016-10..2023-12),abn_wiki,-0.3302330732602741,-0.2128100373393064,378
+S&P 400+600,no-news week,ret_fwd,pyun (2016-10..2023-12),abn_vol,2.2845678112386527,1.4657998919792832,378
+S&P 400+600,no-news week,ret_fwd,pyun (2016-10..2023-12),ret x abn_wiki,-0.9974999729591998,-0.598228997785058,378
+S&P 400+600,no-news week,ret_fwd,holdout (2024..2026),ret,1.8080586892271786,0.39535628555532326,149
+S&P 400+600,no-news week,ret_fwd,holdout (2024..2026),abn_wiki,2.5652962881959116,1.432146628991127,149
+S&P 400+600,no-news week,ret_fwd,holdout (2024..2026),abn_vol,2.4933914727279785,1.0852172352455955,149
+S&P 400+600,no-news week,ret_fwd,holdout (2024..2026),ret x abn_wiki,1.899376586649059,0.8749098268611849,149
+S&P 400+600,no-news week,abn_vol_fwd,full,ret,-0.011370498262094665,-7.287003134737165,574
+S&P 400+600,no-news week,abn_vol_fwd,full,abn_wiki,0.0048574285353727665,6.054025499929136,574
+S&P 400+600,no-news week,abn_vol_fwd,full,abn_vol,0.14766635697438185,108.80101702107103,574
+S&P 400+600,no-news week,abn_vol_fwd,pyun (2016-10..2023-12),ret,-0.012329696693892745,-6.239115664839586,378
+S&P 400+600,no-news week,abn_vol_fwd,pyun (2016-10..2023-12),abn_wiki,0.004939689093522785,4.9732454060226035,378
+S&P 400+600,no-news week,abn_vol_fwd,pyun (2016-10..2023-12),abn_vol,0.1463798477245495,84.70526639517074,378
+S&P 400+600,no-news week,abn_vol_fwd,holdout (2024..2026),ret,-0.00918337914474154,-4.041110204117069,149
+S&P 400+600,no-news week,abn_vol_fwd,holdout (2024..2026),abn_wiki,0.005031284688860849,4.103981233121842,149
+S&P 400+600,no-news week,abn_vol_fwd,holdout (2024..2026),abn_vol,0.15148562286364745,60.48719123093876,149

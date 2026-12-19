@@ -6,6 +6,9 @@
    y: next week's abnormal volume, log realised volatility, return (%). Week effects absorb every
    market-wide shock, so b is identified from a stock's attention relative to its own normal level
    and relative to other stocks in the same week.
+   A "rich volume" specification adds three lags of abnormal volume and the window's last-day
+   volume, so Wikipedia is compared with a strong volume baseline. For every specification that
+   includes Wikipedia, `r2_gain_wiki` is the within R2 lost when the Wikipedia terms are dropped.
 2. Panel VAR(P) in [abn_wiki, abn_vol, log rv, ret], two-way demeaned (stock and week effects),
    estimated by pooled OLS on consecutive weeks (T ~ 500 per stock, so Nickell bias is negligible).
    - Granger causality: Wald test that all lags of x are zero in y's equation, two-way clustered.
@@ -95,10 +98,14 @@ def load(universe: list[str]) -> pd.DataFrame:
     p["ret"] = 100 * p["ret"]
     p["ret_fwd"] = 100 * p["ret_fwd"]
     p["news"] = (p["n_8k"] > 0).astype(float).where(p["n_8k"].notna())
-    for c in ["abn_wiki", "abn_vol", "lrv", "ret", "mom", "abn_vol_fwd", "lrv_fwd", "ret_fwd"]:
+    vol_lags = [c for c in ("abn_vol_l1", "abn_vol_l2", "abn_vol_l3") if c in p]
+    extra = vol_lags + [c for c in ("vol_lastday",) if c in p]
+    for c in ["abn_wiki", "abn_vol", "lrv", "ret", "mom", "abn_vol_fwd", "lrv_fwd", "ret_fwd"] + extra:
         p[c] = _winsor(p[c])
-    for c in ["abn_wiki", "abn_vol"]:
-        p[c] = p[c] / p[c].std()
+    sd_vol = p["abn_vol"].std()
+    p["abn_wiki"] = p["abn_wiki"] / p["abn_wiki"].std()
+    for c in ["abn_vol"] + vol_lags:  # lags on the same scale as abn_vol
+        p[c] = p[c] / sd_vol
     return p.sort_values(["symbol", "week"]).reset_index(drop=True)
 
 
@@ -106,11 +113,14 @@ def load(universe: list[str]) -> pd.DataFrame:
 # 1. fixed-effects regressions
 # --------------------------------------------------------------------------------------
 
+RICH_VOLUME = ["abn_vol", "abn_vol_l1", "abn_vol_l2", "abn_vol_l3", "vol_lastday"]
 FE_SPECS = {
     "wiki only": ["abn_wiki"],
     "wiki + volume + controls": ["abn_wiki", "abn_vol", "lrv", "ret", "mom", "news"],
     "+ wiki x news": ["abn_wiki", "abn_vol", "lrv", "ret", "mom", "news", "wiki_x_news"],
+    "wiki + rich volume + controls": ["abn_wiki"] + RICH_VOLUME + ["lrv", "ret", "mom", "news"],
 }
+WIKI_TERMS = ("abn_wiki", "wiki_x_news")
 FE_OUTCOMES = {"abn_vol_fwd": "abnormal volume t+1", "lrv_fwd": "log realised vol t+1", "ret_fwd": "return t+1 (%)"}
 
 
@@ -124,8 +134,20 @@ def fe_regression(d: pd.DataFrame, y: str, xs: list[str]) -> pd.DataFrame:
     e = yv - X @ b
     se = np.sqrt(np.diag(cluster_cov(X, e, g1, g2)))
     r2 = 1 - (e @ e) / (yv @ yv)
+    # Within R2 lost when the Wikipedia terms are dropped (same sample).
+    keep = [i for i, x in enumerate(xs) if x not in WIKI_TERMS]
+    if len(keep) < len(xs):
+        if keep:
+            e0 = yv - X[:, keep] @ np.linalg.lstsq(X[:, keep], yv, rcond=None)[0]
+            r2_0 = 1 - (e0 @ e0) / (yv @ yv)
+        else:
+            r2_0 = 0.0
+        gain = r2 - r2_0
+    else:
+        gain = np.nan
     return pd.DataFrame({"variable": xs, "coef": b, "se": se, "t": b / se, "n": len(d),
-                         "stocks": g1.max() + 1, "weeks": g2.max() + 1, "within_r2": r2})
+                         "stocks": g1.max() + 1, "weeks": g2.max() + 1, "within_r2": r2,
+                         "r2_gain_wiki": gain})
 
 
 def run_fe(d: pd.DataFrame) -> pd.DataFrame:
@@ -304,8 +326,8 @@ def append_report(path, groups: dict | None = None, n_boot: int = N_BOOT) -> dic
     def md(df):
         return df.to_markdown(index=False, floatfmt=".4f")
 
-    fet = fe[fe["variable"].isin(["abn_wiki", "abn_vol", "wiki_x_news"])][
-        ["universe", "outcome", "spec", "variable", "coef", "t", "n", "within_r2"]]
+    fet = fe[fe["variable"].isin(["abn_wiki", "abn_vol", "vol_lastday", "wiki_x_news"])][
+        ["universe", "outcome", "spec", "variable", "coef", "t", "n", "within_r2", "r2_gain_wiki"]]
     irt = ir[(ir["week"].isin([0, 1, 2, 4])) & (ir["shock"] == "abn_wiki")]
     lines = [
         "",
@@ -316,6 +338,10 @@ def append_report(path, groups: dict | None = None, n_boot: int = N_BOOT) -> dic
         "`ret` in %; `news` = any 8-K in the attention window.",
         "",
         "## 7. Two-way fixed effects (stock + week), SE clustered by stock and week",
+        "",
+        "'rich volume' adds three lags of abnormal volume and the last-day volume of the window "
+        "(`vol_lastday`). `r2_gain_wiki` = within R2 lost when the Wikipedia terms are dropped, "
+        "i.e. what Wikipedia adds beyond the other regressors.",
         "", md(fet), "",
         f"## 8. Panel VAR({LAGS}) in [abn_wiki, abn_vol, lrv, ret], stock and week effects removed",
         "",

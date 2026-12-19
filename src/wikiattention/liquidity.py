@@ -117,6 +117,9 @@ def costed_long_short(w: pd.DataFrame, liq: pd.DataFrame, capital: float, k: flo
 # out-of-sample volume forecasts
 # --------------------------------------------------------------------------------------
 
+RICH_VOLUME = ["abn_vol", "abn_vol_l1", "abn_vol_l2", "abn_vol_l3", "vol_lastday"]
+
+
 def predict_volume(p: pd.DataFrame, xs: list[str], y: str = "abn_vol_fwd",
                    min_weeks: int = 52, lag: int = 2) -> pd.Series:
     """Out-of-sample forecast of next week's abnormal volume.
@@ -143,15 +146,20 @@ def add_forecasts(p: pd.DataFrame) -> pd.DataFrame:
     p["wiki_nonews"] = p["abn_wiki"] * (p["n_8k"] == 0)
     p["pred_vol_only"] = predict_volume(p, ["abn_vol"])
     p["pred_vol_wiki"] = predict_volume(p, ["abn_vol", "abn_wiki", "wiki_nonews"])
+    if all(c in p for c in RICH_VOLUME):  # stronger volume baseline (forecast-quality table only)
+        p["pred_rich_vol"] = predict_volume(p, RICH_VOLUME)
+        p["pred_rich_vol_wiki"] = predict_volume(p, RICH_VOLUME + ["abn_wiki", "wiki_nonews"])
     return p
 
 
 def forecast_quality(p: pd.DataFrame) -> pd.DataFrame:
-    """Out-of-sample R2 (pooled, within-week demeaned) of each forecast for abn_vol_fwd."""
-    d = p.dropna(subset=["pred_vol_only", "pred_vol_wiki", "abn_vol_fwd"])
+    """Out-of-sample R2 (pooled, within-week demeaned) of each forecast for abn_vol_fwd.
+    All forecasts are scored on the same observations."""
+    fc = [c for c in ("pred_vol_only", "pred_vol_wiki", "pred_rich_vol", "pred_rich_vol_wiki") if c in p]
+    d = p.dropna(subset=fc + ["abn_vol_fwd"])
     y = d["abn_vol_fwd"] - d.groupby("week")["abn_vol_fwd"].transform("mean")
     rows = []
-    for c in ("pred_vol_only", "pred_vol_wiki"):
+    for c in fc:
         f = d[c] - d.groupby("week")[c].transform("mean")
         rows.append({"forecast": c, "oos_R2_xs_%": 100 * (1 - ((y - f) ** 2).sum() / (y ** 2).sum()),
                      "corr": float(np.corrcoef(y, f)[0, 1]), "obs": len(d)})

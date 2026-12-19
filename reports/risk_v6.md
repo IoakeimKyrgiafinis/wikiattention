@@ -529,44 +529,64 @@ Weekly panel (Fri..Thu attention, trade at Friday close). Attention measures in 
 
 ## 7. Two-way fixed effects (stock + week), SE clustered by stock and week
 
-| universe    | outcome              | spec                     | variable    |    coef |       t |      n |   within_r2 |
-|:------------|:---------------------|:-------------------------|:------------|--------:|--------:|-------:|------------:|
-| S&P 500     | abnormal volume t+1  | wiki only                | abn_wiki    |  0.0274 | 19.1865 | 263426 |      0.0077 |
-| S&P 500     | abnormal volume t+1  | wiki + volume + controls | abn_wiki    |  0.0041 |  4.8825 | 258170 |      0.1929 |
-| S&P 500     | abnormal volume t+1  | wiki + volume + controls | abn_vol     |  0.1563 | 91.8678 | 258170 |      0.1929 |
-| S&P 500     | abnormal volume t+1  | + wiki x news            | abn_wiki    |  0.0058 |  6.2321 | 258170 |      0.1930 |
-| S&P 500     | abnormal volume t+1  | + wiki x news            | abn_vol     |  0.1565 | 92.3172 | 258170 |      0.1930 |
-| S&P 500     | abnormal volume t+1  | + wiki x news            | wiki_x_news | -0.0067 | -4.4978 | 258170 |      0.1930 |
-| S&P 500     | log realised vol t+1 | wiki only                | abn_wiki    |  0.0012 |  0.8744 | 263490 |      0.0000 |
-| S&P 500     | log realised vol t+1 | wiki + volume + controls | abn_wiki    | -0.0006 | -0.5146 | 258170 |      0.0291 |
-| S&P 500     | log realised vol t+1 | wiki + volume + controls | abn_vol     | -0.0167 | -7.7188 | 258170 |      0.0291 |
-| S&P 500     | log realised vol t+1 | + wiki x news            | abn_wiki    |  0.0012 |  0.8440 | 258170 |      0.0292 |
-| S&P 500     | log realised vol t+1 | + wiki x news            | abn_vol     | -0.0164 | -7.6052 | 258170 |      0.0292 |
-| S&P 500     | log realised vol t+1 | + wiki x news            | wiki_x_news | -0.0069 | -2.9068 | 258170 |      0.0292 |
-| S&P 500     | return t+1 (%)       | wiki only                | abn_wiki    |  0.0101 |  0.8078 | 263490 |      0.0000 |
-| S&P 500     | return t+1 (%)       | wiki + volume + controls | abn_wiki    |  0.0121 |  0.9461 | 258170 |      0.0009 |
-| S&P 500     | return t+1 (%)       | wiki + volume + controls | abn_vol     | -0.0265 | -1.6527 | 258170 |      0.0009 |
-| S&P 500     | return t+1 (%)       | + wiki x news            | abn_wiki    |  0.0172 |  1.1648 | 258170 |      0.0009 |
-| S&P 500     | return t+1 (%)       | + wiki x news            | abn_vol     | -0.0258 | -1.6020 | 258170 |      0.0009 |
-| S&P 500     | return t+1 (%)       | + wiki x news            | wiki_x_news | -0.0196 | -0.9641 | 258170 |      0.0009 |
-| S&P 400+600 | abnormal volume t+1  | wiki only                | abn_wiki    |  0.0293 | 18.3131 | 261146 |      0.0064 |
-| S&P 400+600 | abnormal volume t+1  | wiki + volume + controls | abn_wiki    |  0.0054 |  6.0329 | 256664 |      0.2031 |
-| S&P 400+600 | abnormal volume t+1  | wiki + volume + controls | abn_vol     |  0.1802 | 84.1459 | 256664 |      0.2031 |
-| S&P 400+600 | abnormal volume t+1  | + wiki x news            | abn_wiki    |  0.0072 |  7.4120 | 256664 |      0.2032 |
-| S&P 400+600 | abnormal volume t+1  | + wiki x news            | abn_vol     |  0.1804 | 84.4655 | 256664 |      0.2032 |
-| S&P 400+600 | abnormal volume t+1  | + wiki x news            | wiki_x_news | -0.0082 | -4.2491 | 256664 |      0.2032 |
-| S&P 400+600 | log realised vol t+1 | wiki only                | abn_wiki    |  0.0026 |  1.6669 | 261168 |      0.0000 |
-| S&P 400+600 | log realised vol t+1 | wiki + volume + controls | abn_wiki    |  0.0004 |  0.2877 | 256664 |      0.0366 |
-| S&P 400+600 | log realised vol t+1 | wiki + volume + controls | abn_vol     | -0.0142 | -6.6517 | 256664 |      0.0366 |
-| S&P 400+600 | log realised vol t+1 | + wiki x news            | abn_wiki    |  0.0027 |  1.8649 | 256664 |      0.0367 |
-| S&P 400+600 | log realised vol t+1 | + wiki x news            | abn_vol     | -0.0138 | -6.5001 | 256664 |      0.0367 |
-| S&P 400+600 | log realised vol t+1 | + wiki x news            | wiki_x_news | -0.0106 | -4.0024 | 256664 |      0.0367 |
-| S&P 400+600 | return t+1 (%)       | wiki only                | abn_wiki    |  0.0000 |  0.0031 | 261168 |      0.0000 |
-| S&P 400+600 | return t+1 (%)       | wiki + volume + controls | abn_wiki    | -0.0011 | -0.0790 | 256664 |      0.0007 |
-| S&P 400+600 | return t+1 (%)       | wiki + volume + controls | abn_vol     | -0.0017 | -0.0994 | 256664 |      0.0007 |
-| S&P 400+600 | return t+1 (%)       | + wiki x news            | abn_wiki    |  0.0025 |  0.1688 | 256664 |      0.0007 |
-| S&P 400+600 | return t+1 (%)       | + wiki x news            | abn_vol     | -0.0011 | -0.0667 | 256664 |      0.0007 |
-| S&P 400+600 | return t+1 (%)       | + wiki x news            | wiki_x_news | -0.0160 | -0.6692 | 256664 |      0.0007 |
+'rich volume' adds three lags of abnormal volume and the last-day volume of the window (`vol_lastday`). `r2_gain_wiki` = within R2 lost when the Wikipedia terms are dropped, i.e. what Wikipedia adds beyond the other regressors.
+
+| universe    | outcome              | spec                          | variable    |    coef |       t |      n |   within_r2 |   r2_gain_wiki |
+|:------------|:---------------------|:------------------------------|:------------|--------:|--------:|-------:|------------:|---------------:|
+| S&P 500     | abnormal volume t+1  | wiki only                     | abn_wiki    |  0.0274 | 19.1865 | 263426 |      0.0077 |         0.0077 |
+| S&P 500     | abnormal volume t+1  | wiki + volume + controls      | abn_wiki    |  0.0041 |  4.8876 | 258170 |      0.1929 |         0.0002 |
+| S&P 500     | abnormal volume t+1  | wiki + volume + controls      | abn_vol     |  0.1563 | 91.8086 | 258170 |      0.1929 |         0.0002 |
+| S&P 500     | abnormal volume t+1  | + wiki x news                 | abn_wiki    |  0.0059 |  6.2752 | 258170 |      0.1930 |         0.0003 |
+| S&P 500     | abnormal volume t+1  | + wiki x news                 | abn_vol     |  0.1565 | 92.2696 | 258170 |      0.1930 |         0.0003 |
+| S&P 500     | abnormal volume t+1  | + wiki x news                 | wiki_x_news | -0.0068 | -4.5924 | 258170 |      0.1930 |         0.0003 |
+| S&P 500     | abnormal volume t+1  | wiki + rich volume + controls | abn_wiki    |  0.0047 |  5.7316 | 258164 |      0.2160 |         0.0002 |
+| S&P 500     | abnormal volume t+1  | wiki + rich volume + controls | abn_vol     |  0.1555 | 97.8162 | 258164 |      0.2160 |         0.0002 |
+| S&P 500     | abnormal volume t+1  | wiki + rich volume + controls | vol_lastday |  0.1780 | 48.7546 | 258164 |      0.2160 |         0.0002 |
+| S&P 500     | log realised vol t+1 | wiki only                     | abn_wiki    |  0.0012 |  0.8744 | 263490 |      0.0000 |         0.0000 |
+| S&P 500     | log realised vol t+1 | wiki + volume + controls      | abn_wiki    | -0.0006 | -0.4968 | 258170 |      0.0292 |         0.0000 |
+| S&P 500     | log realised vol t+1 | wiki + volume + controls      | abn_vol     | -0.0166 | -7.6678 | 258170 |      0.0292 |         0.0000 |
+| S&P 500     | log realised vol t+1 | + wiki x news                 | abn_wiki    |  0.0012 |  0.8673 | 258170 |      0.0292 |         0.0000 |
+| S&P 500     | log realised vol t+1 | + wiki x news                 | abn_vol     | -0.0163 | -7.5555 | 258170 |      0.0292 |         0.0000 |
+| S&P 500     | log realised vol t+1 | + wiki x news                 | wiki_x_news | -0.0069 | -2.9288 | 258170 |      0.0292 |         0.0000 |
+| S&P 500     | log realised vol t+1 | wiki + rich volume + controls | abn_wiki    | -0.0005 | -0.4507 | 258164 |      0.0290 |         0.0000 |
+| S&P 500     | log realised vol t+1 | wiki + rich volume + controls | abn_vol     | -0.0160 | -6.7906 | 258164 |      0.0290 |         0.0000 |
+| S&P 500     | log realised vol t+1 | wiki + rich volume + controls | vol_lastday |  0.0049 |  0.9536 | 258164 |      0.0290 |         0.0000 |
+| S&P 500     | return t+1 (%)       | wiki only                     | abn_wiki    |  0.0101 |  0.8078 | 263490 |      0.0000 |         0.0000 |
+| S&P 500     | return t+1 (%)       | wiki + volume + controls      | abn_wiki    |  0.0120 |  0.9427 | 258170 |      0.0009 |         0.0000 |
+| S&P 500     | return t+1 (%)       | wiki + volume + controls      | abn_vol     | -0.0267 | -1.6664 | 258170 |      0.0009 |         0.0000 |
+| S&P 500     | return t+1 (%)       | + wiki x news                 | abn_wiki    |  0.0167 |  1.1335 | 258170 |      0.0009 |         0.0000 |
+| S&P 500     | return t+1 (%)       | + wiki x news                 | abn_vol     | -0.0260 | -1.6198 | 258170 |      0.0009 |         0.0000 |
+| S&P 500     | return t+1 (%)       | + wiki x news                 | wiki_x_news | -0.0179 | -0.8818 | 258170 |      0.0009 |         0.0000 |
+| S&P 500     | return t+1 (%)       | wiki + rich volume + controls | abn_wiki    |  0.0118 |  0.9211 | 258164 |      0.0009 |         0.0000 |
+| S&P 500     | return t+1 (%)       | wiki + rich volume + controls | abn_vol     | -0.0327 | -1.8710 | 258164 |      0.0009 |         0.0000 |
+| S&P 500     | return t+1 (%)       | wiki + rich volume + controls | vol_lastday | -0.0107 | -0.2227 | 258164 |      0.0009 |         0.0000 |
+| S&P 400+600 | abnormal volume t+1  | wiki only                     | abn_wiki    |  0.0293 | 18.3131 | 261146 |      0.0064 |         0.0064 |
+| S&P 400+600 | abnormal volume t+1  | wiki + volume + controls      | abn_wiki    |  0.0053 |  6.0189 | 256664 |      0.2030 |         0.0002 |
+| S&P 400+600 | abnormal volume t+1  | wiki + volume + controls      | abn_vol     |  0.1801 | 83.9445 | 256664 |      0.2030 |         0.0002 |
+| S&P 400+600 | abnormal volume t+1  | + wiki x news                 | abn_wiki    |  0.0072 |  7.3643 | 256664 |      0.2031 |         0.0003 |
+| S&P 400+600 | abnormal volume t+1  | + wiki x news                 | abn_vol     |  0.1804 | 84.2398 | 256664 |      0.2031 |         0.0003 |
+| S&P 400+600 | abnormal volume t+1  | + wiki x news                 | wiki_x_news | -0.0082 | -4.1837 | 256664 |      0.2031 |         0.0003 |
+| S&P 400+600 | abnormal volume t+1  | wiki + rich volume + controls | abn_wiki    |  0.0056 |  6.7012 | 256664 |      0.2303 |         0.0002 |
+| S&P 400+600 | abnormal volume t+1  | wiki + rich volume + controls | abn_vol     |  0.1795 | 93.6662 | 256664 |      0.2303 |         0.0002 |
+| S&P 400+600 | abnormal volume t+1  | wiki + rich volume + controls | vol_lastday |  0.1982 | 47.9566 | 256664 |      0.2303 |         0.0002 |
+| S&P 400+600 | log realised vol t+1 | wiki only                     | abn_wiki    |  0.0026 |  1.6669 | 261168 |      0.0000 |         0.0000 |
+| S&P 400+600 | log realised vol t+1 | wiki + volume + controls      | abn_wiki    |  0.0004 |  0.2910 | 256664 |      0.0366 |         0.0000 |
+| S&P 400+600 | log realised vol t+1 | wiki + volume + controls      | abn_vol     | -0.0142 | -6.6505 | 256664 |      0.0366 |         0.0000 |
+| S&P 400+600 | log realised vol t+1 | + wiki x news                 | abn_wiki    |  0.0027 |  1.8559 | 256664 |      0.0367 |         0.0001 |
+| S&P 400+600 | log realised vol t+1 | + wiki x news                 | abn_vol     | -0.0138 | -6.4991 | 256664 |      0.0367 |         0.0001 |
+| S&P 400+600 | log realised vol t+1 | + wiki x news                 | wiki_x_news | -0.0105 | -3.9874 | 256664 |      0.0367 |         0.0001 |
+| S&P 400+600 | log realised vol t+1 | wiki + rich volume + controls | abn_wiki    |  0.0005 |  0.3592 | 256664 |      0.0370 |         0.0000 |
+| S&P 400+600 | log realised vol t+1 | wiki + rich volume + controls | abn_vol     | -0.0125 | -5.1893 | 256664 |      0.0370 |         0.0000 |
+| S&P 400+600 | log realised vol t+1 | wiki + rich volume + controls | vol_lastday |  0.0285 |  5.5621 | 256664 |      0.0370 |         0.0000 |
+| S&P 400+600 | return t+1 (%)       | wiki only                     | abn_wiki    |  0.0000 |  0.0031 | 261168 |      0.0000 |         0.0000 |
+| S&P 400+600 | return t+1 (%)       | wiki + volume + controls      | abn_wiki    | -0.0011 | -0.0777 | 256664 |      0.0007 |         0.0000 |
+| S&P 400+600 | return t+1 (%)       | wiki + volume + controls      | abn_vol     | -0.0016 | -0.0938 | 256664 |      0.0007 |         0.0000 |
+| S&P 400+600 | return t+1 (%)       | + wiki x news                 | abn_wiki    |  0.0020 |  0.1333 | 256664 |      0.0007 |         0.0000 |
+| S&P 400+600 | return t+1 (%)       | + wiki x news                 | abn_vol     | -0.0011 | -0.0661 | 256664 |      0.0007 |         0.0000 |
+| S&P 400+600 | return t+1 (%)       | + wiki x news                 | wiki_x_news | -0.0136 | -0.5685 | 256664 |      0.0007 |         0.0000 |
+| S&P 400+600 | return t+1 (%)       | wiki + rich volume + controls | abn_wiki    | -0.0013 | -0.0964 | 256664 |      0.0007 |         0.0000 |
+| S&P 400+600 | return t+1 (%)       | wiki + rich volume + controls | abn_vol     | -0.0103 | -0.5609 | 256664 |      0.0007 |         0.0000 |
+| S&P 400+600 | return t+1 (%)       | wiki + rich volume + controls | vol_lastday |  0.0319 |  0.6997 | 256664 |      0.0007 |         0.0000 |
 
 ## 8. Panel VAR(2) in [abn_wiki, abn_vol, lrv, ret], stock and week effects removed
 
